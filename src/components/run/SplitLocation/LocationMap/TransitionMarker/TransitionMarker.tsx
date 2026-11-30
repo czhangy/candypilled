@@ -1,4 +1,5 @@
 import Tooltip from '@/components/common/Tooltip/Tooltip';
+import ChevronIcon from '@/lib/icons/ChevronIcon';
 import { MapTransition } from '@/lib/static/types';
 import styles from './TransitionMarker.module.scss';
 
@@ -54,11 +55,23 @@ const TransitionMarker: React.FC<TransitionMarkerProps> = ({
         >
             <Tooltip
                 className={styles['transition-marker__tooltip']}
-                position="center"
+                position="cursor"
                 text={destination}
             >
                 {null}
             </Tooltip>
+            {transition.direction && (
+                <span
+                    className={[
+                        styles['transition-marker__arrow'],
+                        styles[
+                            `transition-marker__arrow--${transition.direction}`
+                        ],
+                    ].join(' ')}
+                >
+                    <ChevronIcon />
+                </span>
+            )}
         </button>
     );
 };

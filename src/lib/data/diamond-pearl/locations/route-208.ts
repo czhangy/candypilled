@@ -51,6 +51,24 @@ const ROUTE_208: Location = {
             y: 47.07,
         },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Hearthome City',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '1F (207)',
+            width: 32,
+            x: 11.43,
+            y: 64.06,
+        },
+    ],
 };
 
 export default ROUTE_208;

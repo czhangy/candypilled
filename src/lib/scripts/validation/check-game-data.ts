@@ -385,10 +385,11 @@ const checkTransitions = (game: Game): string[] =>
             const violations: string[] = [];
 
             if (
-                transition.x < 0 ||
-                transition.x > 100 ||
-                transition.y < 0 ||
-                transition.y > 100
+                !transition.direction &&
+                (transition.x < 0 ||
+                    transition.x > 100 ||
+                    transition.y < 0 ||
+                    transition.y > 100)
             ) {
                 violations.push(`${prefix}: x/y outside the map (0-100%)`);
             }

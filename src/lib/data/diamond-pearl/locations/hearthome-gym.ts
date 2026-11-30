@@ -53,6 +53,15 @@ const HEARTHOME_GYM: Location = {
             y: 4.89,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Hearthome City',
+            width: 32,
+            x: 35.06,
+            y: 98.97,
+        },
+    ],
 };
 
 export default HEARTHOME_GYM;

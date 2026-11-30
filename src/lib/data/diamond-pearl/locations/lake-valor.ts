@@ -12,6 +12,24 @@ const LAKE_VALOR: Location = {
             name: 'Pre-Spear Pillar',
             map: lakeValorPreSpearPillar,
             mapAnchor: MapAnchor.TopRight,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Valor Lakefront',
+                    width: 20,
+                    x: 100.98,
+                    y: 50,
+                },
+                {
+                    height: 32,
+                    location: 'Valor Cavern',
+                    subarea: 'Pre-Spear Pillar',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.39,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-f-lake-valor',
@@ -34,6 +52,24 @@ const LAKE_VALOR: Location = {
             name: 'Post-Spear Pillar',
             map: lakeValorPostSpearPillar,
             mapAnchor: MapAnchor.TopRight,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Valor Lakefront',
+                    width: 20,
+                    x: 100.98,
+                    y: 50,
+                },
+                {
+                    height: 32,
+                    location: 'Valor Cavern',
+                    subarea: 'Post-Spear Pillar',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.39,
+                },
+            ],
             encountersKey: 'lake-valor-area',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Volkner' },

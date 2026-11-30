@@ -26,7 +26,8 @@
     white-space: normal;
     z-index: 1001;
 
-    &--center {
+    &--center,
+    &--cursor {
         transform: translate(-50%, -100%);
     }
 

@@ -6,6 +6,16 @@ const AMITY_SQUARE: Location = {
     name: 'Amity Square',
     map: amitySquare,
     mapAnchor: MapAnchor.BottomLeft,
+    transitions: [
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Hearthome City',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+    ],
 };
 
 export default AMITY_SQUARE;

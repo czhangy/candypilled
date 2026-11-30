@@ -8,6 +8,9 @@ const RUIN_MANIAC_CAVE: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'ruin-maniac-cave',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
+    transitions: [
+        { height: 32, location: 'Route 214', width: 32, x: 73.75, y: 50 },
+    ],
 };
 
 export default RUIN_MANIAC_CAVE;

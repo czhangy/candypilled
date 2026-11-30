@@ -8,6 +8,9 @@ const MINING_MUSEUM: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'oreburgh-city',
     methodSplits: [{ method: EncounterMethod.Fossil, split: 'Maylene' }],
+    transitions: [
+        { height: 32, location: 'Oreburgh City', width: 32, x: 22.5, y: 72.8 },
+    ],
 };
 
 export default MINING_MUSEUM;

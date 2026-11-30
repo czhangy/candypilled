@@ -18,6 +18,15 @@ const TRAINERS_SCHOOL: Location = {
             y: 15.2,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Jubilife City',
+            width: 32,
+            x: 43.33,
+            y: 94.19,
+        },
+    ],
 };
 
 export default TRAINERS_SCHOOL;

@@ -15,6 +15,58 @@ const HEARTHOME_CITY: Location = {
             y: 76.66,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Foreign Building',
+            width: 32,
+            x: 19.53,
+            y: 58.89,
+        },
+        {
+            height: 32,
+            location: 'Hearthome Gym',
+            width: 32,
+            x: 80.57,
+            y: 39.26,
+        },
+        { height: 32, location: 'Contest Hall', width: 32, x: 49.02, y: 30.08 },
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Route 208',
+            width: 20,
+            x: -0.98,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 1024,
+            location: 'Route 209',
+            subarea: 'Main',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 212',
+            subarea: 'North',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Amity Square',
+            width: 1024,
+            x: 50,
+            y: -0.98,
+        },
+        { height: 32, location: 'Poffin House', width: 32, x: 38.48, y: 59.96 },
+    ],
 };
 
 export default HEARTHOME_CITY;

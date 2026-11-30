@@ -445,6 +445,10 @@ export type AreaRef = {
 // but sized per transition since an exit can be a doorway or a whole route
 // edge.
 export type MapTransition = {
+    // Shows an arrow on the box pointing this way, for an exit that runs along
+    // a whole side of the map. Such a box sits just outside that side, so its
+    // x/y may fall outside 0-100%.
+    direction?: 'up' | 'down' | 'left' | 'right';
     // Restricts this box to the matching Game.name, for an exit that only
     // exists in one version (e.g. Lilycove's hideout door).
     game?: string;

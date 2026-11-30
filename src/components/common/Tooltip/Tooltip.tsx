@@ -10,7 +10,7 @@ type TooltipProps = {
     // fill its parent) since the default `inline-flex` shrink-wraps to
     // its content.
     className?: string;
-    position: 'center' | 'left' | 'right';
+    position: 'center' | 'cursor' | 'left' | 'right';
     text: React.ReactNode;
 };
 
@@ -48,7 +48,18 @@ const Tooltip: React.FC<TooltipProps> = ({
     // HANDLERS
     // -------------------------------------------------------------------------
 
-    const handleMouseEnter = (): void => {
+    const handleMouseMove = (event: React.MouseEvent): void => {
+        if (position !== 'cursor') return;
+
+        setBubblePlacement({ left: event.clientX, top: event.clientY - GAP });
+    };
+
+    const handleMouseEnter = (event: React.MouseEvent): void => {
+        if (position === 'cursor') {
+            handleMouseMove(event);
+            return;
+        }
+
         const rect = triggerRef.current?.getBoundingClientRect();
         if (!rect) return;
 
@@ -75,6 +86,7 @@ const Tooltip: React.FC<TooltipProps> = ({
             className={[styles.tooltip, className].filter(Boolean).join(' ')}
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
+            onMouseMove={handleMouseMove}
             ref={triggerRef}
         >
             {children}

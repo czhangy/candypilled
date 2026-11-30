@@ -14,6 +14,23 @@ const OREBURGH_MINE: Location = {
             name: 'B1F',
             map: oreburghMineB1f,
             mapAnchor: MapAnchor.Top,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh City',
+                    width: 64,
+                    x: 49.63,
+                    y: 4.69,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh Mine',
+                    subarea: 'B2F',
+                    width: 48,
+                    x: 49.63,
+                    y: 71.09,
+                },
+            ],
             encountersKey: 'oreburgh-mine-1f',
             methodSplits: CAVE_ROARK,
         },
@@ -21,6 +38,16 @@ const OREBURGH_MINE: Location = {
             name: 'B2F',
             map: oreburghMineB2f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh Mine',
+                    subarea: 'B1F',
+                    width: 48,
+                    x: 48.44,
+                    y: 3.91,
+                },
+            ],
             encountersKey: 'oreburgh-mine-b1f',
             methodSplits: CAVE_ROARK,
             battles: [

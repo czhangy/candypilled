@@ -36,6 +36,24 @@ const ROUTE_218: Location = {
             y: 53.32,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Canalave City',
+            width: 20,
+            x: -0.98,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Jubilife City',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_218;

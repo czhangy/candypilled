@@ -8,6 +8,32 @@ const ROUTE_201: Location = {
     mapAnchor: MapAnchor.BottomLeft,
     encountersKey: 'sinnoh-route-201',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Roark' }],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Verity Lakefront',
+            width: 20,
+            x: -0.98,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Sandgem Town',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Twinleaf Town',
+            width: 1024,
+            x: 50,
+            y: 101.95,
+        },
+    ],
 };
 
 export default ROUTE_201;

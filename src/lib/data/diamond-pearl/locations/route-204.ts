@@ -34,6 +34,23 @@ const ROUTE_204: Location = {
                     y: 25.2,
                 },
             ],
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Jubilife City',
+                    width: 512,
+                    x: 50,
+                    y: 101.95,
+                },
+                {
+                    height: 32,
+                    location: 'Ravaged Path',
+                    width: 32,
+                    x: 35.94,
+                    y: 4.49,
+                },
+            ],
         },
         {
             name: 'North',
@@ -62,6 +79,23 @@ const ROUTE_204: Location = {
                     battleKey: 'twins-liv-and-liz',
                     x: 50.1,
                     y: 22.07,
+                },
+            ],
+            transitions: [
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Floaroma Town',
+                    width: 512,
+                    x: 50,
+                    y: -1.95,
+                },
+                {
+                    height: 32,
+                    location: 'Ravaged Path',
+                    width: 32,
+                    x: 64.06,
+                    y: 82.62,
                 },
             ],
         },

@@ -33,6 +33,9 @@ const ETERNA_GYM: Location = {
             y: 3.55,
         },
     ],
+    transitions: [
+        { height: 32, location: 'Eterna City', width: 32, x: 51.61, y: 98.23 },
+    ],
 };
 
 export default ETERNA_GYM;
