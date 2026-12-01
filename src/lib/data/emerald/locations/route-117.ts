@@ -64,13 +64,21 @@ const ROUTE_117: Location = {
         },
     ],
     transitions: [
-        { height: 96, location: 'Mauville City', width: 16, x: 99.17, y: 45 },
         {
-            height: 80,
+            direction: 'right',
+            height: 320,
+            location: 'Mauville City',
+            width: 20,
+            x: 101.04,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 320,
             location: 'Verdanturf Town',
-            width: 16,
-            x: 0.83,
-            y: 52.5,
+            width: 20,
+            x: -1.04,
+            y: 50,
         },
     ],
 };

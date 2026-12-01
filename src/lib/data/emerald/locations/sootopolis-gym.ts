@@ -18,15 +18,15 @@ const SOOTOPOLIS_GYM: Location = {
             ],
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Sootopolis Gym',
                     subarea: 'B1F',
-                    width: 16,
+                    width: 32,
                     x: 67.65,
                     y: 86.54,
                 },
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Sootopolis City',
                     width: 32,
                     x: 52.94,
@@ -92,12 +92,12 @@ const SOOTOPOLIS_GYM: Location = {
             ],
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Sootopolis Gym',
                     subarea: '1F',
-                    width: 16,
+                    width: 32,
                     x: 67.65,
-                    y: 86.54,
+                    y: 85.58,
                 },
             ],
         },

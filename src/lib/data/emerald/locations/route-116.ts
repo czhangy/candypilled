@@ -61,9 +61,16 @@ const ROUTE_116: Location = {
         },
     ],
     transitions: [
-        { height: 16, location: 'Rusturf Tunnel', width: 16, x: 47.5, y: 42.5 },
-        { height: 16, location: 'Rusturf Tunnel', width: 16, x: 65.5, y: 52.5 },
-        { height: 96, location: 'Rustboro City', width: 16, x: 0.5, y: 55 },
+        { height: 32, location: 'Rusturf Tunnel', width: 32, x: 47.5, y: 42.5 },
+        { height: 32, location: 'Rusturf Tunnel', width: 32, x: 65.5, y: 52.5 },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Rustboro City',
+            width: 20,
+            x: -0.62,
+            y: 50,
+        },
     ],
 };
 

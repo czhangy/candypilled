@@ -50,7 +50,7 @@ const PETALBURG_GYM: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Petalburg City',
             width: 32,
             x: 52.02,

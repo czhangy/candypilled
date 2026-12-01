@@ -77,7 +77,7 @@ const MOSSDEEP_GYM: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Mossdeep City',
             subarea: 'City',
             width: 32,

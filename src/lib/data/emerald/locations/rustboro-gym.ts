@@ -29,7 +29,7 @@ const RUSTBORO_GYM: Location = {
         },
     ],
     transitions: [
-        { height: 16, location: 'Rustboro City', width: 32, x: 54.55, y: 97.5 },
+        { height: 32, location: 'Rustboro City', width: 32, x: 54.55, y: 97.5 },
     ],
 };
 

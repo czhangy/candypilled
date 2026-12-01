@@ -51,9 +51,23 @@ const ROUTE_133: Location = {
         },
     ],
     transitions: [
-        { height: 288, location: 'Route 132', width: 16, x: 99.38, y: 32.5 },
-        { height: 512, location: 'Route 134', width: 16, x: 0.63, y: 50 },
-        { height: 32, location: 'Route 132', width: 16, x: 99.38, y: 87.5 },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 132',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 134',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        ,
     ],
 };
 

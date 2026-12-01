@@ -21,15 +21,15 @@ const RUSTURF_TUNNEL: Location = {
         },
     ],
     transitions: [
-        { height: 16, location: 'Route 116', width: 16, x: 12.5, y: 43.75 },
+        { height: 32, location: 'Route 116', width: 32, x: 12.5, y: 46.61 },
         {
-            height: 16,
+            height: 32,
             location: 'Verdanturf Town',
-            width: 16,
+            width: 32,
             x: 81.94,
-            y: 68.75,
+            y: 71.61,
         },
-        { height: 16, location: 'Route 116', width: 16, x: 51.39, y: 85.42 },
+        { height: 32, location: 'Route 116', width: 32, x: 51.39, y: 88.28 },
     ],
 };
 

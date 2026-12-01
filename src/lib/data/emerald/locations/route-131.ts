@@ -54,13 +54,30 @@ const ROUTE_131: Location = {
     ],
     transitions: [
         {
-            height: 272,
-            location: 'Pacifidlog Town',
-            width: 16,
-            x: 0.83,
-            y: 53.75,
+            direction: 'up',
+            height: 20,
+            location: 'Sky Pillar',
+            subarea: 'Entrance',
+            width: 960,
+            x: 50,
+            y: -1.56,
         },
-        { height: 112, location: 'Route 130', width: 16, x: 99.17, y: 58.75 },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Pacifidlog Town',
+            width: 20,
+            x: -1.04,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 130',
+            width: 20,
+            x: 101.04,
+            y: 50,
+        },
     ],
 };
 

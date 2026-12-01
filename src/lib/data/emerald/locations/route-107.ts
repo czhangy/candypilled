@@ -48,8 +48,22 @@ const ROUTE_107: Location = {
         },
     ],
     transitions: [
-        { height: 96, location: 'Dewford Town', width: 16, x: 0.83, y: 55 },
-        { height: 224, location: 'Route 108', width: 16, x: 99.17, y: 45 },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Dewford Town',
+            width: 20,
+            x: -1.04,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Route 108',
+            width: 20,
+            x: 101.04,
+            y: 50,
+        },
     ],
 };
 

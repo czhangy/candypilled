@@ -58,14 +58,22 @@ const ROUTE_134: Location = {
     ],
     transitions: [
         {
-            height: 128,
+            direction: 'left',
+            height: 640,
             location: 'Slateport City',
             subarea: 'City',
-            width: 16,
-            x: 0.63,
-            y: 27.5,
+            width: 20,
+            x: -0.78,
+            y: 50,
         },
-        { height: 512, location: 'Route 133', width: 16, x: 99.38, y: 50 },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 133',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
     ],
 };
 

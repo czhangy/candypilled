@@ -14,12 +14,12 @@ const SEALED_CHAMBER: Location = {
             mapAnchor: MapAnchor.Center,
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Sealed Chamber',
                     subarea: 'Inner Room',
-                    width: 16,
-                    x: 50,
-                    y: 10.87,
+                    width: 32,
+                    x: 50.0,
+                    y: 9.24,
                 },
             ],
         },
@@ -29,12 +29,12 @@ const SEALED_CHAMBER: Location = {
             mapAnchor: MapAnchor.Center,
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Sealed Chamber',
                     subarea: 'Outer Room',
-                    width: 16,
-                    x: 50,
-                    y: 84.78,
+                    width: 32,
+                    x: 50.0,
+                    y: 87.78,
                 },
             ],
         },

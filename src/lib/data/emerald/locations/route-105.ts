@@ -52,16 +52,24 @@ const ROUTE_105: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            direction: 'up',
+            height: 20,
             location: 'Route 104',
             subarea: 'South',
-            width: 272,
-            x: 43.75,
-            y: 0.63,
+            width: 640,
+            x: 50,
+            y: -0.78,
         },
-        { height: 16, location: 'Island Cave', width: 16, x: 23.75, y: 25.62 },
-        { height: 16, location: 'Route 106', width: 48, x: 26.25, y: 99.38 },
-        { height: 16, location: 'Route 106', width: 240, x: 53.75, y: 99.38 },
+        { height: 32, location: 'Island Cave', width: 32, x: 23.75, y: 25.39 },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 106',
+            width: 640,
+            x: 50,
+            y: 100.78,
+        },
+        ,
     ],
 };
 

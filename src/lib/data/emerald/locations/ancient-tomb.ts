@@ -9,7 +9,7 @@ const ANCIENT_TOMB: Location = {
     encountersKey: 'ancient-tomb',
     methodSplits: [{ method: EncounterMethod.Static, split: 'Juan' }],
     transitions: [
-        { height: 16, location: 'Route 120', width: 16, x: 50, y: 89.39 },
+        { height: 32, location: 'Route 120', width: 32, x: 50.0, y: 91.4 },
     ],
 };
 

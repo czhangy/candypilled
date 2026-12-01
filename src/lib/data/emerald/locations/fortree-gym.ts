@@ -41,7 +41,7 @@ const FORTREE_GYM: Location = {
         },
     ],
     transitions: [
-        { height: 16, location: 'Fortree City', width: 32, x: 80, y: 98 },
+        { height: 32, location: 'Fortree City', width: 32, x: 80.0, y: 98.0 },
     ],
 };
 

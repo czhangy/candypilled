@@ -60,14 +60,22 @@ const ROUTE_113: Location = {
     ],
     transitions: [
         {
-            height: 64,
+            direction: 'right',
+            height: 320,
             location: 'Route 111',
             subarea: 'North',
-            width: 16,
-            x: 99.5,
-            y: 45,
+            width: 20,
+            x: 100.62,
+            y: 50,
         },
-        { height: 144, location: 'Fallarbor Town', width: 16, x: 0.5, y: 52.5 },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Fallarbor Town',
+            width: 20,
+            x: -0.62,
+            y: 50,
+        },
     ],
 };
 

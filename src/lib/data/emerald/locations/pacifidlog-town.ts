@@ -15,8 +15,22 @@ const PACIFIDLOG_TOWN: Location = {
         { method: EncounterMethod.Trade, split: 'Winona' },
     ],
     transitions: [
-        { height: 336, location: 'Route 132', width: 16, x: 2.5, y: 46.25 },
-        { height: 336, location: 'Route 131', width: 16, x: 97.5, y: 53.75 },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 132',
+            width: 20,
+            x: -3.12,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 131',
+            width: 20,
+            x: 103.12,
+            y: 50,
+        },
     ],
 };
 
