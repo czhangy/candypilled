@@ -8,7 +8,7 @@ const PETALBURG_GYM: Location = {
     mapAnchor: MapAnchor.Bottom,
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Petalburg City',
             width: 32,
             x: 51.43,

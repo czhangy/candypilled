@@ -8,7 +8,7 @@ const MOSSDEEP_GYM: Location = {
     map: mossdeepGym,
     mapAnchor: MapAnchor.Bottom,
     transitions: [
-        { height: 16, location: 'Mossdeep City', width: 32, x: 50, y: 98.33 },
+        { height: 32, location: 'Mossdeep City', width: 32, x: 50, y: 98.33 },
     ],
     battles: [
         { battleKey: 'psychic-m-preston', x: 12.5, y: 81.15 },

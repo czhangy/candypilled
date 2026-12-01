@@ -10,20 +10,20 @@ const FIERY_PATH: Location = {
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Flannery' }],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Route 112',
             subarea: 'North',
-            width: 16,
+            width: 32,
             x: 75.71,
-            y: 11.84,
+            y: 13.98,
         },
         {
-            height: 16,
+            height: 32,
             location: 'Route 112',
             subarea: 'South',
-            width: 16,
+            width: 32,
             x: 75.71,
-            y: 96.05,
+            y: 98.19,
         },
     ],
 };

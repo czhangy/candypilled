@@ -14,10 +14,31 @@ const MOSSDEEP_CITY: Location = {
         { method: EncounterMethod.Surf, split: 'Winona' },
     ],
     transitions: [
-        { height: 16, location: 'Mossdeep Gym', width: 16, x: 48.13, y: 23.75 },
-        { height: 16, location: 'Route 125', width: 528, x: 45.63, y: 1.25 },
-        { height: 448, location: 'Route 124', width: 16, x: 0.63, y: 50 },
-        { height: 16, location: 'Route 127', width: 160, x: 37.5, y: 98.75 },
+        { height: 32, location: 'Mossdeep Gym', width: 32, x: 48.13, y: 22.97 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 125',
+            width: 1280,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 124',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 127',
+            width: 1280,
+            x: 50,
+            y: 101.56,
+        },
     ],
 };
 

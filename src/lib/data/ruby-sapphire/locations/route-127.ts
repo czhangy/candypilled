@@ -23,9 +23,30 @@ const ROUTE_127: Location = {
         { battleKey: 'black-belt-koji', x: 79.38, y: 79.18 },
     ],
     transitions: [
-        { height: 16, location: 'Mossdeep City', width: 160, x: 37.5, y: 0.63 },
-        { height: 400, location: 'Route 126', width: 16, x: 0.63, y: 55.63 },
-        { height: 16, location: 'Route 128', width: 368, x: 36.88, y: 99.38 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Mossdeep City',
+            width: 1280,
+            x: 50,
+            y: -0.78,
+        },
+        {
+            direction: 'left',
+            height: 1280,
+            location: 'Route 126',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 128',
+            width: 1280,
+            x: 50,
+            y: 100.78,
+        },
     ],
 };
 

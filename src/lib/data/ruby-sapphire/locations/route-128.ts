@@ -21,16 +21,31 @@ const ROUTE_128: Location = {
         { battleKey: 'triathlete-swimmer-m-isaiah', x: 64.58, y: 60.86 },
     ],
     transitions: [
-        { height: 16, location: 'Route 127', width: 400, x: 26.25, y: 1.25 },
         {
-            height: 112,
+            direction: 'up',
+            height: 20,
+            location: 'Route 127',
+            width: 1920,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'right',
+            height: 640,
             location: 'Ever Grande City',
             subarea: 'City',
-            width: 16,
-            x: 99.58,
-            y: 73.75,
+            width: 20,
+            x: 100.52,
+            y: 50,
         },
-        { height: 16, location: 'Route 129', width: 384, x: 36.67, y: 98.75 },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 129',
+            width: 1920,
+            x: 50,
+            y: 101.56,
+        },
     ],
 };
 

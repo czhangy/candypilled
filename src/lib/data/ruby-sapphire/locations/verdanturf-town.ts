@@ -7,8 +7,15 @@ const VERDANTURF_TOWN: Location = {
     map: verdanturfTown,
     mapAnchor: MapAnchor.Center,
     transitions: [
-        { height: 16, location: 'Rusturf Tunnel', width: 16, x: 42.5, y: 7.5 },
-        { height: 112, location: 'Route 117', width: 16, x: 97.5, y: 42.5 },
+        { height: 32, location: 'Rusturf Tunnel', width: 32, x: 42.5, y: 5.63 },
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Route 117',
+            width: 20,
+            x: 103.12,
+            y: 50,
+        },
     ],
 };
 

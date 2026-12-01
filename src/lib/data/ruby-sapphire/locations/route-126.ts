@@ -20,9 +20,23 @@ const ROUTE_126: Location = {
         { battleKey: 'swimmer-f-nikki', x: 11.88, y: 61.68 },
     ],
     transitions: [
-        { height: 16, location: 'Route 124', width: 176, x: 34.38, y: 0.63 },
-        { height: 16, location: 'Route 124', width: 208, x: 76.88, y: 0.63 },
-        { height: 480, location: 'Route 127', width: 16, x: 99.38, y: 55 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 124',
+            width: 1280,
+            x: 50,
+            y: -0.78,
+        },
+        ,
+        {
+            direction: 'right',
+            height: 1280,
+            location: 'Route 127',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
     ],
 };
 

@@ -56,14 +56,15 @@ const MT_CHIMNEY: Location = {
             ],
             transitions: [
                 {
-                    height: 16,
+                    direction: 'down',
+                    height: 20,
                     location: 'Jagged Pass',
-                    width: 32,
-                    x: 52.5,
-                    y: 88.3,
+                    width: 640,
+                    x: 50,
+                    y: 101.33,
                 },
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Route 112',
                     subarea: 'South',
                     width: 32,
@@ -100,14 +101,15 @@ const MT_CHIMNEY: Location = {
             ],
             transitions: [
                 {
-                    height: 16,
+                    direction: 'down',
+                    height: 20,
                     location: 'Jagged Pass',
-                    width: 32,
-                    x: 52.5,
-                    y: 88.3,
+                    width: 640,
+                    x: 50,
+                    y: 101.33,
                 },
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Route 112',
                     subarea: 'South',
                     width: 32,

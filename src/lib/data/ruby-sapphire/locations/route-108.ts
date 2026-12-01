@@ -37,22 +37,30 @@ const ROUTE_108: Location = {
     ],
     transitions: [
         {
-            height: 224,
+            direction: 'right',
+            height: 320,
             location: 'Route 109',
             subarea: 'Ocean',
-            width: 16,
-            x: 99.17,
+            width: 20,
+            x: 101.04,
             y: 50,
         },
         {
-            height: 16,
+            height: 32,
             location: 'Abandoned Ship',
             subarea: 'Deck',
-            width: 16,
+            width: 32,
             x: 49.17,
-            y: 32.5,
+            y: 30.63,
         },
-        { height: 224, location: 'Route 107', width: 16, x: 0.83, y: 50 },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Route 107',
+            width: 20,
+            x: -1.04,
+            y: 50,
+        },
     ],
 };
 

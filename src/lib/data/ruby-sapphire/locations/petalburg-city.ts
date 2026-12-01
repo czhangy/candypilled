@@ -15,21 +15,29 @@ const PETALBURG_CITY: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Petalburg Gym',
-            width: 16,
+            width: 32,
             x: 51.67,
-            y: 28.33,
+            y: 27.5,
         },
         {
-            height: 32,
+            direction: 'left',
+            height: 480,
             location: 'Route 104',
             subarea: 'South',
-            width: 16,
-            x: 1.67,
-            y: 43.33,
+            width: 20,
+            x: -2.08,
+            y: 50,
         },
-        { height: 64, location: 'Route 102', width: 16, x: 98.33, y: 60 },
+        {
+            direction: 'right',
+            height: 480,
+            location: 'Route 102',
+            width: 20,
+            x: 102.08,
+            y: 50,
+        },
     ],
 };
 

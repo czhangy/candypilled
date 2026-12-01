@@ -15,20 +15,20 @@ const SOOTOPOLIS_CITY: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Cave of Origin',
             subarea: 'Entrance',
-            width: 16,
+            width: 32,
             x: 52.5,
-            y: 27.5,
+            y: 27.19,
         },
         {
-            height: 16,
+            height: 32,
             location: 'Sootopolis Gym',
             subarea: '1F',
-            width: 16,
+            width: 32,
             x: 52.5,
-            y: 54.17,
+            y: 53.75,
         },
     ],
 };

@@ -29,19 +29,20 @@ const ROUTE_125: Location = {
     ],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Shoal Cave',
             subarea: 'Entrance (High)',
-            width: 16,
+            width: 32,
             x: 28.13,
-            y: 48.75,
+            y: 48.13,
         },
         {
-            height: 16,
+            direction: 'down',
+            height: 20,
             location: 'Mossdeep City',
-            width: 464,
-            x: 46.88,
-            y: 98.75,
+            width: 1280,
+            x: 50,
+            y: 101.56,
         },
     ],
 };

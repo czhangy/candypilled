@@ -8,8 +8,8 @@ const DRAKES_ROOM: Location = {
     mapAnchor: MapAnchor.Center,
     battles: [{ battleKey: 'elite-four-drake', x: 50, y: 38.17 }],
     transitions: [
-        { height: 16, location: "Steven's Room", width: 16, x: 50, y: 17.86 },
-        { height: 16, location: "Glacia's Room", width: 16, x: 50, y: 96.43 },
+        { height: 32, location: "Steven's Room", width: 32, x: 50, y: 16.07 },
+        { height: 32, location: "Glacia's Room", width: 32, x: 50, y: 92.86 },
     ],
 };
 

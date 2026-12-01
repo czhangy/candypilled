@@ -10,12 +10,12 @@ const DESERT_RUINS: Location = {
     methodSplits: [{ method: EncounterMethod.Static, split: 'Wallace' }],
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Route 111',
             subarea: 'Desert',
-            width: 16,
+            width: 32,
             x: 50,
-            y: 89.39,
+            y: 91.4,
         },
     ],
 };

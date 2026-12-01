@@ -8,7 +8,7 @@ const RUSTBORO_GYM: Location = {
     mapAnchor: MapAnchor.Center,
     transitions: [
         {
-            height: 16,
+            height: 32,
             location: 'Rustboro City',
             width: 32,
             x: 54.55,

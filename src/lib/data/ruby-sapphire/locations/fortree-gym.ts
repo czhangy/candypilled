@@ -14,7 +14,7 @@ const FORTREE_GYM: Location = {
         { battleKey: 'leader-winona', x: 22.5, y: 5.38 },
     ],
     transitions: [
-        { height: 16, location: 'Fortree City', width: 32, x: 15, y: 98 },
+        { height: 32, location: 'Fortree City', width: 32, x: 15, y: 98 },
     ],
 };
 

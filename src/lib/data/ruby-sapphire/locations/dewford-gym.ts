@@ -29,7 +29,7 @@ const DEWFORD_GYM: Location = {
         },
     ],
     transitions: [
-        { height: 16, location: 'Dewford Town', width: 32, x: 33.33, y: 98.21 },
+        { height: 32, location: 'Dewford Town', width: 32, x: 33.33, y: 98.21 },
     ],
 };
 

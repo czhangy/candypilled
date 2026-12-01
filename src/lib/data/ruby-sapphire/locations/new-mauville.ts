@@ -16,19 +16,19 @@ const NEW_MAUVILLE: Location = {
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Winona' }],
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'New Mauville',
                     subarea: 'Interior',
-                    width: 16,
+                    width: 32,
                     x: 50,
-                    y: 16.67,
+                    y: 12.5,
                 },
                 {
-                    height: 16,
+                    height: 32,
                     location: 'Route 110',
-                    width: 16,
+                    width: 32,
                     x: 50,
-                    y: 72.22,
+                    y: 79.86,
                 },
             ],
         },
@@ -43,10 +43,10 @@ const NEW_MAUVILLE: Location = {
             ],
             transitions: [
                 {
-                    height: 16,
+                    height: 32,
                     location: 'New Mauville',
                     subarea: 'Entrance',
-                    width: 16,
+                    width: 32,
                     x: 79.27,
                     y: 81.71,
                 },

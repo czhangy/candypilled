@@ -7,7 +7,14 @@ const LITTLEROOT_TOWN: Location = {
     map: littlerootTown,
     mapAnchor: MapAnchor.Center,
     transitions: [
-        { height: 16, location: 'Route 101', width: 32, x: 55, y: 2.5 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 101',
+            width: 320,
+            x: 50,
+            y: -3.12,
+        },
     ],
 };
 
