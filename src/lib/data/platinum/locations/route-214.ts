@@ -91,6 +91,39 @@ const ROUTE_214: Location = {
             y: 82.36,
         },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 1536,
+            location: 'Spring Path',
+            width: 20,
+            x: 101.95,
+            y: 50,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Veilstone City',
+            width: 512,
+            x: 50.0,
+            y: -0.65,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Valor Lakefront',
+            width: 512,
+            x: 50.0,
+            y: 100.65,
+        },
+        {
+            height: 32,
+            location: 'Ruin Maniac Cave',
+            width: 32,
+            x: 26.37,
+            y: 31.84,
+        },
+    ],
 };
 
 export default ROUTE_214;

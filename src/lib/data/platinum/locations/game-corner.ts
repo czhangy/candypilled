@@ -6,6 +6,9 @@ const GAME_CORNER: Location = {
     name: 'Game Corner',
     map: gameCorner,
     mapAnchor: MapAnchor.Center,
+    transitions: [
+        { height: 32, location: 'Veilstone City', width: 32, x: 30, y: 94.34 },
+    ],
 };
 
 export default GAME_CORNER;

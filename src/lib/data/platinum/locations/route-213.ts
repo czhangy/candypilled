@@ -84,6 +84,24 @@ const ROUTE_213: Location = {
             y: 90.72,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Footstep House',
+            width: 32,
+            x: 24.48,
+            y: 53.91,
+        },
+        { height: 32, location: 'Grand Lake', width: 32, x: 69.27, y: 28.91 },
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Pastoria City',
+            width: 20,
+            x: -0.65,
+            y: 50.0,
+        },
+    ],
 };
 
 export default ROUTE_213;

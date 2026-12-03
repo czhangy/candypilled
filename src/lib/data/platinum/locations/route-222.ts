@@ -9,6 +9,32 @@ const ROUTE_222: Location = {
             name: 'Main',
             map: route222Main,
             mapAnchor: MapAnchor.Left,
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 512,
+                    location: 'Valor Lakefront',
+                    width: 20,
+                    x: -0.65,
+                    y: 50.0,
+                },
+                {
+                    direction: 'right',
+                    height: 512,
+                    location: 'Sunyshore City',
+                    width: 20,
+                    x: 100.65,
+                    y: 50.0,
+                },
+                {
+                    height: 32,
+                    location: 'Route 222',
+                    subarea: 'Pikachu Fan Club',
+                    width: 32,
+                    x: 61.98,
+                    y: 51.17,
+                },
+            ],
             encountersKey: 'sinnoh-route-222',
             items: [
                 {
@@ -109,6 +135,16 @@ const ROUTE_222: Location = {
             name: 'Pikachu Fan Club',
             map: route222PikachuFanClub,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 222',
+                    subarea: 'Main',
+                    width: 32,
+                    x: 38.89,
+                    y: 91.59,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'poke-kid-janet',

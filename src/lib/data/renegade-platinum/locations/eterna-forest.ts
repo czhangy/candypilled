@@ -93,7 +93,7 @@ const ETERNA_FOREST: Location = {
         {
             name: 'Exterior',
             map: eternaForestExterior,
-            mapAnchor: MapAnchor.BottomRight,
+            mapAnchor: MapAnchor.BottomLeft,
             encountersKey: 'eterna-forest',
             items: [
                 {

@@ -74,6 +74,40 @@ const ROUTE_206: Location = {
             y: 35.99,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Eterna City',
+            width: 512,
+            x: 50,
+            y: -0.49,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 207',
+            width: 512,
+            x: 50.0,
+            y: 100.49,
+        },
+        {
+            height: 32,
+            location: 'Wayward Cave',
+            subarea: '1F',
+            width: 32,
+            x: 35.94,
+            y: 27.73,
+        },
+        {
+            height: 32,
+            location: 'Wayward Cave',
+            subarea: '1F',
+            width: 32,
+            x: 70.31,
+            y: 24.56,
+        },
+    ],
 };
 
 export default ROUTE_206;

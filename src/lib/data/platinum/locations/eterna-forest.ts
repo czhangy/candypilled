@@ -12,6 +12,34 @@ const ETERNA_FOREST: Location = {
             name: 'Interior',
             map: eternaForestInterior,
             mapAnchor: MapAnchor.BottomLeft,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Old Chateau',
+                    subarea: 'Entrance',
+                    width: 32,
+                    x: 77.6,
+                    y: 15.62,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Route 205',
+                    subarea: 'South',
+                    width: 1536,
+                    x: 50,
+                    y: 100.65,
+                },
+                {
+                    direction: 'right',
+                    height: 1536,
+                    location: 'Route 205',
+                    subarea: 'North',
+                    width: 20,
+                    x: 100.65,
+                    y: 50,
+                },
+            ],
             encountersKey: 'eterna-forest-interior',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
@@ -59,7 +87,27 @@ const ETERNA_FOREST: Location = {
         {
             name: 'Exterior',
             map: eternaForestExterior,
-            mapAnchor: MapAnchor.BottomRight,
+            mapAnchor: MapAnchor.BottomLeft,
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Route 205',
+                    subarea: 'South',
+                    width: 1024,
+                    x: 50,
+                    y: 100.98,
+                },
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Route 205',
+                    subarea: 'North',
+                    width: 20,
+                    x: 100.98,
+                    y: 50,
+                },
+            ],
             encountersKey: 'eterna-forest-exterior',
             methodSplits: [
                 { method: EncounterMethod.HoneyTree, split: 'Fantina' },

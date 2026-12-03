@@ -87,7 +87,7 @@ const ETERNA_FOREST: Location = {
         {
             name: 'Exterior',
             map: eternaForestExterior,
-            mapAnchor: MapAnchor.Bottom,
+            mapAnchor: MapAnchor.BottomLeft,
             encountersKey: 'eterna-forest-exterior',
             methodSplits: [
                 { method: EncounterMethod.HoneyTree, split: 'Maylene' },

@@ -12,6 +12,16 @@ const TWINLEAF_TOWN: Location = {
         { method: EncounterMethod.GoodRod, split: 'Maylene' },
         { method: EncounterMethod.OldRod, split: 'Roark' },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 201',
+            width: 512,
+            x: 50.0,
+            y: -1.95,
+        },
+    ],
 };
 
 export default TWINLEAF_TOWN;

@@ -12,6 +12,24 @@ const LAKE_VALOR: Location = {
             name: 'Pre-Giratina',
             map: lakeValorPreGiratina,
             mapAnchor: MapAnchor.TopRight,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Valor Lakefront',
+                    width: 20,
+                    x: 100.98,
+                    y: 50.0,
+                },
+                {
+                    height: 32,
+                    location: 'Valor Cavern',
+                    subarea: 'Pre-Giratina',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.39,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-f-lake-valor',
@@ -34,6 +52,24 @@ const LAKE_VALOR: Location = {
             name: 'Post-Giratina',
             map: lakeValorPostGiratina,
             mapAnchor: MapAnchor.TopRight,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Valor Lakefront',
+                    width: 20,
+                    x: 100.98,
+                    y: 50.0,
+                },
+                {
+                    height: 32,
+                    location: 'Valor Cavern',
+                    subarea: 'Post-Giratina',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.39,
+                },
+            ],
             encountersKey: 'lake-valor-area',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Volkner' },

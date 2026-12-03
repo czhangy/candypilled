@@ -18,6 +18,40 @@ const ROUTE_210: Location = {
             name: 'South',
             map: route210South,
             mapAnchor: MapAnchor.Bottom,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Café Cabin',
+                    width: 32,
+                    x: 70.51,
+                    y: 25.1,
+                },
+                {
+                    direction: 'right',
+                    height: 1024,
+                    location: 'Route 215',
+                    width: 20,
+                    x: 101.95,
+                    y: 50.0,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Solaceon Town',
+                    width: 512,
+                    x: 50.0,
+                    y: 100.98,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Route 210',
+                    subarea: 'North',
+                    width: 512,
+                    x: 50.0,
+                    y: -0.98,
+                },
+            ],
             encountersKey: 'sinnoh-route-210-south-towards-solaceon-town',
             items: [
                 {
@@ -85,6 +119,26 @@ const ROUTE_210: Location = {
             name: 'North',
             map: route210North,
             mapAnchor: MapAnchor.BottomRight,
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 1024,
+                    location: 'Celestic Town',
+                    subarea: 'Town',
+                    width: 20,
+                    x: -0.65,
+                    y: 50,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Route 210',
+                    subarea: 'South',
+                    width: 1536,
+                    x: 50.0,
+                    y: 100.98,
+                },
+            ],
             encountersKey: 'sinnoh-route-210-west-towards-celestic-town',
             items: [
                 {

@@ -25,6 +25,7 @@ import FUEGO_IRONWORKS from '@/lib/data/platinum/locations/fuego-ironworks';
 import GALACTIC_HQ from '@/lib/data/platinum/locations/galactic-hq';
 import GAME_CORNER from '@/lib/data/platinum/locations/game-corner';
 import GLOBAL_TERMINAL from '@/lib/data/platinum/locations/global-terminal';
+import GRAND_LAKE from '@/lib/data/platinum/locations/grand-lake';
 import GREAT_MARSH from '@/lib/data/platinum/locations/great-marsh';
 import HEARTHOME_CITY from '@/lib/data/platinum/locations/hearthome-city';
 import HEARTHOME_GYM from '@/lib/data/platinum/locations/hearthome-gym';
@@ -82,6 +83,7 @@ import SNOWPOINT_GYM from '@/lib/data/platinum/locations/snowpoint-gym';
 import SOLACEON_RUINS from '@/lib/data/platinum/locations/solaceon-ruins';
 import SOLACEON_TOWN from '@/lib/data/platinum/locations/solaceon-town';
 import SPEAR_PILLAR from '@/lib/data/platinum/locations/spear-pillar';
+import SPRING_PATH from '@/lib/data/platinum/locations/spring-path';
 import SUNYSHORE_CITY from '@/lib/data/platinum/locations/sunyshore-city';
 import SUNYSHORE_GYM from '@/lib/data/platinum/locations/sunyshore-gym';
 import SUNYSHORE_MARKET from '@/lib/data/platinum/locations/sunyshore-market';
@@ -131,6 +133,7 @@ export const LOCATIONS: Location[] = [
     GALACTIC_HQ,
     GAME_CORNER,
     GLOBAL_TERMINAL,
+    GRAND_LAKE,
     GREAT_MARSH,
     HEARTHOME_CITY,
     HEARTHOME_GYM,
@@ -188,6 +191,7 @@ export const LOCATIONS: Location[] = [
     SOLACEON_RUINS,
     SOLACEON_TOWN,
     SPEAR_PILLAR,
+    SPRING_PATH,
     SUNYSHORE_CITY,
     SUNYSHORE_GYM,
     SUNYSHORE_MARKET,

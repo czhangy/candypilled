@@ -15,6 +15,32 @@ const ROUTE_201: Location = {
             y: 72.07,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Verity Lakefront',
+            width: 20,
+            x: -0.98,
+            y: 50.0,
+        },
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Sandgem Town',
+            width: 20,
+            x: 100.98,
+            y: 50.0,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Twinleaf Town',
+            width: 1024,
+            x: 50.0,
+            y: 101.95,
+        },
+    ],
 };
 
 export default ROUTE_201;

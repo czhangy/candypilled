@@ -96,6 +96,25 @@ const ROUTE_215: Location = {
             fieldCondition: FieldCondition.Rain,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Route 210',
+            subarea: 'South',
+            width: 20,
+            x: -0.65,
+            y: 50.0,
+        },
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Veilstone City',
+            width: 20,
+            x: 100.65,
+            y: 50.0,
+        },
+    ],
 };
 
 export default ROUTE_215;

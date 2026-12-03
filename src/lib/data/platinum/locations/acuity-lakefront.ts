@@ -8,6 +8,32 @@ const ACUITY_LAKEFRONT: Location = {
     mapAnchor: MapAnchor.BottomLeft,
     encountersKey: 'acuity-lakefront',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Candice' }],
+    transitions: [
+        {
+            direction: 'right',
+            height: 512,
+            location: 'Snowpoint City',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Lake Acuity',
+            width: 1024,
+            x: 50,
+            y: -1.95,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 217',
+            width: 1024,
+            x: 50,
+            y: 101.95,
+        },
+    ],
 };
 
 export default ACUITY_LAKEFRONT;
