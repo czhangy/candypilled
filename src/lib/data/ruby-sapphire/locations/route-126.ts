@@ -28,7 +28,6 @@ const ROUTE_126: Location = {
             x: 50,
             y: -0.78,
         },
-        ,
         {
             direction: 'right',
             height: 1280,

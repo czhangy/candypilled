@@ -43,8 +43,6 @@ const SAFARI_ZONE: Location = {
                     x: -1.56,
                     y: 50,
                 },
-                ,
-                ,
                 {
                     height: 32,
                     location: 'Route 121',
@@ -70,8 +68,6 @@ const SAFARI_ZONE: Location = {
                     x: 101.56,
                     y: 50,
                 },
-                ,
-                ,
                 {
                     direction: 'up',
                     height: 20,
@@ -81,7 +77,6 @@ const SAFARI_ZONE: Location = {
                     x: 50,
                     y: -1.56,
                 },
-                ,
             ],
         },
         {
@@ -100,7 +95,6 @@ const SAFARI_ZONE: Location = {
                     x: 50,
                     y: 101.56,
                 },
-                ,
             ],
         },
         {

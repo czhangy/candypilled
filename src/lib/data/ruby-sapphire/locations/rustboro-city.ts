@@ -39,7 +39,6 @@ const RUSTBORO_CITY: Location = {
             x: 50,
             y: 101.04,
         },
-        ,
     ],
 };
 

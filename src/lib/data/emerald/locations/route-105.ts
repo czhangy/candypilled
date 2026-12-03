@@ -69,7 +69,6 @@ const ROUTE_105: Location = {
             x: 50,
             y: 100.78,
         },
-        ,
     ],
 };
 

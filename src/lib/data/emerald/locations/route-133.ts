@@ -67,7 +67,6 @@ const ROUTE_133: Location = {
             x: -0.78,
             y: 50,
         },
-        ,
     ],
 };
 

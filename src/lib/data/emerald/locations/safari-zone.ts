@@ -75,7 +75,6 @@ const SAFARI_ZONE: Location = {
                     x: 50,
                     y: -1.56,
                 },
-                ,
             ],
         },
         {
@@ -100,7 +99,6 @@ const SAFARI_ZONE: Location = {
                     x: 50,
                     y: 101.56,
                 },
-                ,
             ],
         },
         {
