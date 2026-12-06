@@ -12,6 +12,33 @@ const VEILSTONE_CITY: Location = {
             name: 'City',
             map: veilstoneCity,
             mapAnchor: MapAnchor.TopLeft,
+            shops: [
+                {
+                    currency: 'coins',
+                    items: [
+                        { cost: 1000, slug: 'focus-sash' },
+                        { cost: 1000, slug: 'wide-lens' },
+                        { cost: 1000, slug: 'zoom-lens' },
+                        { cost: 1000, slug: 'metronome' },
+                        { cost: 1000, slug: 'light-clay' },
+                        { cost: 1000, slug: 'expert-belt' },
+                        { cost: 1000, slug: 'muscle-band' },
+                        { cost: 1000, slug: 'wise-glasses' },
+                        { cost: 1000, slug: 'life-orb' },
+                        { cost: 1000, slug: 'toxic-orb' },
+                        { cost: 1000, slug: 'flame-orb' },
+                        { cost: 1000, slug: 'leftovers' },
+                        { cost: 1000, slug: 'mental-herb' },
+                        { cost: 1000, slug: 'power-herb' },
+                        { cost: 1000, slug: 'white-herb' },
+                        { cost: 2000, slug: 'king-s-rock' },
+                        { cost: 2000, slug: 'metal-coat' },
+                        { cost: 2000, slug: 'deep-sea-tooth' },
+                        { cost: 2000, slug: 'deep-sea-scale' },
+                    ],
+                    name: 'Prize Exchange',
+                },
+            ],
             items: [
                 {
                     category: ItemCategory.KeyItem,

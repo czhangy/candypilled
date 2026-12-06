@@ -56,7 +56,7 @@ type PokedexTileProps = (
     onSelectSpecies: (species: string) => void;
     onSelectSpeciesLink: (species: string) => void;
     originalSpecies?: string;
-    species?: string;
+    species: string;
     usedLocations: string[];
     variant: string;
 };
@@ -119,8 +119,6 @@ const PokedexTile: React.FC<PokedexTileProps> = ({
             return;
         }
 
-        if (!defaultCatchSpecies) return;
-
         const level = rest.minLevel ?? DEFAULT_CATCH_LEVEL;
         rest.onAddPokemon({
             ability: (PokemonHelpers.getPokemonAbilities(
@@ -155,29 +153,25 @@ const PokedexTile: React.FC<PokedexTileProps> = ({
     // RENDERING
     // -------------------------------------------------------------------------
 
-    const pokemon = species
-        ? PokemonHelpers.getPokemonData(game.dataSource, species)
-        : undefined;
-    const sprite = species
-        ? PokemonHelpers.getPokemonSprite(game.dataSource, species, variant)
-        : undefined;
-    const types = species
-        ? (PokemonHelpers.getPokemonTypes(
-              game.dataSource,
-              species,
-              generation
-          ) ?? [])
-        : [];
-    const abilities = species
-        ? PokemonHelpers.getPokemonAbilities(
-              game.dataSource,
-              species,
-              generation
-          )
-        : undefined;
-    const abilityChanges = species
-        ? PokemonHelpers.getAbilityChanges(game.dataSource, species, generation)
-        : undefined;
+    const pokemon = PokemonHelpers.getPokemonData(game.dataSource, species);
+    const sprite = PokemonHelpers.getPokemonSprite(
+        game.dataSource,
+        species,
+        variant
+    );
+    const types =
+        PokemonHelpers.getPokemonTypes(game.dataSource, species, generation) ??
+        [];
+    const abilities = PokemonHelpers.getPokemonAbilities(
+        game.dataSource,
+        species,
+        generation
+    );
+    const abilityChanges = PokemonHelpers.getAbilityChanges(
+        game.dataSource,
+        species,
+        generation
+    );
     const abilityEntries: AbilityEntry[] = abilities
         ? [
               { changed: abilityChanges?.slot1, slug: abilities.slot1 },
@@ -200,36 +194,37 @@ const PokedexTile: React.FC<PokedexTileProps> = ({
                   : []),
           ]
         : [];
-    const catchRate = species
-        ? PokemonHelpers.getPokemonCatchRate(game.dataSource, species)
-        : undefined;
-    const catchRateChanged = species
-        ? PokemonHelpers.isCatchRateChanged(game.dataSource, species)
-        : false;
+    const catchRate = PokemonHelpers.getPokemonCatchRate(
+        game.dataSource,
+        species
+    );
+    const catchRateChanged = PokemonHelpers.isCatchRateChanged(
+        game.dataSource,
+        species
+    );
     const hideTradeEvos = settings['disable-trade-evos'] ?? false;
-    const evolutionLine = species
-        ? EvolutionHelpers.getFullEvolutionLine(
-              game.dataSource,
-              species,
-              generation
-          )
-        : undefined;
-    const stats = species
-        ? PokemonHelpers.getPokemonStats(game.dataSource, species, generation)
-        : undefined;
-    const statChanges = species
-        ? PokemonHelpers.getStatChanges(game.dataSource, species, generation)
-        : undefined;
-    const learnset = species
-        ? PokemonHelpers.getPokemonLearnset(
-              game.dataSource,
-              species,
-              game.version
-          )
-        : undefined;
+    const evolutionLine = EvolutionHelpers.getFullEvolutionLine(
+        game.dataSource,
+        species,
+        generation
+    );
+    const stats = PokemonHelpers.getPokemonStats(
+        game.dataSource,
+        species,
+        generation
+    );
+    const statChanges = PokemonHelpers.getStatChanges(
+        game.dataSource,
+        species,
+        generation
+    );
+    const learnset = PokemonHelpers.getPokemonLearnset(
+        game.dataSource,
+        species,
+        game.version
+    );
     const highlightedMoves =
         rest.mode === 'catch' &&
-        species &&
         species === originalSpecies &&
         rest.minLevel !== null &&
         rest.maxLevel !== null
@@ -241,17 +236,13 @@ const PokedexTile: React.FC<PokedexTileProps> = ({
                   rest.maxLevel
               )
             : [];
-    const learnsetDifferences = species
-        ? EvolutionHelpers.getLearnsetDifferences(
-              game.dataSource,
-              species,
-              game.version,
-              generation
-          )
-        : [];
-    const locations = species
-        ? EncounterHelpers.getEncounterLocations(game, species)
-        : [];
+    const learnsetDifferences = EvolutionHelpers.getLearnsetDifferences(
+        game.dataSource,
+        species,
+        game.version,
+        generation
+    );
+    const locations = EncounterHelpers.getEncounterLocations(game, species);
     const detailTab =
         (activeDetailTab === 'differences' &&
             learnsetDifferences.length === 0) ||
@@ -320,19 +311,20 @@ const PokedexTile: React.FC<PokedexTileProps> = ({
                     {catchButtonLabel}
                 </button>
             )}
-            <PokemonSummary
-                abilityEntries={abilityEntries}
-                catchRate={catchRate}
-                catchRateChanged={catchRateChanged}
-                interactive={rest.mode !== 'choose'}
-                interactiveSpecies={rest.mode !== 'choose'}
-                onSelectAbility={onSelectAbility}
-                onSelectSpecies={onSelectSpeciesLink}
-                placeholder={`Select a Pokémon to view its details or ${rest.mode} it`}
-                pokemon={pokemon}
-                sprite={sprite}
-                types={types}
-            />
+            {pokemon && (
+                <PokemonSummary
+                    abilityEntries={abilityEntries}
+                    catchRate={catchRate}
+                    catchRateChanged={catchRateChanged}
+                    interactive={rest.mode !== 'choose'}
+                    interactiveSpecies={rest.mode !== 'choose'}
+                    onSelectAbility={onSelectAbility}
+                    onSelectSpecies={onSelectSpeciesLink}
+                    pokemon={pokemon}
+                    sprite={sprite}
+                    types={types}
+                />
+            )}
             <EvolutionLine
                 currentSlug={species}
                 dataSource={game.dataSource}

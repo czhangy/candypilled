@@ -133,6 +133,12 @@ const ROUTE_210: Location = {
             name: 'North',
             map: { male: route210NorthDawn, female: route210NorthLucas },
             mapAnchor: MapAnchor.BottomRight,
+            tutorMoves: [
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'draco-meteor',
+                },
+            ],
             encountersKey: 'sinnoh-route-210-north',
             items: [
                 {

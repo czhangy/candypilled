@@ -6,6 +6,13 @@ const POKEMON_DAY_CARE: Location = {
     name: 'Pokémon Day Care',
     map: pokemonDayCare,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [{ cost: 5000, slug: 'ev-berries' }],
+            name: 'Farmer',
+        },
+    ],
     transitions: [
         {
             height: 32,

@@ -3092,6 +3092,7 @@ export type ItemSlug =
     | 'energy-root'
     | 'enigma-berry'
     | 'escape-rope'
+    | 'ev-berries'
     | 'everstone'
     | 'eviolite'
     | 'exp-share'

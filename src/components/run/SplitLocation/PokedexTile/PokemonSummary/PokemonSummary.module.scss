@@ -7,12 +7,6 @@ $label-width: 5.5rem;
     display: flex;
     min-height: 10rem;
 
-    &--empty {
-        align-items: center;
-        justify-content: center;
-        padding: 1.5rem;
-    }
-
     .left {
         align-items: center;
         display: flex;
@@ -190,11 +184,5 @@ $label-width: 5.5rem;
                 transition: none;
             }
         }
-    }
-
-    .placeholder {
-        color: $text-dim;
-        font-size: 0.85rem;
-        text-align: center;
     }
 }

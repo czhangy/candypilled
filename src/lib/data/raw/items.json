@@ -8344,5 +8344,20 @@
                 "description": "Teaches Natural Gift to a compatible Pokémon."
             }
         ]
+    },
+    "ev-berries": {
+        "slug": "ev-berries",
+        "name": "EV Berries",
+        "category": "gameplay",
+        "effect": "A bundle of 15 each of the six EV-reducing berries.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/ev-berries.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "A bundle of 15 each of the Pomeg, Kelpsy, Qualot, Hondew, Grepa and Tamato Berries, sold by the Farmer in the Solaceon Day Care."
+            }
+        ]
     }
 }

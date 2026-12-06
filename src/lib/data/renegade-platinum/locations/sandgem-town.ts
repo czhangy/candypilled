@@ -12,6 +12,18 @@ const SANDGEM_TOWN: Location = {
             name: 'Town',
             map: sandgemTownTown,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 50, slug: 'poke-ball' },
+                        { cost: 300, slug: 'potion' },
+                        { cost: 100, slug: 'antidote' },
+                        { cost: 200, slug: 'paralyze-heal' },
+                    ],
+                    name: 'Poké Mart',
+                },
+            ],
             items: [
                 {
                     category: ItemCategory.KeyItem,

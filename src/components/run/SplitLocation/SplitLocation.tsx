@@ -516,11 +516,13 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
     const visibleEncounters = allEncountersHidden
         ? undefined
         : section.encounters;
-    const hasLowerSection =
+    const hasLeftColumn =
         !!visibleEncounters ||
         section.items.length > 0 ||
-        section.shops.length > 0 ||
         section.tutorMoves.length > 0;
+    const displayedSpecies = speciesOverride ?? selectedEncounter?.species;
+    const hasRightColumn = !!displayedSpecies || section.shops.length > 0;
+    const hasLowerSection = hasLeftColumn || hasRightColumn;
 
     // -------------------------------------------------------------------------
     // MARKUP
@@ -663,55 +665,62 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                             )}
                             {hasLowerSection && (
                                 <div className={styles['lower-section']}>
-                                    <div className={styles['left-column']}>
-                                        {visibleEncounters && (
-                                            <EncounterTable
-                                                badgeAssetFolder={
-                                                    game.badgeAssetFolder
-                                                }
-                                                caughtHere={encounter}
-                                                dataSource={game.dataSource}
-                                                dupes={dupes}
-                                                encounters={visibleEncounters}
-                                                generation={game.generation}
-                                                isMissed={isMissed}
-                                                methodSplits={
-                                                    section.methodSplits
-                                                }
-                                                onSelectEncounter={
-                                                    handleEncounterSelect
-                                                }
-                                                onToggleMissed={
-                                                    handleToggleMissed
-                                                }
-                                                selectedSpecies={
-                                                    selectedEncounter?.species
-                                                }
-                                            />
-                                        )}
-                                        {section.items.length > 0 && (
-                                            <div className={styles.items}>
-                                                <ItemTable
+                                    {hasLeftColumn && (
+                                        <div className={styles['left-column']}>
+                                            {visibleEncounters && (
+                                                <EncounterTable
+                                                    badgeAssetFolder={
+                                                        game.badgeAssetFolder
+                                                    }
+                                                    caughtHere={encounter}
                                                     dataSource={game.dataSource}
-                                                    items={section.items}
-                                                />
-                                            </div>
-                                        )}
-                                        {section.tutorMoves.length > 0 && (
-                                            <div className={styles.tutors}>
-                                                <TutorTable
-                                                    dataSource={game.dataSource}
-                                                    tutorMoves={
-                                                        section.tutorMoves
+                                                    dupes={dupes}
+                                                    encounters={
+                                                        visibleEncounters
+                                                    }
+                                                    generation={game.generation}
+                                                    isMissed={isMissed}
+                                                    methodSplits={
+                                                        section.methodSplits
+                                                    }
+                                                    onSelectEncounter={
+                                                        handleEncounterSelect
+                                                    }
+                                                    onToggleMissed={
+                                                        handleToggleMissed
+                                                    }
+                                                    selectedSpecies={
+                                                        selectedEncounter?.species
                                                     }
                                                 />
-                                            </div>
-                                        )}
-                                    </div>
-                                    {(visibleEncounters ||
-                                        section.shops.length > 0) && (
+                                            )}
+                                            {section.items.length > 0 && (
+                                                <div className={styles.items}>
+                                                    <ItemTable
+                                                        dataSource={
+                                                            game.dataSource
+                                                        }
+                                                        items={section.items}
+                                                    />
+                                                </div>
+                                            )}
+                                            {section.tutorMoves.length > 0 && (
+                                                <div className={styles.tutors}>
+                                                    <TutorTable
+                                                        dataSource={
+                                                            game.dataSource
+                                                        }
+                                                        tutorMoves={
+                                                            section.tutorMoves
+                                                        }
+                                                    />
+                                                </div>
+                                            )}
+                                        </div>
+                                    )}
+                                    {hasRightColumn && (
                                         <div className={styles['right-column']}>
-                                            {visibleEncounters && (
+                                            {displayedSpecies && (
                                                 <div className={styles.pokedex}>
                                                     <PokedexTile
                                                         dupes={dupes}
@@ -767,8 +776,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                                                             selectedEncounter?.species
                                                         }
                                                         species={
-                                                            speciesOverride ??
-                                                            selectedEncounter?.species
+                                                            displayedSpecies
                                                         }
                                                         usedLocations={
                                                             usedLocations
