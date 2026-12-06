@@ -5,7 +5,7 @@ import { Location } from '@/lib/static/types';
 const SOLACEON_TOWN: Location = {
     name: 'Solaceon Town',
     map: solaceonTown,
-    mapAnchor: MapAnchor.Center,
+    mapAnchor: MapAnchor.BottomLeft,
     items: [
         {
             category: ItemCategory.Berry,
