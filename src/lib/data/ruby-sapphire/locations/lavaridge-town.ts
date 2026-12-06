@@ -6,6 +6,33 @@ const LAVARIDGE_TOWN: Location = {
     name: 'Lavaridge Town',
     map: lavaridgeTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 600, slug: 'great-ball' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 250, slug: 'burn-heal' },
+                { cost: 1500, slug: 'revive' },
+                { cost: 500, slug: 'super-repel' },
+                { cost: 350, slug: 'x-speed' },
+            ],
+            name: 'Poké Mart',
+        },
+        {
+            currency: 'money',
+            items: [
+                { cost: 500, slug: 'energy-powder' },
+                { cost: 800, slug: 'energy-root' },
+                { cost: 450, slug: 'heal-powder' },
+                { cost: 2800, slug: 'revival-herb' },
+            ],
+            name: 'Herb Shop',
+        },
+    ],
     encountersKey: 'lavaridge-town',
     methodSplits: [{ method: EncounterMethod.Egg, split: 'Flannery' }],
     transitions: [

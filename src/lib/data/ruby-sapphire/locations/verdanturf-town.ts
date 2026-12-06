@@ -6,6 +6,25 @@ const VERDANTURF_TOWN: Location = {
     name: 'Verdanturf Town',
     map: verdanturfTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 600, slug: 'great-ball' },
+                { cost: 1000, slug: 'nest-ball' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 250, slug: 'burn-heal' },
+                { cost: 250, slug: 'ice-heal' },
+                { cost: 350, slug: 'repel' },
+                { cost: 350, slug: 'x-sp-atk' },
+                { cost: 1000, slug: 'fluffy-tail' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     transitions: [
         { height: 32, location: 'Rusturf Tunnel', width: 32, x: 42.5, y: 5.63 },
         {
