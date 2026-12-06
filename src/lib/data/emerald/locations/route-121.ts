@@ -68,6 +68,40 @@ const ROUTE_121: Location = {
             y: 46.72,
         },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Lilycove City',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Route 120',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 122',
+            width: 1280,
+            x: 50,
+            y: 103.12,
+        },
+        {
+            height: 32,
+            location: 'Safari Zone',
+            subarea: 'Area 1',
+            width: 32,
+            x: 46.88,
+            y: 27.5,
+        },
+    ],
 };
 
 export default ROUTE_121;

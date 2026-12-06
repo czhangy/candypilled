@@ -13,6 +13,23 @@ const SUNYSHORE_GYM: Location = {
             name: 'Room 1',
             map: sunyshoreGymRoom1,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Sunyshore City',
+                    width: 32,
+                    x: 50.41,
+                    y: 96.76,
+                },
+                {
+                    height: 32,
+                    location: 'Sunyshore Gym',
+                    subarea: 'Room 2',
+                    width: 32,
+                    x: 50.41,
+                    y: 10.81,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'school-kid-f-tiera',
@@ -25,6 +42,24 @@ const SUNYSHORE_GYM: Location = {
             name: 'Room 2',
             map: sunyshoreGymRoom2,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Sunyshore Gym',
+                    subarea: 'Room 1',
+                    width: 32,
+                    x: 52.94,
+                    y: 98.08,
+                },
+                {
+                    height: 32,
+                    location: 'Sunyshore Gym',
+                    subarea: 'Room 3',
+                    width: 32,
+                    x: 52.94,
+                    y: 10.58,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'school-kid-m-forrest',
@@ -47,6 +82,16 @@ const SUNYSHORE_GYM: Location = {
             name: 'Room 3',
             map: sunyshoreGymRoom3,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Sunyshore Gym',
+                    subarea: 'Room 2',
+                    width: 32,
+                    x: 49.55,
+                    y: 98.51,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'guitarist-lonnie',

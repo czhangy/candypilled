@@ -7,6 +7,9 @@ const STEVENS_ROOM: Location = {
     map: pokemonLeagueChampionsRoom,
     mapAnchor: MapAnchor.Center,
     battles: [{ battleKey: 'champion-steven', x: 50, y: 41.11 }],
+    transitions: [
+        { height: 32, location: "Drake's Room", width: 32, x: 50, y: 96.15 },
+    ],
 };
 
 export default STEVENS_ROOM;

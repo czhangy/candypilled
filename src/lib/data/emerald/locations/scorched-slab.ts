@@ -6,6 +6,9 @@ const SCORCHED_SLAB: Location = {
     name: 'Scorched Slab',
     map: scorchedSlab,
     mapAnchor: MapAnchor.Center,
+    transitions: [
+        { height: 32, location: 'Route 120', width: 32, x: 50.0, y: 85.94 },
+    ],
 };
 
 export default SCORCHED_SLAB;

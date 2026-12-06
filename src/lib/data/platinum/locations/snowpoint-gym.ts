@@ -43,6 +43,9 @@ const SNOWPOINT_GYM: Location = {
             y: 8.42,
         },
     ],
+    transitions: [
+        { height: 32, location: 'Snowpoint City', width: 32, x: 49.7, y: 98.1 },
+    ],
 };
 
 export default SNOWPOINT_GYM;

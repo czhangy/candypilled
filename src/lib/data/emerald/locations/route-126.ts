@@ -55,6 +55,24 @@ const ROUTE_126: Location = {
             y: 60.43,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 124',
+            width: 1280,
+            x: 50,
+            y: -0.78,
+        },
+        {
+            direction: 'right',
+            height: 1280,
+            location: 'Route 127',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_126;

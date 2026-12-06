@@ -39,6 +39,31 @@ const SNOWPOINT_CITY: Location = {
             y: 9.47,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Acuity Lakefront',
+            width: 20,
+            x: -1.95,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Snowpoint Gym',
+            width: 32,
+            x: 48.44,
+            y: 47.46,
+        },
+        {
+            height: 32,
+            location: 'Snowpoint Temple',
+            subarea: '1F',
+            width: 32,
+            x: 46.88,
+            y: 9.18,
+        },
+    ],
 };
 
 export default SNOWPOINT_CITY;

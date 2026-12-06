@@ -8,6 +8,9 @@ const ISLAND_CAVE: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'island-cave',
     methodSplits: [{ method: EncounterMethod.Static, split: 'Juan' }],
+    transitions: [
+        { height: 32, location: 'Route 105', width: 32, x: 50.0, y: 91.4 },
+    ],
 };
 
 export default ISLAND_CAVE;

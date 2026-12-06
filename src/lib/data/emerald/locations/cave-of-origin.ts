@@ -15,6 +15,23 @@ const CAVE_OF_ORIGIN: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'cave-of-origin-entrance',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Juan' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Cave of Origin',
+                    subarea: '1F',
+                    width: 32,
+                    x: 50.0,
+                    y: 19.71,
+                },
+                {
+                    height: 32,
+                    location: 'Sootopolis City',
+                    width: 32,
+                    x: 50.0,
+                    y: 82.0,
+                },
+            ],
         },
         {
             name: '1F',
@@ -22,6 +39,24 @@ const CAVE_OF_ORIGIN: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'cave-of-origin-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Juan' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Cave of Origin',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 63.04,
+                    y: 23.91,
+                },
+                {
+                    height: 32,
+                    location: 'Cave of Origin',
+                    subarea: 'Entrance',
+                    width: 32,
+                    x: 50.0,
+                    y: 79.62,
+                },
+            ],
         },
         {
             name: 'B1F',
@@ -29,6 +64,16 @@ const CAVE_OF_ORIGIN: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'cave-of-origin-b1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Juan' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Cave of Origin',
+                    subarea: '1F',
+                    width: 32,
+                    x: 50.26,
+                    y: 16.12,
+                },
+            ],
         },
     ],
 };

@@ -40,6 +40,24 @@ const ROUTE_129: Location = {
             y: 68.36,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 128',
+            width: 1280,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 130',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_129;

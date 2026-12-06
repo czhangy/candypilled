@@ -20,6 +20,23 @@ const SNOWPOINT_TEMPLE: Location = {
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint City',
+                    width: 32,
+                    x: 50,
+                    y: 89.84,
+                },
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 76.47,
+                    y: 21.29,
+                },
+            ],
         },
         {
             name: 'B1F',
@@ -28,6 +45,24 @@ const SNOWPOINT_TEMPLE: Location = {
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: '1F',
+                    width: 32,
+                    x: 35.2,
+                    y: 21.29,
+                },
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B2F',
+                    width: 32,
+                    x: 76.3,
+                    y: 21.29,
+                },
             ],
         },
         {
@@ -38,6 +73,24 @@ const SNOWPOINT_TEMPLE: Location = {
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 44.0,
+                    y: 20.04,
+                },
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B3F',
+                    width: 32,
+                    x: 72.0,
+                    y: 20.04,
+                },
+            ],
         },
         {
             name: 'B3F',
@@ -46,6 +99,24 @@ const SNOWPOINT_TEMPLE: Location = {
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B2F',
+                    width: 32,
+                    x: 44.3,
+                    y: 19.6,
+                },
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B4F',
+                    width: 32,
+                    x: 72.2,
+                    y: 19.6,
+                },
             ],
         },
         {
@@ -56,6 +127,24 @@ const SNOWPOINT_TEMPLE: Location = {
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B3F',
+                    width: 32,
+                    x: 44.4,
+                    y: 15.3,
+                },
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B5F',
+                    width: 32,
+                    x: 72.2,
+                    y: 15.3,
+                },
+            ],
         },
         {
             name: 'B5F',
@@ -64,6 +153,16 @@ const SNOWPOINT_TEMPLE: Location = {
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Snowpoint Temple',
+                    subarea: 'B4F',
+                    width: 32,
+                    x: 47.7,
+                    y: 14.9,
+                },
             ],
         },
     ],

@@ -14,6 +14,24 @@ const OREBURGH_MINE: Location = {
             mapAnchor: MapAnchor.Top,
             encountersKey: 'oreburgh-mine',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Roark' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh City',
+                    subarea: 'City',
+                    width: 32,
+                    x: 49.63,
+                    y: 4.69,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh Mine',
+                    subarea: 'B2F',
+                    width: 32,
+                    x: 49.63,
+                    y: 71.09,
+                },
+            ],
         },
         {
             name: 'B2F',
@@ -31,6 +49,16 @@ const OREBURGH_MINE: Location = {
                     battleKey: 'worker-mason',
                     x: 82.91,
                     y: 62.7,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh Mine',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 48.44,
+                    y: 3.91,
                 },
             ],
         },

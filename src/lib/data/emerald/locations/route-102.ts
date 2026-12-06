@@ -36,6 +36,24 @@ const ROUTE_102: Location = {
             y: 36.36,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Petalburg City',
+            width: 20,
+            x: -1.25,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Oldale Town',
+            width: 20,
+            x: 101.25,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_102;

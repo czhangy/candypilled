@@ -25,6 +25,33 @@ const ROUTE_209: Location = {
             name: 'Main',
             map: route209,
             mapAnchor: MapAnchor.BottomLeft,
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 1024,
+                    location: 'Hearthome City',
+                    subarea: 'Gate',
+                    width: 20,
+                    x: -0.98,
+                    y: 50,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Solaceon Town',
+                    width: 1024,
+                    x: 50.0,
+                    y: -0.98,
+                },
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 1F',
+                    width: 32,
+                    x: 88.28,
+                    y: 13.67,
+                },
+            ],
             encountersKey: 'sinnoh-route-209',
             items: [
                 {
@@ -106,6 +133,24 @@ const ROUTE_209: Location = {
             name: 'Tower 1F',
             map: lostTower1f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Main',
+                    width: 32,
+                    x: 49.28,
+                    y: 96.22,
+                },
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 2F',
+                    width: 32,
+                    x: 38.65,
+                    y: 15.14,
+                },
+            ],
             encountersKey: 'lost-tower-1f',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -115,6 +160,24 @@ const ROUTE_209: Location = {
             name: 'Tower 2F',
             map: lostTower2f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 3F',
+                    width: 32,
+                    x: 38.65,
+                    y: 15.38,
+                },
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 1F',
+                    width: 32,
+                    x: 69.57,
+                    y: 20.88,
+                },
+            ],
             encountersKey: 'lost-tower-2f',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -131,6 +194,24 @@ const ROUTE_209: Location = {
             name: 'Tower 3F',
             map: lostTower3f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 4F',
+                    width: 32,
+                    x: 38.65,
+                    y: 15.38,
+                },
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 2F',
+                    width: 32,
+                    x: 69.57,
+                    y: 20.88,
+                },
+            ],
             encountersKey: 'lost-tower-3f',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -154,6 +235,24 @@ const ROUTE_209: Location = {
             name: 'Tower 4F',
             map: lostTower4f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 5F',
+                    width: 32,
+                    x: 38.65,
+                    y: 15.38,
+                },
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 3F',
+                    width: 32,
+                    x: 69.57,
+                    y: 20.88,
+                },
+            ],
             encountersKey: 'lost-tower-4f',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -185,6 +284,16 @@ const ROUTE_209: Location = {
             name: 'Tower 5F',
             map: lostTower5f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 209',
+                    subarea: 'Tower 4F',
+                    width: 32,
+                    x: 69.71,
+                    y: 20.6,
+                },
+            ],
             encountersKey: 'lost-tower-5f',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },

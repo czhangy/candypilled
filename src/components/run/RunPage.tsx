@@ -19,6 +19,7 @@ import GenderSelectModal from '@/components/common/GenderSelectModal/GenderSelec
 import StarterSelectModal from '@/components/common/StarterSelectModal/StarterSelectModal';
 import Tabs from '@/components/common/Tabs/Tabs';
 import {
+    AreaRef,
     CaughtPokemon,
     Game,
     PokemonSlug,
@@ -117,6 +118,14 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
     const selectedSpecies = searchParams.get('species') ?? undefined;
     const selectedBattle = searchParams.get('battle') ?? undefined;
     const selectedLocationName = searchParams.get('location') ?? undefined;
+    const selectedSubareaName = searchParams.get('subarea') ?? undefined;
+    const sourceLocationName = searchParams.get('from');
+    const transitionSource: AreaRef | undefined = sourceLocationName
+        ? {
+              location: sourceLocationName,
+              subarea: searchParams.get('fromSubarea') ?? undefined,
+          }
+        : undefined;
 
     const wipeMessage = ArrayHelpers.pickRandom([
         ...DEFAULT_WIPE_MESSAGES,
@@ -260,7 +269,12 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
     };
 
     const handleLocationNameSelect = (locationName: string): void => {
-        updateQueryParams({ location: locationName });
+        updateQueryParams({
+            from: undefined,
+            fromSubarea: undefined,
+            location: locationName,
+            subarea: undefined,
+        });
     };
 
     const handlePokemonDeselect = (): void => {
@@ -277,10 +291,26 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
         );
     };
 
-    const handleLocationSelect = (locationName: string): void => {
+    const handleTransitionSelect = (
+        destination: AreaRef,
+        source: AreaRef | undefined
+    ): void => {
         const params = new URLSearchParams(searchParams.toString());
         params.set('tab', 'locations');
-        params.set('location', locationName);
+        params.set('location', destination.location);
+        const optionalParams: Record<string, string | undefined> = {
+            from: source?.location,
+            fromSubarea: source?.subarea,
+            subarea: destination.subarea,
+        };
+        Object.entries(optionalParams).forEach(([key, value]) => {
+            if (value) {
+                params.set(key, value);
+            } else {
+                params.delete(key);
+            }
+        });
+        params.delete('battle');
         params.delete('pokemon');
         params.delete('subtab');
         params.delete('move');
@@ -289,6 +319,10 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
         params.delete('species');
 
         router.push(`${pathname}?${params.toString()}`);
+    };
+
+    const handleLocationSelect = (locationName: string): void => {
+        handleTransitionSelect({ location: locationName }, undefined);
     };
 
     const handleAbilityLinkClick = (slug: string): void => {
@@ -523,6 +557,7 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
                             onSelectSpecies={handleSpeciesLinkClick}
                             onSelectSplit={handleSplitSelect}
                             onSelectTrainer={handleTrainerLinkClick}
+                            onSelectTransition={handleTransitionSelect}
                             onToggleSplitComplete={handleSplitToggleComplete}
                             run={run}
                             selectedBattleKey={selectedBattle}
@@ -540,10 +575,13 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
                             onSelectMove={handleMoveLinkClick}
                             onSelectSpecies={handleSpeciesLinkClick}
                             onSelectTrainer={handleTrainerLinkClick}
+                            onSelectTransition={handleTransitionSelect}
                             run={run}
                             selectedBattleKey={selectedBattle}
                             selectedLocationName={selectedLocationName}
+                            selectedSubareaName={selectedSubareaName}
                             stickyOffset={stickyHeaderHeight}
+                            transitionSource={transitionSource}
                         />
                     )}
                     {activeTab === 'box' && (

@@ -16,6 +16,33 @@ const SAFARI_ZONE: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'hoenn-safari-zone-se',
             methodSplits: [{ method: EncounterMethod.Grass, split: 'Winona' }],
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 640,
+                    location: 'Safari Zone',
+                    subarea: 'Area 2',
+                    width: 20,
+                    x: -1.56,
+                    y: 50,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Safari Zone',
+                    subarea: 'Area 4',
+                    width: 640,
+                    x: 50,
+                    y: -1.56,
+                },
+                {
+                    height: 32,
+                    location: 'Route 121',
+                    width: 32,
+                    x: 81.25,
+                    y: 83.75,
+                },
+            ],
         },
         {
             name: 'Area 2',
@@ -28,6 +55,26 @@ const SAFARI_ZONE: Location = {
                 { method: EncounterMethod.GoodRod, split: 'Winona' },
                 { method: EncounterMethod.SuperRod, split: 'Winona' },
                 { method: EncounterMethod.Surf, split: 'Winona' },
+            ],
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 640,
+                    location: 'Safari Zone',
+                    subarea: 'Area 1',
+                    width: 20,
+                    x: 101.56,
+                    y: 50,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Safari Zone',
+                    subarea: 'Area 3',
+                    width: 640,
+                    x: 50,
+                    y: -1.56,
+                },
             ],
         },
         {
@@ -42,6 +89,17 @@ const SAFARI_ZONE: Location = {
                 { method: EncounterMethod.SuperRod, split: 'Winona' },
                 { method: EncounterMethod.Surf, split: 'Winona' },
             ],
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Safari Zone',
+                    subarea: 'Area 2',
+                    width: 640,
+                    x: 50,
+                    y: 101.56,
+                },
+            ],
         },
         {
             name: 'Area 4',
@@ -51,6 +109,17 @@ const SAFARI_ZONE: Location = {
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Winona' },
                 { method: EncounterMethod.RockSmash, split: 'Winona' },
+            ],
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Safari Zone',
+                    subarea: 'Area 1',
+                    width: 640,
+                    x: 50,
+                    y: 101.56,
+                },
             ],
         },
     ],

@@ -33,6 +33,15 @@ const VEILSTONE_GYM: Location = {
             y: 6.21,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Veilstone City',
+            width: 32,
+            x: 50.0,
+            y: 97.62,
+        },
+    ],
 };
 
 export default VEILSTONE_GYM;

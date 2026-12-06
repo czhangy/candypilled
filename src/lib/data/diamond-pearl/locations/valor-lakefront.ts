@@ -15,6 +15,43 @@ const VALOR_LAKEFRONT: Location = {
             y: 51.66,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Lake Valor',
+            subarea: 'Pre-Spear Pillar',
+            width: 20,
+            x: -1.95,
+            y: 50,
+        },
+        { height: 32, location: 'Restaurant', width: 48, x: 8.01, y: 86.33 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 214',
+            width: 512,
+            x: 50,
+            y: -0.98,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 213',
+            width: 512,
+            x: 50,
+            y: 100.98,
+        },
+        {
+            direction: 'right',
+            height: 1024,
+            location: 'Route 222',
+            subarea: 'Main',
+            width: 20,
+            x: 101.95,
+            y: 50,
+        },
+    ],
 };
 
 export default VALOR_LAKEFRONT;

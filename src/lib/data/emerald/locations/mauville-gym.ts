@@ -38,6 +38,9 @@ const MAUVILLE_GYM: Location = {
             y: 11.16,
         },
     ],
+    transitions: [
+        { height: 32, location: 'Mauville City', width: 32, x: 50.0, y: 97.62 },
+    ],
 };
 
 export default MAUVILLE_GYM;

@@ -18,6 +18,24 @@ const ROUTE_130: Location = {
         { battleKey: 'swimmer-f-katie', x: 85.62, y: 55.86 },
         { battleKey: 'swimmer-m-rodney', x: 9.38, y: 65.86 },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 129',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 131',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_130;

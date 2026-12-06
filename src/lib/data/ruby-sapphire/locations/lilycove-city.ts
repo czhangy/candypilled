@@ -30,6 +30,42 @@ const LILYCOVE_CITY: Location = {
             y: 18.36,
         },
     ],
+    transitions: [
+        {
+            game: 'Sapphire',
+            height: 32,
+            location: 'Aqua Hideout',
+            subarea: 'Entrance',
+            width: 32,
+            x: 88.13,
+            y: 12.81,
+        },
+        {
+            game: 'Ruby',
+            height: 32,
+            location: 'Magma Hideout',
+            subarea: 'Entrance',
+            width: 32,
+            x: 88.13,
+            y: 12.81,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 124',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 121',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+    ],
 };
 
 export default LILYCOVE_CITY;

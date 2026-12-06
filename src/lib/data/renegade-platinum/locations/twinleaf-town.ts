@@ -19,6 +19,24 @@ const TWINLEAF_TOWN: Location = {
                 { method: EncounterMethod.GoodRod, split: 'Maylene' },
                 { method: EncounterMethod.SuperRod, split: 'Candice' },
             ],
+            transitions: [
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Route 201',
+                    width: 512,
+                    x: 50.0,
+                    y: -1.95,
+                },
+                {
+                    height: 32,
+                    location: 'Twinleaf Town',
+                    subarea: 'House',
+                    width: 32,
+                    x: 64.06,
+                    y: 69.9,
+                },
+            ],
         },
         {
             name: 'House',
@@ -56,6 +74,16 @@ const TWINLEAF_TOWN: Location = {
                 },
             ],
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Roark' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Twinleaf Town',
+                    subarea: 'Town',
+                    width: 32,
+                    x: 50.57,
+                    y: 94.24,
+                },
+            ],
         },
     ],
 };

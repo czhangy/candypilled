@@ -14,6 +14,25 @@ const ROUTE_212: Location = {
             name: 'South',
             map: route212South,
             mapAnchor: MapAnchor.Right,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 512,
+                    location: 'Pastoria City',
+                    width: 20,
+                    x: 100.49,
+                    y: 50.0,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Route 212',
+                    subarea: 'North',
+                    width: 2048,
+                    x: 50.0,
+                    y: -1.95,
+                },
+            ],
             encountersKey: 'sinnoh-route-212-east-towards-pastoria-city',
             items: [
                 {
@@ -117,6 +136,33 @@ const ROUTE_212: Location = {
             name: 'North',
             map: route212North,
             mapAnchor: MapAnchor.Top,
+            transitions: [
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Hearthome City',
+                    subarea: 'City',
+                    width: 512,
+                    x: 50,
+                    y: -0.65,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Route 212',
+                    subarea: 'South',
+                    width: 512,
+                    x: 50.0,
+                    y: 100.65,
+                },
+                {
+                    height: 32,
+                    location: 'Pokémon Mansion',
+                    width: 32,
+                    x: 70.31,
+                    y: 37.63,
+                },
+            ],
             encountersKey: 'sinnoh-route-212-north-towards-hearthome-city',
             items: [
                 {

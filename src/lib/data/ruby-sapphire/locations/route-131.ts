@@ -26,6 +26,24 @@ const ROUTE_131: Location = {
             customWidth: GEN_3_TRUE_DOUBLE_WIDTH,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Pacifidlog Town',
+            width: 20,
+            x: -1.04,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 130',
+            width: 20,
+            x: 101.04,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_131;

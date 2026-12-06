@@ -20,6 +20,33 @@ const ROUTE_128: Location = {
         { battleKey: 'fisherman-wayne', x: 52.92, y: 70.86 },
         { battleKey: 'triathlete-swimmer-m-isaiah', x: 64.58, y: 60.86 },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 127',
+            width: 1920,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Ever Grande City',
+            subarea: 'City',
+            width: 20,
+            x: 100.52,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 129',
+            width: 1920,
+            x: 50,
+            y: 101.56,
+        },
+    ],
 };
 
 export default ROUTE_128;

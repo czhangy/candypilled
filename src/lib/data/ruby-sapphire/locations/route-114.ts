@@ -64,6 +64,24 @@ const ROUTE_114: Location = {
             y: 81.68,
         },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 1280,
+            location: 'Fallarbor Town',
+            width: 20,
+            x: 101.56,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Meteor Falls',
+            subarea: '1F',
+            width: 32,
+            x: 21.25,
+            y: 79.38,
+        },
+    ],
 };
 
 export default ROUTE_114;

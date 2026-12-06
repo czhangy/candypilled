@@ -13,6 +13,16 @@ const FLINTS_ROOM: Location = {
             y: 28.49,
         },
     ],
+    transitions: [
+        { height: 32, location: "Lucian's Room", width: 32, x: 49.81, y: 5.23 },
+        {
+            height: 32,
+            location: "Bertha's Room",
+            width: 32,
+            x: 49.81,
+            y: 96.51,
+        },
+    ],
 };
 
 export default FLINTS_ROOM;

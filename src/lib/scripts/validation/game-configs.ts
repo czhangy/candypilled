@@ -48,6 +48,20 @@ const DIAMOND_PEARL_UNMAPPED_LOCATIONS = [
     'Team Galactic Eterna Building',
 ];
 
+// Platinum's met index has no entry for the Grand Lake hotel lobby or the
+// Spring Path.
+const PLATINUM_UNMAPPED_LOCATIONS = [
+    ...SINNOH_UNMAPPED_LOCATIONS,
+    'Grand Lake',
+    'Spring Path',
+];
+
+// Renegade Platinum's met index has no Spring Path entry.
+const RENEGADE_PLATINUM_UNMAPPED_LOCATIONS = [
+    ...SINNOH_UNMAPPED_LOCATIONS,
+    'Spring Path',
+];
+
 // Every registered game needs an entry here, keyed by Game.name.
 export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
     Ruby: {
@@ -92,12 +106,12 @@ export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
     },
     Platinum: {
         dataFolder: 'platinum',
-        unmappedLocations: SINNOH_UNMAPPED_LOCATIONS,
+        unmappedLocations: PLATINUM_UNMAPPED_LOCATIONS,
         isEnabled: true,
     },
     'Renegade Platinum': {
         dataFolder: 'renegade-platinum',
-        unmappedLocations: SINNOH_UNMAPPED_LOCATIONS,
+        unmappedLocations: RENEGADE_PLATINUM_UNMAPPED_LOCATIONS,
         isEnabled: true,
     },
 };

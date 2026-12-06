@@ -15,6 +15,9 @@ const CYCLE_SHOP: Location = {
             slug: 'dawn-stone',
         },
     ],
+    transitions: [
+        { height: 32, location: 'Eterna City', width: 32, x: 42.92, y: 94.84 },
+    ],
 };
 
 export default CYCLE_SHOP;

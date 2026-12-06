@@ -13,6 +13,9 @@ const CYNTHIAS_ROOM: Location = {
             y: 54.64,
         },
     ],
+    transitions: [
+        { height: 32, location: "Lucian's Room", width: 32, x: 50, y: 97.86 },
+    ],
 };
 
 export default CYNTHIAS_ROOM;

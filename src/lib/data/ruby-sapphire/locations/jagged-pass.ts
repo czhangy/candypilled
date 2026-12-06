@@ -25,6 +25,26 @@ const JAGGED_PASS: Location = {
             y: 76.83,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Mt. Chimney',
+            subarea: 'Pre-Lavaridge',
+            width: 480,
+            x: 50,
+            y: -1.36,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 112',
+            subarea: 'South',
+            width: 480,
+            x: 50,
+            y: 101.36,
+        },
+    ],
 };
 
 export default JAGGED_PASS;

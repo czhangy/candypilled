@@ -17,6 +17,25 @@ const FLOAROMA_MEADOW: Location = {
             y: 73.54,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Fuego Ironworks',
+            subarea: 'Exterior',
+            width: 1024,
+            x: 50,
+            y: -0.98,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Floaroma Town',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+    ],
 };
 
 export default FLOAROMA_MEADOW;

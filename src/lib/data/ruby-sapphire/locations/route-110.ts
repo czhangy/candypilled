@@ -83,6 +83,50 @@ const ROUTE_110: Location = {
             y: 78.34,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1600,
+            location: 'Route 103',
+            subarea: 'East',
+            width: 20,
+            x: -1.56,
+            y: 50,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Mauville City',
+            width: 640,
+            x: 50,
+            y: -0.62,
+        },
+        {
+            height: 32,
+            location: 'New Mauville',
+            subarea: 'Entrance',
+            width: 32,
+            x: 88.75,
+            y: 24.13,
+        },
+        {
+            height: 32,
+            location: 'Trick House',
+            subarea: 'Puzzle 1',
+            width: 32,
+            x: 28.75,
+            y: 66.5,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Slateport City',
+            subarea: 'City',
+            width: 640,
+            x: 50,
+            y: 100.62,
+        },
+    ],
 };
 
 export default ROUTE_110;

@@ -19,6 +19,16 @@ const VALOR_CAVERN: Location = {
                     y: 59.57,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Lake Valor',
+                    subarea: 'Pre-Giratina',
+                    width: 32,
+                    x: 49.89,
+                    y: 95.7,
+                },
+            ],
         },
         {
             name: 'Post-Giratina',
@@ -27,6 +37,16 @@ const VALOR_CAVERN: Location = {
             encountersKey: 'valor-cavern-post-giratina',
             methodSplits: [
                 { method: EncounterMethod.Static, split: 'Volkner' },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Lake Valor',
+                    subarea: 'Post-Giratina',
+                    width: 32,
+                    x: 49.89,
+                    y: 95.7,
+                },
             ],
         },
     ],

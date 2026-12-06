@@ -8,6 +8,16 @@ const DESERT_RUINS: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'desert-ruins',
     methodSplits: [{ method: EncounterMethod.Static, split: 'Juan' }],
+    transitions: [
+        {
+            height: 32,
+            location: 'Route 111',
+            subarea: 'Desert',
+            width: 32,
+            x: 50.0,
+            y: 91.4,
+        },
+    ],
 };
 
 export default DESERT_RUINS;

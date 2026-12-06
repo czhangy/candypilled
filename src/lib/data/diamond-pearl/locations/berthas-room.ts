@@ -13,6 +13,10 @@ const BERTHAS_ROOM: Location = {
             y: 28.49,
         },
     ],
+    transitions: [
+        { height: 32, location: "Flint's Room", width: 32, x: 49.81, y: 5.23 },
+        { height: 32, location: "Aaron's Room", width: 32, x: 49.81, y: 96.51 },
+    ],
 };
 
 export default BERTHAS_ROOM;

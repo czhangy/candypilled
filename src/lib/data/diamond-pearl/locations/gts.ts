@@ -6,6 +6,9 @@ const GTS: Location = {
     name: 'GTS',
     map: gts,
     mapAnchor: MapAnchor.Center,
+    transitions: [
+        { height: 32, location: 'Jubilife City', width: 32, x: 50, y: 96.04 },
+    ],
 };
 
 export default GTS;

@@ -25,6 +25,35 @@ const RUSTBORO_CITY: Location = {
             y: 83.91,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 115',
+            subarea: 'South',
+            width: 640,
+            x: 50,
+            y: -1.04,
+        },
+        {
+            direction: 'right',
+            height: 960,
+            location: 'Route 116',
+            width: 20,
+            x: 101.56,
+            y: 50,
+        },
+        { height: 32, location: 'Rustboro Gym', width: 32, x: 68.75, y: 31.98 },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 104',
+            subarea: 'North',
+            width: 640,
+            x: 50,
+            y: 101.04,
+        },
+    ],
 };
 
 export default RUSTBORO_CITY;

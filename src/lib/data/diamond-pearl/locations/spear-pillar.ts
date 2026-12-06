@@ -26,6 +26,16 @@ const SPEAR_PILLAR: Location = {
             y: 41.52,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '6F',
+            width: 32,
+            x: 50,
+            y: 89.07,
+        },
+    ],
 };
 
 export default SPEAR_PILLAR;

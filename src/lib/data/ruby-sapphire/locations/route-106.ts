@@ -35,6 +35,32 @@ const ROUTE_106: Location = {
             y: 56.72,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 105',
+            width: 1280,
+            x: 50,
+            y: -3.12,
+        },
+        {
+            height: 32,
+            location: 'Granite Cave',
+            subarea: '1F',
+            width: 32,
+            x: 60.62,
+            y: 81.56,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Dewford Town',
+            width: 1280,
+            x: 50,
+            y: 103.12,
+        },
+    ],
 };
 
 export default ROUTE_106;

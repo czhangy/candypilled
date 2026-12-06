@@ -9,6 +9,30 @@ const OREBURGH_GATE: Location = {
             name: '1F',
             map: oreburghGate1f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 203',
+                    width: 32,
+                    x: 5.57,
+                    y: 75.75,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh City',
+                    width: 32,
+                    x: 93.54,
+                    y: 75.75,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh Gate',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 71.71,
+                    y: 12.01,
+                },
+            ],
             encountersKey: 'oreburgh-gate-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Roark' }],
             battles: [
@@ -28,6 +52,16 @@ const OREBURGH_GATE: Location = {
             name: 'B1F',
             map: oreburghGateB1f,
             mapAnchor: MapAnchor.Right,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh Gate',
+                    subarea: '1F',
+                    width: 32,
+                    x: 73.44,
+                    y: 11.75,
+                },
+            ],
             encountersKey: 'oreburgh-gate-b1f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Gardenia' },

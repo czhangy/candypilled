@@ -27,6 +27,24 @@ const ROUTE_125: Location = {
         { battleKey: 'swimmer-f-sharon', x: 49.38, y: 50.86 },
         { battleKey: 'swimmer-m-cody', x: 58.13, y: 23.36 },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Shoal Cave',
+            subarea: 'Entrance (High)',
+            width: 32,
+            x: 28.13,
+            y: 48.13,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Mossdeep City',
+            width: 1280,
+            x: 50,
+            y: 101.56,
+        },
+    ],
 };
 
 export default ROUTE_125;

@@ -35,6 +35,33 @@ const ROUTE_108: Location = {
             y: 51.72,
         },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Route 109',
+            subarea: 'Ocean',
+            width: 20,
+            x: 101.04,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Abandoned Ship',
+            subarea: 'Deck',
+            width: 32,
+            x: 49.17,
+            y: 30.63,
+        },
+        {
+            direction: 'left',
+            height: 320,
+            location: 'Route 107',
+            width: 20,
+            x: -1.04,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_108;

@@ -16,6 +16,24 @@ const DISTORTION_WORLD: Location = {
             y: 39.15,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Sendoff Spring',
+            width: 528,
+            x: 50,
+            y: -1.57,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Spear Pillar',
+            width: 528,
+            x: 50,
+            y: 101.57,
+        },
+    ],
 };
 
 export default DISTORTION_WORLD;

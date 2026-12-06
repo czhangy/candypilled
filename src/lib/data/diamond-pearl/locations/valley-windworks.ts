@@ -12,6 +12,25 @@ const VALLEY_WINDWORKS: Location = {
             name: 'Exterior',
             map: valleyWindworks,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 512,
+                    location: 'Route 205',
+                    subarea: 'South',
+                    width: 20,
+                    x: -1.95,
+                    y: 50,
+                },
+                {
+                    height: 32,
+                    location: 'Valley Windworks',
+                    subarea: 'Interior',
+                    width: 32,
+                    x: 60.94,
+                    y: 44.92,
+                },
+            ],
             encountersKey: 'valley-windworks',
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
@@ -33,6 +52,16 @@ const VALLEY_WINDWORKS: Location = {
             name: 'Interior',
             map: valleyWindworksInterior,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Valley Windworks',
+                    subarea: 'Exterior',
+                    width: 32,
+                    x: 52.27,
+                    y: 96.22,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-valley-windworks-interior-1',

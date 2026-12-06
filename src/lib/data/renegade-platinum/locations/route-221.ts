@@ -77,6 +77,17 @@ const ROUTE_221: Location = {
             y: 65.82,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Route 220',
+            width: 20,
+            x: -0.65,
+            y: 50.0,
+        },
+        { height: 32, location: 'Pal Park', width: 32, x: 86.46, y: 42.19 },
+    ],
 };
 
 export default ROUTE_221;

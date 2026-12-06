@@ -13,6 +13,33 @@ const MOSSDEEP_CITY: Location = {
         { method: EncounterMethod.SuperRod, split: 'Winona' },
         { method: EncounterMethod.Surf, split: 'Winona' },
     ],
+    transitions: [
+        { height: 32, location: 'Mossdeep Gym', width: 32, x: 48.13, y: 22.97 },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 125',
+            width: 1280,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 124',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 127',
+            width: 1280,
+            x: 50,
+            y: 101.56,
+        },
+    ],
 };
 
 export default MOSSDEEP_CITY;

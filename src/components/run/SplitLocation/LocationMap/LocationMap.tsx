@@ -3,14 +3,18 @@
 import { useEffect, useRef, useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { MapAnchor } from '@/lib/static/enums';
-import { Battle, Game } from '@/lib/static/types';
+import { Battle, Game, MapTransition } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 import styles from './LocationMap.module.scss';
 import TagPartnerButton from './TagPartnerButton/TagPartnerButton';
 import TrainerMarker from './TrainerMarker/TrainerMarker';
+import TransitionMarker from './TransitionMarker/TransitionMarker';
 
 type LocationMapProps = {
     alt: string;
+    // Where to center on first load (in % of the map), ahead of the selected
+    // battle: the player's arrival point after a transition.
+    arrivalPoint: { x: number; y: number } | undefined;
     battles?: Battle[];
     game: Game;
     id?: string;
@@ -19,13 +23,16 @@ type LocationMapProps = {
     mapAnchor: MapAnchor;
     onBattleClick: (battle: Battle) => void;
     onTagPartnerClick?: () => void;
+    onTransitionClick: (transition: MapTransition) => void;
     priority: boolean;
     selectedBattle?: Battle;
     tagPartnerBattleKey?: string;
+    transitions: MapTransition[];
 };
 
 const LocationMap: React.FC<LocationMapProps> = ({
     alt,
+    arrivalPoint,
     battles = [],
     game,
     id,
@@ -34,9 +41,11 @@ const LocationMap: React.FC<LocationMapProps> = ({
     mapAnchor,
     onBattleClick,
     onTagPartnerClick,
+    onTransitionClick,
     priority,
     selectedBattle,
     tagPartnerBattleKey,
+    transitions,
 }) => {
     // -------------------------------------------------------------------------
     // CONSTANTS
@@ -84,6 +93,23 @@ const LocationMap: React.FC<LocationMapProps> = ({
             return (viewportLength - mapLength) / 2;
         return Math.min(0, Math.max(viewportLength - mapLength, pan));
     };
+
+    // The pan that centers a point (in % of the map) in the viewport.
+    const getPanCenteredOn = (point: {
+        x: number;
+        y: number;
+    }): { x: number; y: number } => ({
+        x: clampPanAxis(
+            effectiveViewportWidth / 2 - (point.x / 100) * map.width,
+            effectiveViewportWidth,
+            map.width
+        ),
+        y: clampPanAxis(
+            effectiveViewportHeight / 2 - (point.y / 100) * map.height,
+            effectiveViewportHeight,
+            map.height
+        ),
+    });
 
     // The pan that puts mapAnchor's edge/corner flush against the
     // viewport, before clampPanAxis centers it back if the map is
@@ -140,25 +166,20 @@ const LocationMap: React.FC<LocationMapProps> = ({
         setPrevMap(map);
         setPan({ x: 0, y: 0 });
         setPendingCenter(true);
+    } else if (pendingCenter && hasMeasuredViewport && arrivalPoint) {
+        // Wins over the default selected battle, which is marked as seen so
+        // it can't re-center the map afterwards.
+        setPendingCenter(false);
+        setPrevSelectedBattle(selectedBattle);
+        setPan(getPanCenteredOn(arrivalPoint));
     } else if (selectedBattle !== prevSelectedBattle && hasMeasuredViewport) {
         setPrevSelectedBattle(selectedBattle);
         setPendingCenter(false);
-        if (selectedBattle) {
-            const markerX = (selectedBattle.x / 100) * map.width;
-            const markerY = (selectedBattle.y / 100) * map.height;
-            setPan({
-                x: clampPanAxis(
-                    effectiveViewportWidth / 2 - markerX,
-                    effectiveViewportWidth,
-                    map.width
-                ),
-                y: clampPanAxis(
-                    effectiveViewportHeight / 2 - markerY,
-                    effectiveViewportHeight,
-                    map.height
-                ),
-            });
-        }
+        setPan(
+            selectedBattle
+                ? getPanCenteredOn(selectedBattle)
+                : getAnchorPan(mapAnchor)
+        );
     } else if (pendingCenter && hasMeasuredViewport && !selectedBattle) {
         setPendingCenter(false);
         setPan(getAnchorPan(mapAnchor));
@@ -282,6 +303,15 @@ const LocationMap: React.FC<LocationMapProps> = ({
                         src={map}
                         unoptimized
                     />
+                    {transitions.map((transition) => (
+                        <TransitionMarker
+                            key={`${transition.location}-${transition.subarea ?? ''}-${transition.x}-${transition.y}`}
+                            mapHeight={map.height}
+                            mapWidth={map.width}
+                            onClick={onTransitionClick}
+                            transition={transition}
+                        />
+                    ))}
                     {battles.map((battle) => (
                         <TrainerMarker
                             game={game}

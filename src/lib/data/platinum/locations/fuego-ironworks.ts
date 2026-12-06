@@ -12,6 +12,33 @@ const FUEGO_IRONWORKS: Location = {
             name: 'Exterior',
             map: fuegoIronworksExterior,
             mapAnchor: MapAnchor.BottomLeft,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Fuego Ironworks',
+                    subarea: 'Interior',
+                    width: 32,
+                    x: 29.59,
+                    y: 40.79,
+                },
+                {
+                    direction: 'right',
+                    height: 456,
+                    location: 'Route 205',
+                    subarea: 'South',
+                    width: 20,
+                    x: 101.95,
+                    y: 50,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Floaroma Meadow',
+                    width: 512,
+                    x: 50,
+                    y: 102.19,
+                },
+            ],
             encountersKey: 'fuego-ironworks',
             items: [
                 {
@@ -48,6 +75,16 @@ const FUEGO_IRONWORKS: Location = {
             name: 'Interior',
             map: fuegoIronworksInterior,
             mapAnchor: MapAnchor.BottomLeft,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Fuego Ironworks',
+                    subarea: 'Exterior',
+                    width: 32,
+                    x: 50,
+                    y: 98.05,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'worker-dillan',

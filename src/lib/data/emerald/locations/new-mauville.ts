@@ -14,6 +14,23 @@ const NEW_MAUVILLE: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'new-mauville-entrance',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Winona' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'New Mauville',
+                    subarea: 'Interior',
+                    width: 32,
+                    x: 50.0,
+                    y: 12.5,
+                },
+                {
+                    height: 32,
+                    location: 'Route 110',
+                    width: 32,
+                    x: 50.0,
+                    y: 79.86,
+                },
+            ],
         },
         {
             name: 'Interior',
@@ -23,6 +40,16 @@ const NEW_MAUVILLE: Location = {
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Winona' },
                 { method: EncounterMethod.Static, split: 'Winona' },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'New Mauville',
+                    subarea: 'Entrance',
+                    width: 32,
+                    x: 79.27,
+                    y: 81.71,
+                },
             ],
         },
     ],

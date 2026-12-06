@@ -35,6 +35,34 @@ const PASTORIA_CITY: Location = {
             y: 43.85,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Great Marsh',
+            subarea: 'Area 6',
+            width: 32,
+            x: 54.79,
+            y: 15.72,
+        },
+        { height: 32, location: 'Pastoria Gym', width: 32, x: 21.09, y: 42.97 },
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Route 212',
+            subarea: 'South',
+            width: 20,
+            x: -0.98,
+            y: 50.0,
+        },
+        {
+            direction: 'right',
+            height: 1024,
+            location: 'Route 213',
+            width: 20,
+            x: 100.98,
+            y: 50.0,
+        },
+    ],
 };
 
 export default PASTORIA_CITY;

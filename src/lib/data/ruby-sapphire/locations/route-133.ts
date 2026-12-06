@@ -20,6 +20,24 @@ const ROUTE_133: Location = {
         { battleKey: 'cooltrainer-m-warren', x: 9.38, y: 35.86 },
         { battleKey: 'swimmer-m-franklin', x: 8.12, y: 10.86 },
     ],
+    transitions: [
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Route 132',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 134',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_133;

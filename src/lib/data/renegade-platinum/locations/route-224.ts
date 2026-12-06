@@ -98,6 +98,16 @@ const ROUTE_224: Location = {
             y: 12.57,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Victory Road',
+            subarea: 'Back 3',
+            width: 32,
+            x: 20.9,
+            y: 83.88,
+        },
+    ],
 };
 
 export default ROUTE_224;

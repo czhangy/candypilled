@@ -25,6 +25,26 @@ const PETALBURG_WOODS: Location = {
             y: 32.6,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 104',
+            subarea: 'North',
+            width: 768,
+            x: 50,
+            y: -1.42,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 104',
+            subarea: 'South',
+            width: 768,
+            x: 50,
+            y: 101.42,
+        },
+    ],
 };
 
 export default PETALBURG_WOODS;

@@ -11,6 +11,17 @@ const RUSTURF_TUNNEL: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'rusturf-tunnel',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Roxanne' }],
+    transitions: [
+        {
+            height: 32,
+            location: 'Verdanturf Town',
+            width: 32,
+            x: 81.94,
+            y: 71.61,
+        },
+        { height: 32, location: 'Route 116', width: 32, x: 12.5, y: 46.61 },
+        { height: 32, location: 'Route 116', width: 32, x: 51.39, y: 88.28 },
+    ],
     battles: [
         {
             battleKey: 'team-magma-grunt-m-rusturf-tunnel',

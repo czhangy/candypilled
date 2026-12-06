@@ -64,6 +64,24 @@ const ROUTE_216: Location = {
             y: 21.13,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '1F (216)',
+            width: 32,
+            x: 92.38,
+            y: 60.74,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 217',
+            width: 1536,
+            x: 50,
+            y: -1.95,
+        },
+    ],
 };
 
 export default ROUTE_216;

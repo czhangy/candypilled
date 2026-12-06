@@ -98,6 +98,32 @@ const ROUTE_120: Location = {
             y: 60.34,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1600,
+            location: 'Fortree City',
+            width: 20,
+            x: -1.56,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Scorched Slab',
+            width: 32,
+            x: 48.75,
+            y: 23.19,
+        },
+        { height: 32, location: 'Ancient Tomb', width: 32, x: 18.75, y: 55.31 },
+        {
+            direction: 'right',
+            height: 1600,
+            location: 'Route 121',
+            width: 20,
+            x: 101.56,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_120;

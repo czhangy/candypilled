@@ -55,6 +55,33 @@ const ROUTE_127: Location = {
             y: 85.43,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Mossdeep City',
+            subarea: 'City',
+            width: 1280,
+            x: 50,
+            y: -0.78,
+        },
+        {
+            direction: 'left',
+            height: 1280,
+            location: 'Route 126',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 128',
+            width: 1280,
+            x: 50,
+            y: 100.78,
+        },
+    ],
 };
 
 export default ROUTE_127;

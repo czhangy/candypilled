@@ -11,6 +11,16 @@ const TROPHY_GARDEN: Location = {
         { method: EncounterMethod.Grass, split: 'Maylene' },
         { method: EncounterMethod.PokeRadar, split: 'Maylene' },
     ],
+    transitions: [
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Pokémon Mansion',
+            width: 512,
+            x: 50.0,
+            y: 101.95,
+        },
+    ],
 };
 
 export default TROPHY_GARDEN;

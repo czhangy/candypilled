@@ -8,6 +8,24 @@ const ROUTE_101: Location = {
     mapAnchor: MapAnchor.Center,
     encountersKey: 'hoenn-route-101',
     methodSplits: [{ method: EncounterMethod.Starter, split: 'Roxanne' }],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Oldale Town',
+            width: 320,
+            x: 50,
+            y: -3.12,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Littleroot Town',
+            width: 320,
+            x: 50,
+            y: 103.12,
+        },
+    ],
 };
 
 export default ROUTE_101;

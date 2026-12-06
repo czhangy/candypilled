@@ -9,6 +9,24 @@ const ROUTE_211: Location = {
             name: 'West',
             map: route211West,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 512,
+                    location: 'Eterna City',
+                    width: 20,
+                    x: -1.95,
+                    y: 50,
+                },
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: '1F (211)',
+                    width: 32,
+                    x: 92.97,
+                    y: 63.87,
+                },
+            ],
             encountersKey: 'sinnoh-route-211-west-towards-eterna-city',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
@@ -35,6 +53,25 @@ const ROUTE_211: Location = {
             name: 'East',
             map: route211East,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    direction: 'right',
+                    height: 512,
+                    location: 'Celestic Town',
+                    subarea: 'Town',
+                    width: 20,
+                    x: 101.95,
+                    y: 50,
+                },
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: '1F (211)',
+                    width: 32,
+                    x: 7.23,
+                    y: 48.24,
+                },
+            ],
             encountersKey: 'sinnoh-route-211-east-towards-celestic-town',
             items: [
                 {

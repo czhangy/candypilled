@@ -77,6 +77,25 @@ const ROUTE_203: Location = {
             y: 56.45,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 512,
+            location: 'Jubilife City',
+            subarea: 'City',
+            width: 20,
+            x: -0.98,
+            y: 50,
+        },
+        {
+            height: 32,
+            location: 'Oreburgh Gate',
+            subarea: '1F',
+            width: 32,
+            x: 86.82,
+            y: 41.99,
+        },
+    ],
 };
 
 export default ROUTE_203;

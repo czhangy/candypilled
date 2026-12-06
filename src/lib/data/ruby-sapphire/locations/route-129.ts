@@ -19,6 +19,24 @@ const ROUTE_129: Location = {
         { battleKey: 'swimmer-f-tisha', x: 11.88, y: 35.86 },
         { battleKey: 'triathlete-swimmer-m-chase', x: 19.38, y: 58.36 },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 128',
+            width: 1280,
+            x: 50,
+            y: -1.56,
+        },
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 130',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_129;

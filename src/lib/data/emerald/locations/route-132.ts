@@ -55,6 +55,24 @@ const ROUTE_132: Location = {
             y: 38.36,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 133',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Pacifidlog Town',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_132;

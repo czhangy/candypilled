@@ -23,6 +23,15 @@ const OREBURGH_GYM: Location = {
             y: 12.13,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Oreburgh City',
+            width: 32,
+            x: 40.18,
+            y: 97.77,
+        },
+    ],
 };
 
 export default OREBURGH_GYM;

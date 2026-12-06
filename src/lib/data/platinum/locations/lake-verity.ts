@@ -12,6 +12,16 @@ const LAKE_VERITY: Location = {
             name: 'Pre-Byron',
             map: lakeVerityPreByron,
             mapAnchor: MapAnchor.BottomRight,
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Verity Lakefront',
+                    width: 1024,
+                    x: 50.0,
+                    y: 100.98,
+                },
+            ],
             encountersKey: 'lake-verity-before-galactic-intervention',
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
@@ -24,6 +34,23 @@ const LAKE_VERITY: Location = {
             name: 'Post-Byron',
             map: lakeVerityPostByron,
             mapAnchor: MapAnchor.BottomRight,
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Verity Lakefront',
+                    width: 1024,
+                    x: 50.0,
+                    y: 100.98,
+                },
+                {
+                    height: 32,
+                    location: 'Verity Cavern',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.59,
+                },
+            ],
             encountersKey: 'lake-verity-after-galactic-intervention',
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Candice' },

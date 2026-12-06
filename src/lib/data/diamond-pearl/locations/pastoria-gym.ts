@@ -43,6 +43,15 @@ const PASTORIA_GYM: Location = {
             y: 4.17,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Pastoria City',
+            width: 32,
+            x: 49.75,
+            y: 98.62,
+        },
+    ],
 };
 
 export default PASTORIA_GYM;

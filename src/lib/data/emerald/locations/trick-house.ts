@@ -34,6 +34,15 @@ const TRICK_HOUSE: Location = {
                     y: 69.74,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 110',
+                    width: 32,
+                    x: 6.46,
+                    y: 97.58,
+                },
+            ],
         },
         {
             name: 'Puzzle 2',

@@ -27,6 +27,32 @@ const ROUTE_124: Location = {
         { battleKey: 'swimmer-m-spencer', x: 73.12, y: 74.18 },
         { battleKey: 'swimmer-m-chad', x: 75.62, y: 92.93 },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1280,
+            location: 'Lilycove City',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 1280,
+            location: 'Mossdeep City',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 126',
+            width: 1280,
+            x: 50,
+            y: 100.78,
+        },
+    ],
 };
 
 export default ROUTE_124;

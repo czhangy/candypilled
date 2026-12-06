@@ -87,6 +87,7 @@ import SNOWPOINT_TEMPLE from '@/lib/data/renegade-platinum/locations/snowpoint-t
 import SOLACEON_RUINS from '@/lib/data/renegade-platinum/locations/solaceon-ruins';
 import SOLACEON_TOWN from '@/lib/data/renegade-platinum/locations/solaceon-town';
 import SPEAR_PILLAR from '@/lib/data/renegade-platinum/locations/spear-pillar';
+import SPRING_PATH from '@/lib/data/renegade-platinum/locations/spring-path';
 import SUNYSHORE_CITY from '@/lib/data/renegade-platinum/locations/sunyshore-city';
 import SUNYSHORE_GYM from '@/lib/data/renegade-platinum/locations/sunyshore-gym';
 import SUNYSHORE_MARKET from '@/lib/data/renegade-platinum/locations/sunyshore-market';
@@ -198,6 +199,7 @@ export const LOCATIONS: Location[] = [
     SOLACEON_RUINS,
     SOLACEON_TOWN,
     SPEAR_PILLAR,
+    SPRING_PATH,
     SUNYSHORE_CITY,
     SUNYSHORE_GYM,
     SUNYSHORE_MARKET,

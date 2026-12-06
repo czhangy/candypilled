@@ -19,6 +19,24 @@ const ROUTE_132: Location = {
         { battleKey: 'fisherman-ronald', x: 11.88, y: 40.86 },
         { battleKey: 'swimmer-m-gilbert', x: 9.38, y: 8.36 },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 640,
+            location: 'Route 133',
+            width: 20,
+            x: -0.78,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 640,
+            location: 'Pacifidlog Town',
+            width: 20,
+            x: 100.78,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_132;

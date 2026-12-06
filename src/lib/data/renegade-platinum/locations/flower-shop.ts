@@ -15,6 +15,16 @@ const FLOWER_SHOP: Location = {
             slug: 'sprayduck',
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Floaroma Town',
+            subarea: 'Town',
+            width: 32,
+            x: 50.21,
+            y: 94.23,
+        },
+    ],
 };
 
 export default FLOWER_SHOP;

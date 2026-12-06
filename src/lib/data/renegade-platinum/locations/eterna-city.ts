@@ -269,6 +269,44 @@ const ETERNA_CITY: Location = {
             y: 12.6,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Team Galactic Eterna Building',
+            subarea: '1F',
+            width: 32,
+            x: 27.44,
+            y: 11.33,
+        },
+        { height: 32, location: 'Cycle Shop', width: 32, x: 35.35, y: 43.95 },
+        { height: 32, location: 'Eterna Gym', width: 32, x: 38.57, y: 78.22 },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 206',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+        {
+            direction: 'left',
+            height: 1024,
+            location: 'Route 205',
+            subarea: 'North',
+            width: 20,
+            x: -0.98,
+            y: 50,
+        },
+        {
+            direction: 'right',
+            height: 1024,
+            location: 'Route 211',
+            subarea: 'West',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+    ],
 };
 
 export default ETERNA_CITY;

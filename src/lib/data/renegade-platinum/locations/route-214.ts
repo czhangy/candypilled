@@ -93,6 +93,40 @@ const ROUTE_214: Location = {
             y: 82.36,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Veilstone City',
+            subarea: 'City',
+            width: 512,
+            x: 50.0,
+            y: -0.65,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Valor Lakefront',
+            width: 512,
+            x: 50.0,
+            y: 100.65,
+        },
+        {
+            height: 32,
+            location: 'Maniac Tunnel',
+            width: 32,
+            x: 26.37,
+            y: 31.84,
+        },
+        {
+            direction: 'right',
+            height: 1536,
+            location: 'Spring Path',
+            width: 20,
+            x: 101.95,
+            y: 50,
+        },
+    ],
 };
 
 export default ROUTE_214;

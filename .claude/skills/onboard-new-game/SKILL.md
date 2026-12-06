@@ -38,13 +38,13 @@ Create `src/lib/data/<slug>/` (reference: `platinum/`). For a variant group, cre
 - `met-locations.ts`: `MET_LOCATIONS: Record<number, string>`, met index to location name.
 - `encounters.ts`: `ENCOUNTERS: Record<string, Encounter[]>`.
 - `battles.ts`: `BATTLES: Record<string, BattleData>`.
-- `battle-order.ts`: `BATTLE_ORDER: string[]`, battle keys in canonical order (step 14).
+- `battle-order.ts`: `BATTLE_ORDER: string[]`, battle keys in canonical order (step 15).
 - `locations.ts`: `LOCATIONS: Location[]`, every location in the game.
 - `locations/`: one `Location` per file.
 - `maps/`: map PNGs plus `index.ts`, one alphabetical export per image.
 - `splits/`: one `Split` per file.
 
-Per-move AI notes are not in the game folder: they live in `src/lib/data/move-ai/<name>.ts` (step 15), shared by games with the same AI script.
+Per-move AI notes are not in the game folder: they live in `src/lib/data/move-ai/<name>.ts` (step 16), shared by games with the same AI script.
 
 In a variant group, `encounters.ts` and `<slug>.ts` live in each variant's subfolder, and everything else is shared.
 
@@ -94,7 +94,7 @@ Once `encounters.ts` is populated:
 
 1. Find which `encountersKey` holds the `Starter` encounters in `encounters.ts`, work out which location it is, and suggest it to the user. Wait for confirmation.
 2. Wire only that location: a `Location` whose map is the inline placeholder `{ src: 'data:image/gif;base64,R0lGODlhAQABAAAAACw=', height: 1, width: 1 }` (no file), with `mapAnchor: MapAnchor.Center` and its `encountersKey`. Add it to `locations.ts` and to one split. Ask the user for the split's name. Set the split's `saveCondition` to the placeholder `{ type: 'badge', bit: -1 }`; step 10 replaces it. Set `Game.starters` to the species of the `Starter` encounters.
-3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 15 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 14. `genders` is `{ male: '/trainers/<trainerAssetFolder>/<male file>.png', female: '/trainers/<trainerAssetFolder>/<female file>.png' }`, from the step 3 sprites.
+3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 16 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 15. `genders` is `{ male: '/trainers/<trainerAssetFolder>/<male file>.png', female: '/trainers/<trainerAssetFolder>/<female file>.png' }`, from the step 3 sprites.
 4. Register the game. For a variant group, do this for each variant:
     - Add a member to `GameName`, and to `GameVersionGroup`, `BadgeAssetFolder` and `TrainerAssetFolder` when the value is new.
     - Add the game to `GAMES` and its slug to `GAME_LOADERS` in `RunPageLoader.tsx`.
@@ -143,7 +143,7 @@ Work one location at a time, in alphabetical order. Wire each location's battles
 3. Look each trainer up in the game's trainer data and read team, species, level, moves, held item, ability, nature and gender. IVs follow the `battle-ivs` skill. State exactly what you parsed and get the user's confirmation before writing. Never guess a value; a missing or ambiguous one is a question for the user. `gender` is never omitted for a species that has one.
 4. Add each battle to `battles.ts` under its `battleKey`: `<trainer-class-slug>-<name>` for a named trainer, or `<trainer-class-slug>-<number>` (with `name` set to the number as a string) for repeated anonymous trainers. Ask the user for each battle's `split`.
 5. Set every team's required `aiFlags` following the `battle-ai-flags` skill, from the game's own trainer data (never from the user for a vanilla game). Report every team that cannot be matched to a trainer. The skill also covers the `Double`/`TrueDouble`/`Tag` implied flag, which comes from the metadata the user gave in step 2.
-6. Add the battle to the location's `battles: []` with its `battleKey` and `x`/`y`, following the `battle-marker-placement` skill. Keep the array in the order the player fights them (each subarea's own array), since the battle order in step 14 relies on it. Ask the user when the source order is unclear.
+6. Add the battle to the location's `battles: []` with its `battleKey` and `x`/`y`, following the `battle-marker-placement` skill. Keep the array in the order the player fights them (each subarea's own array), since the battle order in step 15 relies on it. Ask the user when the source order is unclear.
 7. A roster that varies by run state (starter-dependent) is one battle with several `teams`, each with a `condition`. A different trainer or position by gender or game is a separate `Battle` entry with `gender` or `game` set.
 8. Once the game's `isEnabled` is `true`, a new battle also needs a `battleOrder` entry. Ask the user where it goes.
 
@@ -170,9 +170,19 @@ Work one location at a time, in alphabetical order, after its method splits. Ite
 3. If a slug isn't in `ITEMS` (`src/lib/data/raw/items.json`), add it as data first, by hand: an entry in `src/lib/data/raw/items.json` (same shape as its neighbours, with `valuesByGeneration` from PokeAPI's flavor text up to generation 5), the slug in `ItemSlug` (`types.ts`), and its sprite at `public/items/<slug>.png`. There is no fetch script. Tell the user about any sprite you can't source and wait.
 4. Items carry no split. Never ask for one.
 
-## 14. Split assignment and battle order
+## 14. Map transitions
 
-Run only after step 13 is finished for every location. Work split by split, in `Game.splits` order:
+Run after step 13 is finished for every location, so every map exists. Follow the `map-transition-placement` skill. In short:
+
+1. Ask the user for the batch size, and work in `locations.ts` order. Subareas of one location (route halves, floors, rooms) link like any other area; ask when the data is unclear about whether two of them connect.
+2. Get the game's warp and seamless-connection data (decomp warp lists, zone event files and the overworld matrix, or the hack's own map data). Without it, ask the user.
+3. Mark every door, stair, ladder, hole and cave mouth as a 32×32 box, and every seamless edge, gatehouse and open passage as a 20 px border strip outside the map with a direction arrow. Place every box visually, centered on the graphic, never from a tile coordinate alone. Add each link's reciprocal on its destination.
+4. After each batch run `npm run check:data`, render overlays of the changed locations, and let the user check the result in the app. Adjust only from their feedback.
+5. Finish with the completeness audit in the skill: every link the game data implies is present or deliberately skipped, and `check:data` shows only expected warnings.
+
+## 15. Split assignment and battle order
+
+Run only after steps 13 and 14 are finished for every location. Work split by split, in `Game.splits` order:
 
 1. Ask the user which locations belong in the split's `locations`. List the game's locations so they can choose.
 2. Write exactly the list the user gives, then move to the next split.
@@ -193,13 +203,13 @@ Then `npm run check:data` must show the missing count drop by the split's size. 
 
 A tag partner's battle isn't placed in a location, so it isn't listed. In a variant group the list is shared, so list a version-exclusive battle once.
 
-## 15. Move AI
+## 16. Move AI
 
 Fill `Game.moveAi` following the `move-ai-rules` skill, after every battle's `aiFlags` are set. Reuse an existing rules set when the game shares its AI script; only a new or changed script needs new rule prose. Run `npm run check:data`: it rejects unknown moves, unknown rule keys, flags from the wrong generation and unused rules.
 
 If the game's generation has no AI reference tab yet (`src/components/references/AiTab/`), a new `Gen<N>AiFlag` enum and `Gen<N>Ai` tab are needed; ask the user before building them.
 
-## 16. Resources
+## 17. Resources
 
 Write each resource as `{ text, description, url }` in `Game.resources`. Every game gets these two, in addition to anything the user supplies:
 
@@ -208,7 +218,7 @@ Write each resource as `{ text, description, url }` in `Game.resources`. Every g
 
 Then ask the user for any further external resources (guides, resource packs, downloads, wikis) and add those too.
 
-## 17. Save parsing
+## 18. Save parsing
 
 Save import is per game, keyed by `Game.version`. Never copy another game's values unless the user confirms the layouts are identical.
 
@@ -217,12 +227,12 @@ Save import is per game, keyed by `Game.version`. Never copy another game's valu
 3. Gen 3: add the game's `GameVersionGroup` to `FLAG_LAYOUT_BY_VERSION` in `Gen3SplitParser.ts` with `flagsOffset` (`SaveBlock1.flags` in the decomp's `include/global.h`) and `gameClearFlag` (`FLAG_SYS_GAME_CLEAR`, `SYSTEM_FLAGS + 0x04`, in `include/constants/flags.h`). Also check the shared `PARTY_OFFSET`, `GENDER_OFFSET`, `GEN3_ITEM_INDEX`, `GEN3_NATIONAL_DEX_BY_SPECIES` and the move IDs against the decomp. If there is no decomp, ask the user.
 4. Ask the user to import a save for the game and report the result. Never start a dev server.
 
-## 18. Cleanup
+## 19. Cleanup
 
 Delete everything onboarding brought in that the app doesn't use: cloned decomps, downloaded source files, raw JSON, throwaway scripts, and leftover screenshots on the Desktop. Keep `ONBOARDING.md`. Run `git status` and show the user any untracked path you are unsure about instead of deleting it.
 
-## 19. Final validation
+## 20. Final validation
 
 1. Set the game's `isEnabled` to `true` in `GAME_CHECK_CONFIGS`.
-2. Run `npm run check:data` and `npx tsc --noEmit`. Fix every violation; a violation that needs a decision is a question for the user.
+2. Run `npm run check:data` and `npx tsc --noEmit`. Fix every violation (transition warnings must be only the expected one-way and later-variant links); a violation that needs a decision is a question for the user.
 3. Update the game's row in the README's Supported Games table (a variant group is one row). Set its status to `Complete`; never ask.

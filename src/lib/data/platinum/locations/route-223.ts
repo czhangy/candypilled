@@ -79,6 +79,25 @@ const ROUTE_223: Location = {
             y: 10.99,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Pokémon League',
+            subarea: 'Exterior',
+            width: 512,
+            x: 50.0,
+            y: -0.49,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Sunyshore City',
+            width: 512,
+            x: 50.0,
+            y: 100.49,
+        },
+    ],
 };
 
 export default ROUTE_223;

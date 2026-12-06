@@ -21,6 +21,16 @@ const LAKE_VERITY: Location = {
                 { method: EncounterMethod.SuperRod, split: 'Candice' },
                 { method: EncounterMethod.PokeRadar, split: 'Roark' },
             ],
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Verity Lakefront',
+                    width: 1024,
+                    x: 50.0,
+                    y: 100.98,
+                },
+            ],
         },
         {
             name: 'Post-Byron',
@@ -65,6 +75,23 @@ const LAKE_VERITY: Location = {
                     battleKey: 'commander-mars-lake-verity',
                     x: 86.77,
                     y: 59.47,
+                },
+            ],
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Verity Lakefront',
+                    width: 1024,
+                    x: 50.0,
+                    y: 100.98,
+                },
+                {
+                    height: 32,
+                    location: 'Verity Cavern',
+                    width: 32,
+                    x: 50.78,
+                    y: 50.59,
                 },
             ],
         },

@@ -18,4 +18,4 @@ Wire one `Location` fully before starting the next. `<slug>` is the game's data 
 
 - Never add a location to a split's `locations` unless the user says to.
 - A place with no met entry becomes a Location only when the user directs.
-- Battles, encounters, method splits and items are separate steps; don't write them here.
+- Battles, encounters, method splits, items and map transitions are separate steps; don't write them here. Transitions are placed after every location is wired (see `map-transition-placement`).

@@ -28,11 +28,46 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
                     y: 22.8,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Eterna City',
+                    width: 32,
+                    x: 53.12,
+                    y: 95.29,
+                },
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '2F',
+                    width: 32,
+                    x: 68.75,
+                    y: 11.76,
+                },
+            ],
         },
         {
             name: '2F',
             map: teamGalacticEternaBuilding2f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '1F',
+                    width: 32,
+                    x: 42.97,
+                    y: 12.05,
+                },
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '3F',
+                    width: 32,
+                    x: 68.75,
+                    y: 12.05,
+                },
+            ],
             battles: [
                 {
                     battleKey:
@@ -52,6 +87,24 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '3F',
             map: teamGalacticEternaBuilding3f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '2F',
+                    width: 32,
+                    x: 42.97,
+                    y: 12.05,
+                },
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '4F',
+                    width: 32,
+                    x: 68.75,
+                    y: 12.05,
+                },
+            ],
             battles: [
                 {
                     battleKey:
@@ -70,6 +123,16 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '4F',
             map: teamGalacticEternaBuilding4f,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Team Galactic Eterna Building',
+                    subarea: '3F',
+                    width: 32,
+                    x: 36.72,
+                    y: 12.05,
+                },
+            ],
             battles: [
                 {
                     battleKey:

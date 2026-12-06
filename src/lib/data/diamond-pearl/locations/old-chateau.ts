@@ -17,6 +17,32 @@ const OLD_CHATEAU: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'old-chateau-entrance',
             methodSplits: WALKING_MAYLENE,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Eterna Forest',
+                    subarea: 'Interior',
+                    width: 32,
+                    x: 49.73,
+                    y: 94.29,
+                },
+                {
+                    height: 32,
+                    location: 'Old Chateau',
+                    subarea: 'Dining Room',
+                    width: 32,
+                    x: 49.91,
+                    y: 40,
+                },
+                {
+                    height: 32,
+                    location: 'Old Chateau',
+                    subarea: 'Bedrooms',
+                    width: 32,
+                    x: 49.91,
+                    y: 12.24,
+                },
+            ],
         },
         {
             name: 'Dining Room',
@@ -24,12 +50,32 @@ const OLD_CHATEAU: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'old-chateau-dining-room',
             methodSplits: WALKING_MAYLENE,
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Old Chateau',
+                    subarea: 'Entrance',
+                    width: 32,
+                    x: 49.92,
+                    y: 91.36,
+                },
+            ],
         },
         {
             name: 'Bedrooms',
             map: oldChateauBedrooms,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'old-chateau-2f',
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Old Chateau',
+                    subarea: 'Entrance',
+                    width: 32,
+                    x: 49.76,
+                    y: 92.5,
+                },
+            ],
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
                 { method: EncounterMethod.Static, split: 'Maylene' },

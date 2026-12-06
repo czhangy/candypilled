@@ -17,6 +17,10 @@ const MANIAC_TUNNEL: Location = {
         },
     ],
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Wake' }],
+    transitions: [
+        { height: 32, location: 'Route 214', width: 32, x: 97.3, y: 49.7 },
+        { height: 32, location: 'Solaceon Town', width: 32, x: 1.43, y: 50 },
+    ],
 };
 
 export default MANIAC_TUNNEL;

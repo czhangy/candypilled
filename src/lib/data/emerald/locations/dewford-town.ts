@@ -13,6 +13,41 @@ const DEWFORD_TOWN: Location = {
         { method: EncounterMethod.Surf, split: 'Winona' },
         { method: EncounterMethod.SuperRod, split: 'Winona' },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 106',
+            width: 320,
+            x: 50,
+            y: -3.12,
+        },
+        {
+            direction: 'right',
+            height: 320,
+            location: 'Route 107',
+            width: 20,
+            x: 103.12,
+            y: 50,
+        },
+        { height: 32, location: 'Dewford Gym', width: 32, x: 42.5, y: 86.09 },
+        {
+            height: 16,
+            location: 'Route 104',
+            subarea: 'South',
+            width: 32,
+            x: 62.5,
+            y: 50,
+        },
+        {
+            height: 16,
+            location: 'Route 109',
+            subarea: 'Beach',
+            width: 32,
+            x: 62.5,
+            y: 45,
+        },
+    ],
 };
 
 export default DEWFORD_TOWN;

@@ -23,6 +23,16 @@ const CAFE_CABIN: Location = {
             y: 24.32,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Route 210',
+            subarea: 'South',
+            width: 32,
+            x: 50,
+            y: 91.89,
+        },
+    ],
 };
 
 export default CAFE_CABIN;

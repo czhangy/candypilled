@@ -24,6 +24,24 @@ const ROUTE_219: Location = {
             y: 72.52,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Sandgem Town',
+            width: 512,
+            x: 50,
+            y: -1.95,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 220',
+            width: 512,
+            x: 50,
+            y: 101.95,
+        },
+    ],
 };
 
 export default ROUTE_219;

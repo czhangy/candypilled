@@ -10,6 +10,23 @@ const ROUTE_204: Location = {
             name: 'South',
             map: route204South,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Jubilife City',
+                    width: 512,
+                    x: 50,
+                    y: 101.95,
+                },
+                {
+                    height: 32,
+                    location: 'Ravaged Path',
+                    width: 32,
+                    x: 35.94,
+                    y: 4.49,
+                },
+            ],
             encountersKey: 'sinnoh-route-204-south-towards-jubilife-city',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Roark' },
@@ -39,6 +56,23 @@ const ROUTE_204: Location = {
             name: 'North',
             map: route204North,
             mapAnchor: MapAnchor.Center,
+            transitions: [
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Floaroma Town',
+                    width: 512,
+                    x: 50,
+                    y: -1.95,
+                },
+                {
+                    height: 32,
+                    location: 'Ravaged Path',
+                    width: 32,
+                    x: 64.06,
+                    y: 82.62,
+                },
+            ],
             encountersKey: 'sinnoh-route-204-north-towards-floaroma-town',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },

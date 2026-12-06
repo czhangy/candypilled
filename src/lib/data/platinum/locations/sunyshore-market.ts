@@ -6,6 +6,9 @@ const SUNYSHORE_MARKET: Location = {
     name: 'Sunyshore Market',
     map: sunyshoreMarket,
     mapAnchor: MapAnchor.Center,
+    transitions: [
+        { height: 32, location: 'Sunyshore City', width: 32, x: 50, y: 95.29 },
+    ],
 };
 
 export default SUNYSHORE_MARKET;
