@@ -40,6 +40,20 @@ export default class BattleHelpers {
             : primaryName;
     }
 
+    /** battle's stored metadata plus the values derived from its data: GenderBased when placed for one gender, StarterBased when any team has a starter condition. */
+    static getMetadata(battle: Battle, game: Game): BattleMetadata[] {
+        const data = game.battles[battle.battleKey];
+        const allTeams = [...data.teams, ...(data.secondTrainer?.teams ?? [])];
+
+        return [
+            ...data.metadata,
+            ...(battle.gender ? [BattleMetadata.GenderBased] : []),
+            ...(allTeams.some((entry) => entry.condition)
+                ? [BattleMetadata.StarterBased]
+                : []),
+        ];
+    }
+
     /** battle's team(s) for starter, split by trainer: one group for a normal battle, two for a tag battle. */
     static getTeamGroups(
         battle: Battle,

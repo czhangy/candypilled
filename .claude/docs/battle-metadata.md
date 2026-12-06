@@ -12,3 +12,6 @@
 - **Tag** — The player fights alongside an NPC ally against two opposing trainers; like `Double`, `BattleData.secondTrainer` holds the second opposing trainer. The ally isn't part of this battle's data: it's the `tagPartner` of the location (or subarea) the battle is placed in, a separate `Game.battles` entry.
 - **BackToBack** — Multiple fights fought consecutively with no break in between — not necessarily the same trainer twice. Modeled as multiple `teams` entries with no `condition`, so all are always active and rendered as consecutive stacked rows.
 - **Gauntlet** — Part of a consecutive multi-battle sequence with no chance to heal between fights (e.g. Elite Four rooms carry `[Boss, Gauntlet]` together, but the trainer doesn't have to be a Boss).
+- **Random** — The trainer's team is randomly selected, modeled as several unconditioned `teams` entries that all render together. Stored in `metadata`, since it can't be told apart from `BackToBack` by the data alone. "RANDOM" badge.
+- **StarterBased** — Derived, never authored: `BattleHelpers.getMetadata` adds it when any team (either trainer's) has a `condition`. "STARTER-BASED" badge. `check:data` rejects it in `metadata`.
+- **GenderBased** — Derived, never authored: added when the placed `Battle` has a `gender`. "GENDER-BASED" badge. `check:data` rejects it in `metadata`.

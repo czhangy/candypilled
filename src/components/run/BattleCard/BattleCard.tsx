@@ -104,7 +104,7 @@ const BattleCard: React.FC<BattleCardProps> = ({
     // RENDERING
     // -------------------------------------------------------------------------
 
-    const metadata = game.battles[battle.battleKey].metadata;
+    const metadata = BattleHelpers.getMetadata(battle, game);
     const splitName = game.battles[battle.battleKey].split;
     const badge = `/badges/${game.badgeAssetFolder}/${StringHelpers.toSlug(splitName)}.png`;
     const teamGroups = BattleHelpers.getTeamGroups(battle, starter, game);
