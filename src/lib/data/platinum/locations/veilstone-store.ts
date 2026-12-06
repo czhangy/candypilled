@@ -207,6 +207,17 @@ const VEILSTONE_STORE: Location = {
             name: '5F',
             map: veilstoneStore5f,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 200, slug: 'fresh-water' },
+                        { cost: 300, slug: 'soda-pop' },
+                        { cost: 350, slug: 'lemonade' },
+                    ],
+                    name: 'Vending Machine',
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -233,6 +244,11 @@ const VEILSTONE_STORE: Location = {
                         { cost: 20, slug: 'iapapa-berry' },
                     ],
                     name: 'Berries',
+                },
+                {
+                    currency: 'money',
+                    items: [{ cost: 200, slug: 'lava-cookie' }],
+                    name: 'Lava Cookies',
                 },
             ],
             transitions: [

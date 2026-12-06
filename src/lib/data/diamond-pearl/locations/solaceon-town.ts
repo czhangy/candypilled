@@ -6,6 +6,28 @@ const SOLACEON_TOWN: Location = {
     name: 'Solaceon Town',
     map: solaceonTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 250, slug: 'burn-heal' },
+                { cost: 250, slug: 'ice-heal' },
+                { cost: 550, slug: 'escape-rope' },
+                { cost: 350, slug: 'repel' },
+                { cost: 50, slug: 'air-mail' },
+                { cost: 1000, slug: 'net-ball' },
+                { cost: 1000, slug: 'nest-ball' },
+                { cost: 1000, slug: 'dusk-ball' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     transitions: [
         {
             height: 32,

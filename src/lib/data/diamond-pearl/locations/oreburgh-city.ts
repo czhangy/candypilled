@@ -6,6 +6,21 @@ const OREBURGH_CITY: Location = {
     name: 'Oreburgh City',
     map: oreburghCity,
     mapAnchor: MapAnchor.TopLeft,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 50, slug: 'tunnel-mail' },
+                { cost: 300, slug: 'heal-ball' },
+                { cost: 1000, slug: 'net-ball' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     encountersKey: 'oreburgh-city-trade',
     methodSplits: [{ method: EncounterMethod.Trade, split: 'Roark' }],
     transitions: [

@@ -87,6 +87,12 @@ const ROUTE_210: Location = {
             name: 'North',
             map: route210North,
             mapAnchor: MapAnchor.BottomRight,
+            tutorMoves: [
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'draco-meteor',
+                },
+            ],
             encountersKey: 'sinnoh-route-210-west-towards-celestic-town',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Fantina' },
