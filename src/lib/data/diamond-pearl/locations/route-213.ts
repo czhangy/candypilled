@@ -63,6 +63,14 @@ const ROUTE_213: Location = {
     ],
     transitions: [
         {
+            direction: 'up',
+            height: 20,
+            location: 'Valor Lakefront',
+            width: 1536,
+            x: 50,
+            y: -0.98,
+        },
+        {
             height: 32,
             location: 'Footstep House',
             width: 32,

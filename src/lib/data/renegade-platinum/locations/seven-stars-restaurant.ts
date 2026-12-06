@@ -62,6 +62,15 @@ const SEVEN_STARS_RESTAURANT: Location = {
             y: 81.2,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Valor Lakefront',
+            width: 32,
+            x: 50.55,
+            y: 95.45,
+        },
+    ],
 };
 
 export default SEVEN_STARS_RESTAURANT;

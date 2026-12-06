@@ -34,6 +34,48 @@ const VALOR_LAKEFRONT: Location = {
             y: 51.66,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Lake Valor',
+            subarea: 'Pre-Giratina',
+            width: 32,
+            x: 70.12,
+            y: 39.06,
+        },
+        {
+            direction: 'right',
+            height: 1024,
+            location: 'Route 222',
+            subarea: 'Main',
+            width: 20,
+            x: 100.98,
+            y: 50,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 214',
+            width: 512,
+            x: 75,
+            y: -0.98,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 213',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+        {
+            height: 32,
+            location: 'Seven Stars Restaurant',
+            width: 32,
+            x: 54,
+            y: 86.52,
+        },
+    ],
 };
 
 export default VALOR_LAKEFRONT;

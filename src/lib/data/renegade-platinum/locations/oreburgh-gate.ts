@@ -35,6 +35,31 @@ const OREBURGH_GATE: Location = {
                     y: 66.74,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 203',
+                    width: 32,
+                    x: 5.57,
+                    y: 75.75,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh City',
+                    subarea: 'City',
+                    width: 32,
+                    x: 93.54,
+                    y: 75.75,
+                },
+                {
+                    height: 32,
+                    location: 'Oreburgh Gate',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 71.71,
+                    y: 12.01,
+                },
+            ],
         },
         {
             name: 'B1F',
@@ -83,6 +108,16 @@ const OREBURGH_GATE: Location = {
                     battleKey: 'veteran-grant',
                     x: 21.17,
                     y: 53.4,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Oreburgh Gate',
+                    subarea: '1F',
+                    width: 32,
+                    x: 73.44,
+                    y: 11.75,
                 },
             ],
         },

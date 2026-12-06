@@ -28,6 +28,40 @@ const SANDGEM_TOWN: Location = {
                     slug: 'poke-ball',
                 },
             ],
+            transitions: [
+                {
+                    direction: 'left',
+                    height: 512,
+                    location: 'Route 201',
+                    width: 20,
+                    x: -1.95,
+                    y: 50.0,
+                },
+                {
+                    direction: 'up',
+                    height: 20,
+                    location: 'Route 202',
+                    width: 512,
+                    x: 50.0,
+                    y: -1.95,
+                },
+                {
+                    direction: 'down',
+                    height: 20,
+                    location: 'Route 219',
+                    width: 512,
+                    x: 50.0,
+                    y: 101.95,
+                },
+                {
+                    height: 32,
+                    location: 'Sandgem Town',
+                    subarea: 'Lab',
+                    width: 32,
+                    x: 26.56,
+                    y: 32.81,
+                },
+            ],
         },
         {
             name: 'Lab',
@@ -35,6 +69,16 @@ const SANDGEM_TOWN: Location = {
             mapAnchor: MapAnchor.Center,
             encountersKey: 'sandgem-town-lab',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Roark' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Sandgem Town',
+                    subarea: 'Town',
+                    width: 32,
+                    x: 32.66,
+                    y: 96.4,
+                },
+            ],
         },
     ],
 };

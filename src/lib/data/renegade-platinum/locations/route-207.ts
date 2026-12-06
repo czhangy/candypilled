@@ -93,6 +93,41 @@ const ROUTE_207: Location = {
             y: 25.2,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 206',
+            width: 1024,
+            x: 50.0,
+            y: -1.95,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Oreburgh City',
+            subarea: 'City',
+            width: 1024,
+            x: 50.0,
+            y: 101.95,
+        },
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '1F (207)',
+            width: 32,
+            x: 85.06,
+            y: 26.37,
+        },
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '2F',
+            width: 32,
+            x: 96.68,
+            y: 41.99,
+        },
+    ],
 };
 
 export default ROUTE_207;

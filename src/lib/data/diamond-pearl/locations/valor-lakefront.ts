@@ -37,7 +37,7 @@ const VALOR_LAKEFRONT: Location = {
         {
             direction: 'down',
             height: 20,
-            location: 'Grand Lake',
+            location: 'Route 213',
             width: 512,
             x: 50,
             y: 100.98,

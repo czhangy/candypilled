@@ -88,6 +88,38 @@ const WAYWARD_CAVE: Location = {
                     y: 82.87,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Route 206',
+                    width: 32,
+                    x: 31.77,
+                    y: 96.66,
+                },
+                {
+                    height: 32,
+                    location: 'Route 206',
+                    width: 32,
+                    x: 43.23,
+                    y: 93.75,
+                },
+                {
+                    height: 32,
+                    location: 'Wayward Cave',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 27.86,
+                    y: 93.53,
+                },
+                {
+                    height: 32,
+                    location: 'Wayward Cave',
+                    subarea: 'B1F',
+                    width: 32,
+                    x: 56.12,
+                    y: 93.53,
+                },
+            ],
         },
         {
             name: 'B1F',
@@ -95,6 +127,24 @@ const WAYWARD_CAVE: Location = {
             mapAnchor: MapAnchor.Bottom,
             encountersKey: 'wayward-cave',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Fantina' }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Wayward Cave',
+                    subarea: '1F',
+                    width: 32,
+                    x: 35.9,
+                    y: 89.77,
+                },
+                {
+                    height: 32,
+                    location: 'Wayward Cave',
+                    subarea: '1F',
+                    width: 32,
+                    x: 93.48,
+                    y: 85.23,
+                },
+            ],
         },
     ],
 };

@@ -50,6 +50,17 @@ const POKEMON_MANSION: Location = {
             y: 23.4,
         },
     ],
+    transitions: [
+        { height: 32, location: 'Trophy Garden', width: 32, x: 57.98, y: 5.13 },
+        {
+            height: 32,
+            location: 'Route 212',
+            subarea: 'North (Galactic)',
+            width: 32,
+            x: 57.98,
+            y: 96.15,
+        },
+    ],
 };
 
 export default POKEMON_MANSION;

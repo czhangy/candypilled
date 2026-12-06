@@ -21,6 +21,23 @@ const SPEAR_PILLAR: Location = {
             y: 48.58,
         },
     ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Distortion World',
+            width: 32,
+            x: 49.57,
+            y: 29.11,
+        },
+        {
+            height: 32,
+            location: 'Mt. Coronet',
+            subarea: '6F',
+            width: 32,
+            x: 49.15,
+            y: 89.07,
+        },
+    ],
 };
 
 export default SPEAR_PILLAR;

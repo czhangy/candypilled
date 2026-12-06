@@ -85,6 +85,24 @@ const ROUTE_217: Location = {
             y: 8.64,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Acuity Lakefront',
+            width: 512,
+            x: 50,
+            y: -0.49,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Route 216',
+            width: 512,
+            x: 50.0,
+            y: 100.49,
+        },
+    ],
 };
 
 export default ROUTE_217;

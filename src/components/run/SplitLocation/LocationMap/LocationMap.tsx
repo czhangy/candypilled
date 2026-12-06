@@ -175,7 +175,11 @@ const LocationMap: React.FC<LocationMapProps> = ({
     } else if (selectedBattle !== prevSelectedBattle && hasMeasuredViewport) {
         setPrevSelectedBattle(selectedBattle);
         setPendingCenter(false);
-        if (selectedBattle) setPan(getPanCenteredOn(selectedBattle));
+        setPan(
+            selectedBattle
+                ? getPanCenteredOn(selectedBattle)
+                : getAnchorPan(mapAnchor)
+        );
     } else if (pendingCenter && hasMeasuredViewport && !selectedBattle) {
         setPendingCenter(false);
         setPan(getAnchorPan(mapAnchor));

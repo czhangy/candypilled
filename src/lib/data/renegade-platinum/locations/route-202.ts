@@ -49,6 +49,26 @@ const ROUTE_202: Location = {
             y: 12.7,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Jubilife City',
+            subarea: 'City',
+            width: 512,
+            x: 50,
+            y: -1.95,
+        },
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Sandgem Town',
+            subarea: 'Town',
+            width: 512,
+            x: 50.0,
+            y: 101.95,
+        },
+    ],
 };
 
 export default ROUTE_202;

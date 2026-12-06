@@ -50,6 +50,24 @@ const ROUTE_220: Location = {
             y: 66.4,
         },
     ],
+    transitions: [
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 219',
+            width: 1023,
+            x: 50.0,
+            y: -1.96,
+        },
+        {
+            direction: 'right',
+            height: 511,
+            location: 'Route 221',
+            width: 20,
+            x: 100.98,
+            y: 50.0,
+        },
+    ],
 };
 
 export default ROUTE_220;

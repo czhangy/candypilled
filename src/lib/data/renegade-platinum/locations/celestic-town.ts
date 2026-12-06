@@ -1,4 +1,7 @@
-import { celesticRuins, celesticTown } from '@/lib/data/renegade-platinum/maps';
+import {
+    celesticTownRuins,
+    celesticTownTown,
+} from '@/lib/data/renegade-platinum/maps';
 import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
@@ -7,7 +10,7 @@ const CELESTIC_TOWN: Location = {
     subareas: [
         {
             name: 'Town',
-            map: celesticTown,
+            map: celesticTownTown,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'celestic-town',
             methodSplits: [
@@ -23,10 +26,38 @@ const CELESTIC_TOWN: Location = {
                     y: 31.45,
                 },
             ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Celestic Town',
+                    subarea: 'Ruins',
+                    width: 32,
+                    x: 48.44,
+                    y: 29.69,
+                },
+                {
+                    direction: 'left',
+                    height: 512,
+                    location: 'Route 211',
+                    subarea: 'East',
+                    width: 20,
+                    x: -1.95,
+                    y: 50,
+                },
+                {
+                    direction: 'right',
+                    height: 512,
+                    location: 'Route 210',
+                    subarea: 'North',
+                    width: 20,
+                    x: 101.95,
+                    y: 50,
+                },
+            ],
         },
         {
             name: 'Ruins',
-            map: celesticRuins,
+            map: celesticTownRuins,
             mapAnchor: MapAnchor.Center,
             items: [
                 {
@@ -42,6 +73,16 @@ const CELESTIC_TOWN: Location = {
                     battleKey: 'galactic-boss-cyrus-celestic-ruins',
                     x: 50.18,
                     y: 9.35,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Celestic Town',
+                    subarea: 'Town',
+                    width: 32,
+                    x: 55.88,
+                    y: 92.1,
                 },
             ],
         },

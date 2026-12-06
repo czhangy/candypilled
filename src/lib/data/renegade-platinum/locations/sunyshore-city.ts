@@ -36,6 +36,47 @@ const SUNYSHORE_CITY: Location = {
             y: 17.3,
         },
     ],
+    transitions: [
+        {
+            direction: 'left',
+            height: 1023,
+            location: 'Route 222',
+            subarea: 'Main',
+            width: 20,
+            x: -0.98,
+            y: 50.0,
+        },
+        {
+            direction: 'up',
+            height: 20,
+            location: 'Route 223',
+            width: 1024,
+            x: 50.0,
+            y: -0.98,
+        },
+        {
+            height: 32,
+            location: 'Sunyshore Gym',
+            subarea: 'Room 1',
+            width: 32,
+            x: 21.09,
+            y: 18.18,
+        },
+        {
+            height: 32,
+            location: 'Sunyshore Market',
+            width: 32,
+            x: 28.12,
+            y: 41.64,
+        },
+        {
+            height: 32,
+            location: 'Vista Lighthouse',
+            width: 32,
+            x: 85.16,
+            y: 85.04,
+        },
+    ],
 };
 
 export default SUNYSHORE_CITY;

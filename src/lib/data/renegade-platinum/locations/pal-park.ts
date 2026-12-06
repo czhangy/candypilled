@@ -22,6 +22,9 @@ const PAL_PARK: Location = {
             y: 4.07,
         },
     ],
+    transitions: [
+        { height: 32, location: 'Route 221', width: 32, x: 44.0, y: 96.9 },
+    ],
 };
 
 export default PAL_PARK;

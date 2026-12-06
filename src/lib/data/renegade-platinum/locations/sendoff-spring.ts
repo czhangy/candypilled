@@ -15,6 +15,16 @@ const SENDOFF_SPRING: Location = {
         { method: EncounterMethod.SuperRod, split: 'Volkner' },
         { method: EncounterMethod.PokeRadar, split: 'Volkner' },
     ],
+    transitions: [
+        {
+            direction: 'down',
+            height: 20,
+            location: 'Spring Path',
+            width: 1024,
+            x: 50,
+            y: 100.98,
+        },
+    ],
 };
 
 export default SENDOFF_SPRING;

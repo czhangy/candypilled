@@ -35,12 +35,22 @@ const TRAINERS_SCHOOL: Location = {
         {
             battleKey: 'school-kid-harrison',
             x: 76.88,
-            y: 16.8,
+            y: 15.19,
         },
         {
             battleKey: 'school-kid-christine',
             x: 90.21,
-            y: 16.8,
+            y: 15.19,
+        },
+    ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Jubilife City',
+            subarea: 'City',
+            width: 32,
+            x: 43.33,
+            y: 94.84,
         },
     ],
 };
