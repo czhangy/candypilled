@@ -1,3 +1,5 @@
+@use '@/styles/mixins' as *;
+
 .col-item {
     width: 13rem;
 }
@@ -7,13 +9,7 @@
 }
 
 .item-name {
-    align-items: center;
-    display: flex;
-    gap: 0.5rem;
-
-    img {
-        image-rendering: pixelated;
-    }
+    @include icon-label;
 }
 
 .cost {

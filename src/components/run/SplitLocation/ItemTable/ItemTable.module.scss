@@ -1,3 +1,4 @@
+@use '@/styles/mixins' as *;
 @use '@/styles/constants' as *;
 
 .col-item {
@@ -17,13 +18,7 @@
 }
 
 .item-name {
-    align-items: center;
-    display: flex;
-    gap: 0.5rem;
-
-    img {
-        image-rendering: pixelated;
-    }
+    @include icon-label;
 }
 
 .found-cell {

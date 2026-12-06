@@ -196,6 +196,16 @@
     margin: 0;
 }
 
+@mixin icon-label {
+    align-items: center;
+    display: flex;
+    gap: 0.5rem;
+
+    img {
+        image-rendering: pixelated;
+    }
+}
+
 @mixin mono-label {
     font-family: $font-mono;
     font-weight: 700;

@@ -710,6 +710,9 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                                                         dataSource={
                                                             game.dataSource
                                                         }
+                                                        generation={
+                                                            game.generation
+                                                        }
                                                         tutorMoves={
                                                             section.tutorMoves
                                                         }

@@ -6,10 +6,15 @@ import styles from './TutorTable.module.scss';
 
 type TutorTableProps = {
     dataSource: GameDataSource;
+    generation: number;
     tutorMoves: TutorMove[];
 };
 
-const TutorTable: React.FC<TutorTableProps> = ({ dataSource, tutorMoves }) => {
+const TutorTable: React.FC<TutorTableProps> = ({
+    dataSource,
+    generation,
+    tutorMoves,
+}) => {
     // -------------------------------------------------------------------------
     // CONSTANTS
     // -------------------------------------------------------------------------
@@ -18,7 +23,10 @@ const TutorTable: React.FC<TutorTableProps> = ({ dataSource, tutorMoves }) => {
         name: string;
         shards: ShardCost;
         slug: string;
+        type: string;
     };
+
+    const MOVE_ICON_SIZE = 24;
 
     const SHARD_ICON_SIZE = 32;
 
@@ -39,12 +47,18 @@ const TutorTable: React.FC<TutorTableProps> = ({ dataSource, tutorMoves }) => {
                 dataSource,
                 tutorMove.slug
             );
-            return moveData
+            const moveValues = MoveHelpers.getMoveForGeneration(
+                dataSource,
+                tutorMove.slug,
+                generation
+            );
+            return moveData && moveValues
                 ? [
                       {
                           name: moveData.name,
                           shards: tutorMove.shards,
                           slug: tutorMove.slug,
+                          type: moveValues.type,
                       },
                   ]
                 : [];
@@ -62,9 +76,19 @@ const TutorTable: React.FC<TutorTableProps> = ({ dataSource, tutorMoves }) => {
                 <col className={styles['col-cost']} />
             </colgroup>
             <tbody>
-                {rows.map(({ name, shards, slug }) => (
+                {rows.map(({ name, shards, slug, type }) => (
                     <tr key={slug}>
-                        <td>{name}</td>
+                        <td>
+                            <span className={styles['move-name']}>
+                                <Image
+                                    alt={`${type} TM`}
+                                    height={MOVE_ICON_SIZE}
+                                    src={`/items/tm-${type}.png`}
+                                    width={MOVE_ICON_SIZE}
+                                />
+                                {name}
+                            </span>
+                        </td>
                         <td className={styles.cost}>
                             <span className={styles.shards}>
                                 {SHARD_COLORS.filter(
