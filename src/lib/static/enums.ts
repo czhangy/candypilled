@@ -59,9 +59,16 @@ export enum BattleMetadata {
     Choice = 'Choice',
     Double = 'Double',
     Gauntlet = 'Gauntlet',
+    // Derived by BattleHelpers.getMetadata from the placed Battle's `gender`,
+    // never authored in BattleData.metadata.
+    GenderBased = 'Gender Based',
     Miniboss = 'Miniboss',
     Optional = 'Optional',
+    Random = 'Random',
     Required = 'Required',
+    // Derived by BattleHelpers.getMetadata from the teams' starter
+    // conditions, never authored in BattleData.metadata.
+    StarterBased = 'Starter Based',
     Tag = 'Tag',
     TrueDouble = 'True Double',
 }

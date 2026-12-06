@@ -159,6 +159,19 @@ const checkBattleMetadata = (game: Game): string[] => {
         });
 };
 
+const DERIVED_METADATA = [
+    BattleMetadata.GenderBased,
+    BattleMetadata.StarterBased,
+];
+
+const checkDerivedMetadata = (game: Game): string[] =>
+    Object.entries(game.battles).flatMap(([key, battle]) =>
+        DERIVED_METADATA.filter((value) => battle.metadata.includes(value)).map(
+            (value) =>
+                `battle ${key}: "${value}" metadata is derived, remove it`
+        )
+    );
+
 const PROGRESSION_METADATA = [
     BattleMetadata.Required,
     BattleMetadata.Boss,
@@ -519,6 +532,7 @@ const checkGame = (game: Game, games: Game[]): Report => {
             ...checkSplitNames(game),
             ...checkTrainerClasses(game),
             ...checkBattleMetadata(game),
+            ...checkDerivedMetadata(game),
             ...checkSplitWiring(game, siblings),
             ...checkBattleOrder(game, siblings),
             ...checkAiFlags(game),

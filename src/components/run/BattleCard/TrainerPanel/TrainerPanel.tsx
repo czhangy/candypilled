@@ -110,6 +110,12 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
                     })}
                 </div>
             )}
+            {metadata.includes(BattleMetadata.StarterBased) && (
+                <div className={styles['trainer__metadata']}>STARTER-BASED</div>
+            )}
+            {metadata.includes(BattleMetadata.GenderBased) && (
+                <div className={styles['trainer__metadata']}>GENDER-BASED</div>
+            )}
             {battle.fieldCondition && (
                 <div className={styles['trainer__metadata']}>
                     {battle.fieldCondition.toUpperCase()}
@@ -149,6 +155,9 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
             )}
             {metadata.includes(BattleMetadata.Gauntlet) && (
                 <div className={styles['trainer__metadata']}>GAUNTLET</div>
+            )}
+            {metadata.includes(BattleMetadata.Random) && (
+                <div className={styles['trainer__metadata']}>RANDOM</div>
             )}
             {metadata.includes(BattleMetadata.Boss) && (
                 <div className={styles['trainer__metadata']}>BOSS</div>
