@@ -43,6 +43,21 @@ const PokemonSummary: React.FC<PokemonSummaryProps> = ({
         'https://bulbapedia.bulbagarden.net/wiki/Experience#Growth_rate';
 
     // -------------------------------------------------------------------------
+    // RENDERING
+    // -------------------------------------------------------------------------
+
+    // PokeAPI's genderRate is the female share in eighths; -1 is genderless,
+    // which leaves no shares to show.
+    const femalePercent = ((pokemon?.genderRate ?? 0) / 8) * 100;
+    const genderShares =
+        pokemon && pokemon.genderRate >= 0
+            ? [
+                  { gender: 'male', percent: 100 - femalePercent, symbol: '♂' },
+                  { gender: 'female', percent: femalePercent, symbol: '♀' },
+              ].filter((share) => share.percent > 0)
+            : [];
+
+    // -------------------------------------------------------------------------
     // HANDLERS
     // -------------------------------------------------------------------------
 
@@ -175,6 +190,35 @@ const PokemonSummary: React.FC<PokemonSummaryProps> = ({
                                         pokemon.growthRate
                                     )}
                                 </a>
+                            </div>
+                            <div className={styles.stat}>
+                                <span className={styles['stat-label']}>
+                                    Gender
+                                </span>
+                                <span className={styles['stat-value']}>
+                                    {genderShares.length === 0
+                                        ? 'Genderless'
+                                        : genderShares.map((share) => (
+                                              <span
+                                                  className={
+                                                      styles['gender-share']
+                                                  }
+                                                  key={share.gender}
+                                              >
+                                                  {share.percent}%{' '}
+                                                  <span
+                                                      className={[
+                                                          styles.gender,
+                                                          styles[
+                                                              `gender--${share.gender}`
+                                                          ],
+                                                      ].join(' ')}
+                                                  >
+                                                      {share.symbol}
+                                                  </span>
+                                              </span>
+                                          ))}
+                                </span>
                             </div>
                         </div>
                     </div>

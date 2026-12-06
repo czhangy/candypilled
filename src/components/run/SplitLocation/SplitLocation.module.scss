@@ -141,17 +141,30 @@
                     grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
                     width: 100%;
 
-                    // Two columns only at the page's full width, where the
-                    // evolution line fits; any narrower, stack to one column.
-                    @media (width < $max-content-width) {
-                        grid-template-columns: 1fr;
-                    }
-
                     .left-column {
                         display: flex;
                         flex-direction: column;
                         gap: 1rem;
                         min-width: 0;
+                    }
+
+                    // Two columns only at the page's full width, where the
+                    // evolution line fits; any narrower, stack to one column
+                    // with the Pokédex between encounters and items.
+                    @media (width < $max-content-width) {
+                        grid-template-columns: 1fr;
+
+                        .left-column {
+                            display: contents;
+
+                            .items {
+                                order: 2;
+                            }
+                        }
+
+                        .pokedex {
+                            order: 1;
+                        }
                     }
                 }
             }

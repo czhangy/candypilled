@@ -676,57 +676,67 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                                             />
                                         )}
                                         {section.items.length > 0 && (
-                                            <ItemTable
-                                                dataSource={game.dataSource}
-                                                items={section.items}
-                                            />
+                                            <div className={styles.items}>
+                                                <ItemTable
+                                                    dataSource={game.dataSource}
+                                                    items={section.items}
+                                                />
+                                            </div>
                                         )}
                                     </div>
                                     {visibleEncounters && (
-                                        <PokedexTile
-                                            dupes={dupes}
-                                            encounter={encounter}
-                                            game={game}
-                                            generation={game.generation}
-                                            isEggEncounter={isEggEncounter}
-                                            isLocationMissed={isMissed}
-                                            isStarterEncounter={
-                                                isStarterEncounter
-                                            }
-                                            maxLevel={
-                                                selectedEncounter?.maxLevel ??
-                                                null
-                                            }
-                                            minLevel={
-                                                selectedEncounter?.minLevel ??
-                                                null
-                                            }
-                                            mode="catch"
-                                            onAddPokemon={
-                                                handlePokedexTileAddPokemon
-                                            }
-                                            onRemovePokemon={
-                                                handleRemovePokemon
-                                            }
-                                            onSelectAbility={onSelectAbility}
-                                            onSelectLocation={onSelectLocation}
-                                            onSelectMove={onSelectMove}
-                                            onSelectSpecies={(
-                                                species: string
-                                            ) => setSpeciesOverride(species)}
-                                            onSelectSpeciesLink={
-                                                onSelectSpecies
-                                            }
-                                            originalSpecies={
-                                                selectedEncounter?.species
-                                            }
-                                            species={
-                                                speciesOverride ??
-                                                selectedEncounter?.species
-                                            }
-                                            usedLocations={usedLocations}
-                                            variant={variant}
-                                        />
+                                        <div className={styles.pokedex}>
+                                            <PokedexTile
+                                                dupes={dupes}
+                                                encounter={encounter}
+                                                game={game}
+                                                generation={game.generation}
+                                                isEggEncounter={isEggEncounter}
+                                                isLocationMissed={isMissed}
+                                                isStarterEncounter={
+                                                    isStarterEncounter
+                                                }
+                                                maxLevel={
+                                                    selectedEncounter?.maxLevel ??
+                                                    null
+                                                }
+                                                minLevel={
+                                                    selectedEncounter?.minLevel ??
+                                                    null
+                                                }
+                                                mode="catch"
+                                                onAddPokemon={
+                                                    handlePokedexTileAddPokemon
+                                                }
+                                                onRemovePokemon={
+                                                    handleRemovePokemon
+                                                }
+                                                onSelectAbility={
+                                                    onSelectAbility
+                                                }
+                                                onSelectLocation={
+                                                    onSelectLocation
+                                                }
+                                                onSelectMove={onSelectMove}
+                                                onSelectSpecies={(
+                                                    species: string
+                                                ) =>
+                                                    setSpeciesOverride(species)
+                                                }
+                                                onSelectSpeciesLink={
+                                                    onSelectSpecies
+                                                }
+                                                originalSpecies={
+                                                    selectedEncounter?.species
+                                                }
+                                                species={
+                                                    speciesOverride ??
+                                                    selectedEncounter?.species
+                                                }
+                                                usedLocations={usedLocations}
+                                                variant={variant}
+                                            />
+                                        </div>
                                     )}
                                 </div>
                             )}
