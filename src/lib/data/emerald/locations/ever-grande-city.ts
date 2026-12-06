@@ -55,6 +55,21 @@ const EVER_GRANDE_CITY: Location = {
             name: 'Lobby',
             map: everGrandeCityLobby,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 1200, slug: 'ultra-ball' },
+                        { cost: 1200, slug: 'hyper-potion' },
+                        { cost: 2500, slug: 'max-potion' },
+                        { cost: 3000, slug: 'full-restore' },
+                        { cost: 600, slug: 'full-heal' },
+                        { cost: 1500, slug: 'revive' },
+                        { cost: 700, slug: 'max-repel' },
+                    ],
+                    name: 'Poké Mart',
+                },
+            ],
             transitions: [
                 {
                     height: 32,

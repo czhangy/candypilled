@@ -8359,5 +8359,39 @@
                 "description": "A bundle of 15 each of the Pomeg, Kelpsy, Qualot, Hondew, Grepa and Tamato Berries, sold by the Farmer in the Solaceon Day Care."
             }
         ]
+    },
+    "fluffy-tail": {
+        "slug": "fluffy-tail",
+        "name": "Fluffy Tail",
+        "category": "gameplay",
+        "effect": "Escapes from a wild battle.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/fluffy-tail.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Use to flee from any battle with a wild POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A very long and fluffy tail. Use it to flee from any battle with a wild Pokémon."
+            }
+        ]
+    },
+    "secret-power": {
+        "slug": "secret-power",
+        "name": "Secret Power",
+        "category": "all-machines",
+        "effect": "Teaches Secret Power to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tm-normal.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Secret Power to a compatible Pokémon."
+            }
+        ]
     }
 }

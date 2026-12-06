@@ -13,6 +13,49 @@ const SLATEPORT_CITY: Location = {
             name: 'City',
             map: slateportCity,
             mapAnchor: MapAnchor.Bottom,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 200, slug: 'poke-ball' },
+                        { cost: 600, slug: 'great-ball' },
+                        { cost: 300, slug: 'potion' },
+                        { cost: 700, slug: 'super-potion' },
+                        { cost: 100, slug: 'antidote' },
+                        { cost: 200, slug: 'paralyze-heal' },
+                        { cost: 550, slug: 'escape-rope' },
+                        { cost: 350, slug: 'repel' },
+                        { cost: 50, slug: 'harbor-mail' },
+                    ],
+                    name: 'Poké Mart',
+                },
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 9800, slug: 'protein' },
+                        { cost: 9800, slug: 'iron' },
+                        { cost: 9800, slug: 'carbos' },
+                        { cost: 9800, slug: 'zinc' },
+                        { cost: 9800, slug: 'calcium' },
+                        { cost: 9800, slug: 'hp-up' },
+                    ],
+                    name: 'Energy Guru',
+                },
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 3000, slug: 'hidden-power' },
+                        { cost: 3000, slug: 'secret-power' },
+                    ],
+                    name: 'TM Shop',
+                },
+            ],
+            tutorMoves: [
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'swagger',
+                },
+            ],
             encountersKey: 'slateport-city-area',
             methodSplits: [
                 { method: EncounterMethod.GoodRod, split: 'Winona' },
