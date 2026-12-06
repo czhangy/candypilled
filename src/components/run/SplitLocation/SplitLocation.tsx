@@ -18,6 +18,8 @@ import {
     MapTransition,
     MethodSplit,
     Run,
+    Shop,
+    TutorMove,
 } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 import EncounterHelpers from '@/lib/utils/EncounterHelpers';
@@ -31,7 +33,9 @@ import EncounterTable from './EncounterTable/EncounterTable';
 import ItemTable from './ItemTable/ItemTable';
 import LocationMap from './LocationMap/LocationMap';
 import PokedexTile from './PokedexTile/PokedexTile';
+import ShopTable from './ShopTable/ShopTable';
 import styles from './SplitLocation.module.scss';
+import TutorTable from './TutorTable/TutorTable';
 
 type SplitLocationProps = {
     game: Game;
@@ -83,7 +87,9 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
         encounters?: Encounter[];
         items: LocationItem[];
         methodSplits: MethodSplit[];
+        shops: Shop[];
         transitions: MapTransition[];
+        tutorMoves: TutorMove[];
     };
 
     // -------------------------------------------------------------------------
@@ -408,10 +414,12 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                 : undefined,
             items: subarea.items ?? [],
             methodSplits: subarea.methodSplits ?? [],
+            shops: subarea.shops ?? [],
             transitions: BattleHelpers.filterByGame(
                 subarea.transitions ?? [],
                 game
             ),
+            tutorMoves: subarea.tutorMoves ?? [],
         };
     } else {
         section = {
@@ -433,10 +441,12 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                 : undefined,
             items: location.items ?? [],
             methodSplits: location.methodSplits ?? [],
+            shops: location.shops ?? [],
             transitions: BattleHelpers.filterByGame(
                 location.transitions ?? [],
                 game
             ),
+            tutorMoves: location.tutorMoves ?? [],
         };
     }
     const currentTagPartner = BattleHelpers.filterBySplit(
@@ -506,7 +516,13 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
     const visibleEncounters = allEncountersHidden
         ? undefined
         : section.encounters;
-    const hasLowerSection = !!visibleEncounters || section.items.length > 0;
+    const hasLeftColumn =
+        !!visibleEncounters ||
+        section.items.length > 0 ||
+        section.tutorMoves.length > 0;
+    const displayedSpecies = speciesOverride ?? selectedEncounter?.species;
+    const hasRightColumn = !!displayedSpecies || section.shops.length > 0;
+    const hasLowerSection = hasLeftColumn || hasRightColumn;
 
     // -------------------------------------------------------------------------
     // MARKUP
@@ -649,93 +665,139 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                             )}
                             {hasLowerSection && (
                                 <div className={styles['lower-section']}>
-                                    <div className={styles['left-column']}>
-                                        {visibleEncounters && (
-                                            <EncounterTable
-                                                badgeAssetFolder={
-                                                    game.badgeAssetFolder
-                                                }
-                                                caughtHere={encounter}
-                                                dataSource={game.dataSource}
-                                                dupes={dupes}
-                                                encounters={visibleEncounters}
-                                                generation={game.generation}
-                                                isMissed={isMissed}
-                                                methodSplits={
-                                                    section.methodSplits
-                                                }
-                                                onSelectEncounter={
-                                                    handleEncounterSelect
-                                                }
-                                                onToggleMissed={
-                                                    handleToggleMissed
-                                                }
-                                                selectedSpecies={
-                                                    selectedEncounter?.species
-                                                }
-                                            />
-                                        )}
-                                        {section.items.length > 0 && (
-                                            <div className={styles.items}>
-                                                <ItemTable
+                                    {hasLeftColumn && (
+                                        <div className={styles['left-column']}>
+                                            {visibleEncounters && (
+                                                <EncounterTable
+                                                    badgeAssetFolder={
+                                                        game.badgeAssetFolder
+                                                    }
+                                                    caughtHere={encounter}
                                                     dataSource={game.dataSource}
-                                                    items={section.items}
+                                                    dupes={dupes}
+                                                    encounters={
+                                                        visibleEncounters
+                                                    }
+                                                    generation={game.generation}
+                                                    isMissed={isMissed}
+                                                    methodSplits={
+                                                        section.methodSplits
+                                                    }
+                                                    onSelectEncounter={
+                                                        handleEncounterSelect
+                                                    }
+                                                    onToggleMissed={
+                                                        handleToggleMissed
+                                                    }
+                                                    selectedSpecies={
+                                                        selectedEncounter?.species
+                                                    }
                                                 />
-                                            </div>
-                                        )}
-                                    </div>
-                                    {visibleEncounters && (
-                                        <div className={styles.pokedex}>
-                                            <PokedexTile
-                                                dupes={dupes}
-                                                encounter={encounter}
-                                                game={game}
-                                                generation={game.generation}
-                                                isEggEncounter={isEggEncounter}
-                                                isLocationMissed={isMissed}
-                                                isStarterEncounter={
-                                                    isStarterEncounter
-                                                }
-                                                maxLevel={
-                                                    selectedEncounter?.maxLevel ??
-                                                    null
-                                                }
-                                                minLevel={
-                                                    selectedEncounter?.minLevel ??
-                                                    null
-                                                }
-                                                mode="catch"
-                                                onAddPokemon={
-                                                    handlePokedexTileAddPokemon
-                                                }
-                                                onRemovePokemon={
-                                                    handleRemovePokemon
-                                                }
-                                                onSelectAbility={
-                                                    onSelectAbility
-                                                }
-                                                onSelectLocation={
-                                                    onSelectLocation
-                                                }
-                                                onSelectMove={onSelectMove}
-                                                onSelectSpecies={(
-                                                    species: string
-                                                ) =>
-                                                    setSpeciesOverride(species)
-                                                }
-                                                onSelectSpeciesLink={
-                                                    onSelectSpecies
-                                                }
-                                                originalSpecies={
-                                                    selectedEncounter?.species
-                                                }
-                                                species={
-                                                    speciesOverride ??
-                                                    selectedEncounter?.species
-                                                }
-                                                usedLocations={usedLocations}
-                                                variant={variant}
-                                            />
+                                            )}
+                                            {section.items.length > 0 && (
+                                                <div className={styles.items}>
+                                                    <ItemTable
+                                                        dataSource={
+                                                            game.dataSource
+                                                        }
+                                                        items={section.items}
+                                                    />
+                                                </div>
+                                            )}
+                                            {section.tutorMoves.length > 0 && (
+                                                <div className={styles.tutors}>
+                                                    <TutorTable
+                                                        dataSource={
+                                                            game.dataSource
+                                                        }
+                                                        generation={
+                                                            game.generation
+                                                        }
+                                                        tutorMoves={
+                                                            section.tutorMoves
+                                                        }
+                                                    />
+                                                </div>
+                                            )}
+                                        </div>
+                                    )}
+                                    {hasRightColumn && (
+                                        <div className={styles['right-column']}>
+                                            {displayedSpecies && (
+                                                <div className={styles.pokedex}>
+                                                    <PokedexTile
+                                                        dupes={dupes}
+                                                        encounter={encounter}
+                                                        game={game}
+                                                        generation={
+                                                            game.generation
+                                                        }
+                                                        isEggEncounter={
+                                                            isEggEncounter
+                                                        }
+                                                        isLocationMissed={
+                                                            isMissed
+                                                        }
+                                                        isStarterEncounter={
+                                                            isStarterEncounter
+                                                        }
+                                                        maxLevel={
+                                                            selectedEncounter?.maxLevel ??
+                                                            null
+                                                        }
+                                                        minLevel={
+                                                            selectedEncounter?.minLevel ??
+                                                            null
+                                                        }
+                                                        mode="catch"
+                                                        onAddPokemon={
+                                                            handlePokedexTileAddPokemon
+                                                        }
+                                                        onRemovePokemon={
+                                                            handleRemovePokemon
+                                                        }
+                                                        onSelectAbility={
+                                                            onSelectAbility
+                                                        }
+                                                        onSelectLocation={
+                                                            onSelectLocation
+                                                        }
+                                                        onSelectMove={
+                                                            onSelectMove
+                                                        }
+                                                        onSelectSpecies={(
+                                                            species: string
+                                                        ) =>
+                                                            setSpeciesOverride(
+                                                                species
+                                                            )
+                                                        }
+                                                        onSelectSpeciesLink={
+                                                            onSelectSpecies
+                                                        }
+                                                        originalSpecies={
+                                                            selectedEncounter?.species
+                                                        }
+                                                        species={
+                                                            displayedSpecies
+                                                        }
+                                                        usedLocations={
+                                                            usedLocations
+                                                        }
+                                                        variant={variant}
+                                                    />
+                                                </div>
+                                            )}
+                                            {section.shops.length > 0 && (
+                                                <div className={styles.shops}>
+                                                    <ShopTable
+                                                        dataSource={
+                                                            game.dataSource
+                                                        }
+                                                        shops={section.shops}
+                                                    />
+                                                </div>
+                                            )}
                                         </div>
                                     )}
                                 </div>

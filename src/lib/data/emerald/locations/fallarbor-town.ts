@@ -6,6 +6,32 @@ const FALLARBOR_TOWN: Location = {
     name: 'Fallarbor Town',
     map: fallarborTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 600, slug: 'great-ball' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 550, slug: 'escape-rope' },
+                { cost: 500, slug: 'super-repel' },
+                { cost: 350, slug: 'x-sp-atk' },
+                { cost: 350, slug: 'x-speed' },
+                { cost: 500, slug: 'x-attack' },
+                { cost: 550, slug: 'x-defense' },
+                { cost: 650, slug: 'dire-hit' },
+                { cost: 700, slug: 'guard-spec' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
+    tutorMoves: [
+        {
+            shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+            slug: 'metronome',
+        },
+    ],
     transitions: [
         {
             direction: 'right',

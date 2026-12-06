@@ -17,6 +17,29 @@ const MOSSDEEP_CITY: Location = {
             name: 'City',
             map: mossdeepCity,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 1200, slug: 'ultra-ball' },
+                        { cost: 1000, slug: 'net-ball' },
+                        { cost: 1000, slug: 'dive-ball' },
+                        { cost: 1200, slug: 'hyper-potion' },
+                        { cost: 600, slug: 'full-heal' },
+                        { cost: 1500, slug: 'revive' },
+                        { cost: 700, slug: 'max-repel' },
+                        { cost: 500, slug: 'x-attack' },
+                        { cost: 550, slug: 'x-defense' },
+                    ],
+                    name: 'Poké Mart',
+                },
+            ],
+            tutorMoves: [
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'dynamic-punch',
+                },
+            ],
             encountersKey: 'mossdeep-city-area',
             methodSplits: [
                 { method: EncounterMethod.OldRod, split: 'Winona' },

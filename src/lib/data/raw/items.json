@@ -8082,5 +8082,316 @@
         "isDangerous": false,
         "sprite": "/items/beast-ball.png",
         "valuesByGeneration": []
+    },
+    "revive": {
+        "slug": "revive",
+        "name": "Revive",
+        "category": "healing",
+        "effect": "Revives a fainted Pokémon to half its max HP.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/revive.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Revives a fainted POKéMON with half its HP."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A medicine that revives a fainted Pokémon. It restores half the Pokémon’s maximum HP."
+            }
+        ]
+    },
+    "escape-rope": {
+        "slug": "escape-rope",
+        "name": "Escape Rope",
+        "category": "gameplay",
+        "effect": "Immediately escapes from a cave or dungeon.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/escape-rope.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Use to escape instantly from a cave or a dungeon."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A long, durable rope. Use it to escape instantly from a cave or a dungeon."
+            }
+        ]
+    },
+    "repel": {
+        "slug": "repel",
+        "name": "Repel",
+        "category": "gameplay",
+        "effect": "Prevents weak wild Pokémon from appearing for 100 steps.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/repel.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Repels weak wild POKéMON for 100 steps."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "An item that prevents weak wild Pokémon from appearing for 100 steps after its use."
+            }
+        ]
+    },
+    "super-repel": {
+        "slug": "super-repel",
+        "name": "Super Repel",
+        "category": "gameplay",
+        "effect": "Prevents weak wild Pokémon from appearing for 200 steps.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/super-repel.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Repels weak wild POKéMON for 200 steps."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "An item that prevents weak wild Pokémon from appearing for 200 steps after its use."
+            }
+        ]
+    },
+    "max-repel": {
+        "slug": "max-repel",
+        "name": "Max Repel",
+        "category": "gameplay",
+        "effect": "Prevents weak wild Pokémon from appearing for 250 steps.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/max-repel.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Repels weak wild POKéMON for 250 steps."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "An item that prevents weak wild Pokémon from appearing for 250 steps after its use."
+            }
+        ]
+    },
+    "poke-doll": {
+        "slug": "poke-doll",
+        "name": "Poké Doll",
+        "category": "gameplay",
+        "effect": "Escapes from a wild battle.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/poke-doll.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Use to flee from any battle with a wild POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A doll that attracts Pokémon. Use it to flee from any battle with a wild Pokémon."
+            }
+        ]
+    },
+    "hp-up": {
+        "slug": "hp-up",
+        "name": "HP Up",
+        "category": "stat-boosts",
+        "effect": "Raises HP EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/hp-up.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base HP of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base HP of a single Pokémon."
+            }
+        ]
+    },
+    "protein": {
+        "slug": "protein",
+        "name": "Protein",
+        "category": "stat-boosts",
+        "effect": "Raises Attack EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/protein.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base ATTACK stat of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base Attack stat of a single Pokémon."
+            }
+        ]
+    },
+    "iron": {
+        "slug": "iron",
+        "name": "Iron",
+        "category": "stat-boosts",
+        "effect": "Raises Defense EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/iron.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base DEFENSE stat of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base Defense stat of a single Pokémon."
+            }
+        ]
+    },
+    "calcium": {
+        "slug": "calcium",
+        "name": "Calcium",
+        "category": "stat-boosts",
+        "effect": "Raises Special Attack EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/calcium.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base SP. ATK stat of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base Sp. Atk (Special Attack) stat of a single Pokémon."
+            }
+        ]
+    },
+    "zinc": {
+        "slug": "zinc",
+        "name": "Zinc",
+        "category": "stat-boosts",
+        "effect": "Raises Special Defense EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/zinc.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base SP. DEF stat of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base Sp. Def (Special Defense) stat of a single Pokémon."
+            }
+        ]
+    },
+    "carbos": {
+        "slug": "carbos",
+        "name": "Carbos",
+        "category": "stat-boosts",
+        "effect": "Raises Speed EVs by 10, up to 100.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/carbos.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the base SPEED stat of one POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A nutritious drink for Pokémon. It raises the base Speed stat of a single Pokémon."
+            }
+        ]
+    },
+    "revival-herb": {
+        "slug": "revival-herb",
+        "name": "Revival Herb",
+        "category": "healing",
+        "effect": "Revives a fainted Pokémon to full HP and lowers its friendship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/revival-herb.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A very bitter herb that revives a fainted POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A very bitter medicinal herb. It revives a fainted Pokémon, fully restoring its HP."
+            }
+        ]
+    },
+    "natural-gift": {
+        "slug": "natural-gift",
+        "name": "Natural Gift",
+        "category": "all-machines",
+        "effect": "Teaches Natural Gift to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-normal.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Natural Gift to a compatible Pokémon."
+            }
+        ]
+    },
+    "ev-berries": {
+        "slug": "ev-berries",
+        "name": "EV Berries",
+        "category": "gameplay",
+        "effect": "A bundle of 15 each of the six EV-reducing berries.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/ev-berries.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "A bundle of 15 each of the Pomeg, Kelpsy, Qualot, Hondew, Grepa and Tamato Berries, sold by the Farmer in the Solaceon Day Care."
+            }
+        ]
+    },
+    "fluffy-tail": {
+        "slug": "fluffy-tail",
+        "name": "Fluffy Tail",
+        "category": "gameplay",
+        "effect": "Escapes from a wild battle.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/fluffy-tail.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Use to flee from any battle with a wild POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A very long and fluffy tail. Use it to flee from any battle with a wild Pokémon."
+            }
+        ]
+    },
+    "secret-power": {
+        "slug": "secret-power",
+        "name": "Secret Power",
+        "category": "all-machines",
+        "effect": "Teaches Secret Power to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tm-normal.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Secret Power to a compatible Pokémon."
+            }
+        ]
     }
 }

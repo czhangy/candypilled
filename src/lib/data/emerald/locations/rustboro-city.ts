@@ -6,6 +6,24 @@ const RUSTBORO_CITY: Location = {
     name: 'Rustboro City',
     map: { male: rustboroCityMay, female: rustboroCityBrendan },
     mapAnchor: MapAnchor.Bottom,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 550, slug: 'escape-rope' },
+                { cost: 350, slug: 'repel' },
+                { cost: 350, slug: 'x-speed' },
+                { cost: 500, slug: 'x-attack' },
+                { cost: 550, slug: 'x-defense' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     encountersKey: 'rustboro-city',
     methodSplits: [
         { method: EncounterMethod.Trade, split: 'Roxanne' },

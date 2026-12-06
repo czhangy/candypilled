@@ -9,6 +9,12 @@ A game is a `Game` object (`src/lib/static/types.ts`) registered in `GAMES` (`sr
 
 If onboarding requires something no step covers, do it, then add it to the matching step in this skill (or a new step) before finishing.
 
+## Conventions
+
+- **Ask, never infer.** Wherever a step says to ask the user, never fill the value from source text, geography, split order or another game's data.
+- **No trusted source** (a hack, or a game without a decomp): ask the user for the data source or the values instead of reaching for another game's.
+- **Per-location steps** (8 and 11 to 14) run one location at a time, in alphabetical order, and finish each location before the next.
+
 ## 1. Game metadata
 
 Ask these in one plain-text list before creating anything. Never answer one from the game's name or another game's data.
@@ -38,13 +44,13 @@ Create `src/lib/data/<slug>/` (reference: `platinum/`). For a variant group, cre
 - `met-locations.ts`: `MET_LOCATIONS: Record<number, string>`, met index to location name.
 - `encounters.ts`: `ENCOUNTERS: Record<string, Encounter[]>`.
 - `battles.ts`: `BATTLES: Record<string, BattleData>`.
-- `battle-order.ts`: `BATTLE_ORDER: string[]`, battle keys in canonical order (step 15).
+- `battle-order.ts`: `BATTLE_ORDER: string[]`, battle keys in canonical order (step 16).
 - `locations.ts`: `LOCATIONS: Location[]`, every location in the game.
 - `locations/`: one `Location` per file.
 - `maps/`: map PNGs plus `index.ts`, one alphabetical export per image.
 - `splits/`: one `Split` per file.
 
-Per-move AI notes are not in the game folder: they live in `src/lib/data/move-ai/<name>.ts` (step 16), shared by games with the same AI script.
+Per-move AI notes are not in the game folder: they live in `src/lib/data/move-ai/<name>.ts` (step 17), shared by games with the same AI script.
 
 In a variant group, `encounters.ts` and `<slug>.ts` live in each variant's subfolder, and everything else is shared.
 
@@ -70,11 +76,7 @@ Badges and trainer class sprites are requested later, once the splits and traine
     - Set `Game.pokemonAssetFolder` to the version group whose Pokémon sprites the hack uses.
 - **A hack with a wholly independent dataset:** ask the user.
 
-Then decide whether Pokémon sprites need fetching. The sprite folder is `Game.pokemonAssetFolder ?? Game.version`. List the folders in `public/pokemon/`:
-
-- If that folder already exists, skip.
-- If it doesn't, ask the user to supply the sprites.
-- If you are at all unsure, ask the user.
+Then check `public/pokemon/` for the sprite folder (`Game.pokemonAssetFolder ?? Game.version`). If it's missing, or you're unsure, ask the user to supply the sprites.
 
 ## 5. Encounters
 
@@ -94,7 +96,7 @@ Once `encounters.ts` is populated:
 
 1. Find which `encountersKey` holds the `Starter` encounters in `encounters.ts`, work out which location it is, and suggest it to the user. Wait for confirmation.
 2. Wire only that location: a `Location` whose map is the inline placeholder `{ src: 'data:image/gif;base64,R0lGODlhAQABAAAAACw=', height: 1, width: 1 }` (no file), with `mapAnchor: MapAnchor.Center` and its `encountersKey`. Add it to `locations.ts` and to one split. Ask the user for the split's name. Set the split's `saveCondition` to the placeholder `{ type: 'badge', bit: -1 }`; step 10 replaces it. Set `Game.starters` to the species of the `Starter` encounters.
-3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 16 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 15. `genders` is `{ male: '/trainers/<trainerAssetFolder>/<male file>.png', female: '/trainers/<trainerAssetFolder>/<female file>.png' }`, from the step 3 sprites.
+3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 17 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 16. `genders` is `{ male: '/trainers/<trainerAssetFolder>/<male file>.png', female: '/trainers/<trainerAssetFolder>/<female file>.png' }`, from the step 3 sprites.
 4. Register the game. For a variant group, do this for each variant:
     - Add a member to `GameName`, and to `GameVersionGroup`, `BadgeAssetFolder` and `TrainerAssetFolder` when the value is new.
     - Add the game to `GAMES` and its slug to `GAME_LOADERS` in `RunPageLoader.tsx`.
@@ -103,19 +105,14 @@ Once `encounters.ts` is populated:
 
 Fill `met-locations.ts` before creating any other location. It decides which places become Locations.
 
-1. **Source:** a trusted static list, never another game's table. Vanilla: Bulbapedia's met-location index for the generation (raw wikitext, fetched with `curl --compressed web.archive.org/web/2026id_/<bulbapedia url>`), or the decomp's location table for Gen 3. Hack: ask the user for its source.
+1. **Source:** a trusted static list. Vanilla: Bulbapedia's met-location index for the generation (raw wikitext, fetched with `curl --compressed web.archive.org/web/2026id_/<bulbapedia url>`), or the decomp's location table for Gen 3.
 2. **Trim:** always show the user the full list and ask which entries to drop. Suggest places that can't be reached in the main game and indices this game can't produce; shops and interiors are kept. A save that carries a dropped index imports as `Unknown Location`.
 3. **Merge:** always ask the user which indices are one place and should become a single name.
-4. Every remaining name must equal the `Location.name` it will get. If the list's name differs from what the app calls the place, ask the user which to use.
-5. Write the result as `MET_LOCATIONS: Record<number, string>`, index to name.
+4. Every remaining name must equal the `Location.name` it will get; if the list's name differs from what the app calls the place, ask the user which to use. Write the result as `MET_LOCATIONS: Record<number, string>`, index to name.
 
 ## 8. Locations and maps
 
-Create one `Location` per met-table name, one at a time. Wire each fully before prompting the user for the next location's name.
-
-Follow the `wire-location` skill for each location.
-
-- The starter location from step 6 gets its real map the same way, replacing the placeholder.
+Create one `Location` per met-table name, following the `wire-location` skill and prompting the user for the next name only after the current location is fully wired. The starter location from step 6 gets its real map the same way, replacing the placeholder.
 
 ## 9. Trainer classes
 
@@ -130,64 +127,73 @@ Follow the `wire-location` skill for each location.
 2. Write one `splits/<name>.ts` per split and list them in order in `Game.splits`. A split's `locations` stays empty unless the user says to add a location.
 3. Set each split's `saveCondition`, replacing the step 6 placeholder:
     - A split ending at a gym is `{ type: 'badge', bit: N }`. The champion split is `{ type: 'gameClear' }`. For any other split, ask the user.
-    - Never take a bit from split order, gym number, or another game. Derive `N` from the game's own decomp in two steps: (a) the badge's bit index from the constants file (the line position is the bit, e.g. `include/constants/badge.h`); (b) which badge that gym's leader grants, from a source naming the gym (its gym-features file, or a badge-gated field-move check cross-referenced with Bulbapedia's HM table). Never guess the gym from the badge name.
-    - If the decomp has no gym-specific source, or the game has no trusted decomp, ask the user.
+    - Derive `N` from the game's own decomp in two steps, never from split order or gym number: (a) the badge's bit index from the constants file (the line position is the bit, e.g. `include/constants/badge.h`); (b) which badge that gym's leader grants, from a source naming the gym (its gym-features file, or a badge-gated field-move check cross-referenced with Bulbapedia's HM table). Never guess the gym from the badge name.
+    - If the decomp has no gym-specific source, ask the user.
 4. Tell the user which badge files are needed, `public/badges/<badgeAssetFolder>/<split-slug>.png` per split, and wait for them.
 
 ## 11. Battles
 
-Work one location at a time, in alphabetical order. Wire each location's battles fully before moving on.
-
 1. Fetch the location's trainers in order from the trainer source. Vanilla: Bulbapedia's raw wikitext for that game's section, via the Wayback URL (`curl --compressed web.archive.org/web/2026id_/<url>`). Pages stack several games' tables, so confirm which section you're reading. Hack: its own battle source. If a floor or room label is missing, ask the user instead of guessing.
-2. Ask the user for each battle's `BattleMetadata`. Never infer metadata or battle structure (Tag, Double, BackToBack) from source text; report what the source says and ask how to model it.
+2. Ask the user for each battle's `BattleMetadata`. Report what the source says about battle structure (Tag, Double, BackToBack) and ask how to model it.
 3. Look each trainer up in the game's trainer data and read team, species, level, moves, held item, ability, nature and gender. IVs follow the `battle-ivs` skill. State exactly what you parsed and get the user's confirmation before writing. Never guess a value; a missing or ambiguous one is a question for the user. `gender` is never omitted for a species that has one.
 4. Add each battle to `battles.ts` under its `battleKey`: `<trainer-class-slug>-<name>` for a named trainer, or `<trainer-class-slug>-<number>` (with `name` set to the number as a string) for repeated anonymous trainers. Ask the user for each battle's `split`.
 5. Set every team's required `aiFlags` following the `battle-ai-flags` skill, from the game's own trainer data (never from the user for a vanilla game). Report every team that cannot be matched to a trainer. The skill also covers the `Double`/`TrueDouble`/`Tag` implied flag, which comes from the metadata the user gave in step 2.
-6. Add the battle to the location's `battles: []` with its `battleKey` and `x`/`y`, following the `battle-marker-placement` skill. Keep the array in the order the player fights them (each subarea's own array), since the battle order in step 15 relies on it. Ask the user when the source order is unclear.
+6. Add the battle to the location's `battles: []` with its `battleKey` and `x`/`y`, following the `battle-marker-placement` skill. Keep the array in the order the player fights them (each subarea's own array), since the battle order in step 16 relies on it. Ask the user when the source order is unclear.
 7. A roster that varies by run state (starter-dependent) is one battle with several `teams`, each with a `condition`. A different trainer or position by gender or game is a separate `Battle` entry with `gender` or `game` set.
 8. Once the game's `isEnabled` is `true`, a new battle also needs a `battleOrder` entry. Ask the user where it goes.
 
 ## 12. Method splits
 
-Work one location at a time, in alphabetical order.
-
 1. Ask the user for each subarea's base split.
 2. Ask the user for the exceptions: encounter methods that first become available in a later split than the base (for example, surf).
-3. Write `methodSplits` on the `Location` or `Subarea`: one `{ method, split }` per encounter method the area has. Never infer a split from location membership, source text or geography. Never leave a placeholder.
+3. Write `methodSplits` on the `Location` or `Subarea`: one `{ method, split }` per encounter method the area has. Never leave a placeholder.
 4. A gating rule the user states for the game (for example, a move or item that unlocks surf or fishing) applies to every location afterward without asking again.
 
 ## 13. Items
 
-Work one location at a time, in alphabetical order, after its method splits. Items are pickups the player collects; battle rewards and held items are not.
+Run after the location's method splits. Items are pickups the player collects; battle rewards and held items are not.
 
-1. Ask the user for the location's items, listed per subarea (or on the `Location` when it has none). Never fetch or infer them from a source yourself.
+1. Ask the user for the location's items, listed per subarea (or on the `Location` when it has none). Never fetch them from a source yourself.
 2. For each item the user gives, write a `LocationItem` into the `items` array of that `Location` or `Subarea`: `{ category, count, hidden, method, slug }`.
     - `count` is the "×N" on the source's row for this game, else `1`. It is shown after the item's name.
-    - `category` is an `ItemCategory` (`Key Items`, `Held Items`, `Consumables`, `TMs/HMs` or `Berries`). Ask the user for it unless the slug is a berry; never infer it from PokeAPI's category.
-    - `method` is one of `'Berry tree'`, `'Ground'`, `'Shop'` or `` `Gift from ${string}` `` (for example `'Gift from Cynthia'`), enforced by the `LocationItemMethod` type. Ask the user which; never invent a value.
-    - `hidden` is `true` only when the user says the item is hidden (found with the Dowsing Machine), else `false`. Never infer it.
+    - `category` is an `ItemCategory` (`Key Items`, `Held Items`, `Consumables`, `TMs/HMs` or `Berries`). Ask the user for it unless the slug is a berry.
+    - `method` is one of `'Berry tree'`, `'Ground'`, `'Shop'` or `` `Gift from ${string}` `` (for example `'Gift from Cynthia'`), enforced by the `LocationItemMethod` type. Ask the user which.
+    - `hidden` is `true` only when the user says the item is hidden (found with the Dowsing Machine), else `false`.
     - `slug` must be an `ItemSlug`. Key items and TMs/HMs live in `items.json` like any other item and are hidden from the Data tab and item pickers by `ItemHelpers.HIDDEN_CATEGORIES`; add a new category there if one is missing.
 3. If a slug isn't in `ITEMS` (`src/lib/data/raw/items.json`), add it as data first, by hand: an entry in `src/lib/data/raw/items.json` (same shape as its neighbours, with `valuesByGeneration` from PokeAPI's flavor text up to generation 5), the slug in `ItemSlug` (`types.ts`), and its sprite at `public/items/<slug>.png`. There is no fetch script. Tell the user about any sprite you can't source and wait.
 4. Items carry no split. Never ask for one.
 
-## 14. Map transitions
+## 14. Shops and tutors
 
-Run after step 13 is finished for every location, so every map exists. Follow the `map-transition-placement` skill. In short:
+Run after the location's items. Shops (`Location.shops` or `Subarea.shops`) list what can be bought; tutors (`tutorMoves`) list the moves a tutor teaches. Both render as panels in the location view.
+
+1. **Source.** Read stock, prices and tutor costs from the game's own data (decomp tables and scripts, or the ROM for a hack). Copy another game's values only when the tables are verified identical. For a hack, diff its tables against its base game's and read its docs for changed or added sellers. Binary scripts hide stock and prices; fill those from Bulbapedia (Wayback), cross-checked against the item table. Never ask the user where a source is.
+2. **Which shops.** Include marts, specialty vendors (medicine, vitamins, TMs, held or evolution items, berries), coin or point prize exchanges that sell items or TMs, department store counters and vending machines. Skip decorations, seals and accessories, facility point shops, Pokémon prizes and cooked or crafted goods. Ask when a vendor type is unclear.
+3. **Stock rule.** List only items guaranteed in stock when the location is reached, and never render the gate. Find the gate (a badge count, a story flag) in the game's own shop code, then read it at the earliest split in `Game.splits` that lists the location. Splits earlier in the order are complete by then. Show the user a table of location, gate and resulting stock before writing, and correct it from their answer. A vendor with no gate lists its full stock.
+4. **Grouping.** A town's extra stock lists served by the same clerk merge into that town's one "Poké Mart" shop. A separate vendor (own building, counter or NPC) is its own shop, with the name the source gives it (Bulbapedia's table headings). Never invent a name; ask when the source has none. When one location holds several floors or counters, prefix the floor.
+5. **Items and prices.** `cost` comes from the game's item table, in `currency: 'money'` or `'coins'` (coin costs in coins). Every slug needs an `ItemSlug`, an `items.json` entry and a sprite, added by hand per step 13.3. TM slugs are the move's slug. Pick a hidden category so a shop-only item stays out of the Items tab.
+6. **Tutors.** Add `tutorMoves` only for tutors whose location exists in the data. `shards` holds the four shard-type costs. A free tutor is all zeros and shows no cost and no condition. Tutors paid in anything else (points, items, money) or limited to one use can't be modeled: tell the user which were skipped.
+7. **Placement.** An interior that is part of a location's data goes on that `Location`, or on the `Subarea` whose map holds the entrance. Ask when it's unclear which.
+8. **Variants.** For a variant group, verify each variant's tables before sharing data.
+
+Then run `npm run check:data` and `npx tsc --noEmit`, check every slug has a sprite, and summarise the assumptions (gates, name sources, skipped vendor types) to the user.
+
+## 15. Map transitions
+
+Run after step 13 is finished for every location, so every map exists. Follow the `map-transition-placement` skill, which covers box and strip placement, reciprocals, batching and the final completeness audit. Onboarding adds:
 
 1. Ask the user for the batch size, and work in `locations.ts` order. Subareas of one location (route halves, floors, rooms) link like any other area; ask when the data is unclear about whether two of them connect.
-2. Get the game's warp and seamless-connection data (decomp warp lists, zone event files and the overworld matrix, or the hack's own map data). Without it, ask the user.
-3. Mark every door, stair, ladder, hole and cave mouth as a 32×32 box, and every seamless edge, gatehouse and open passage as a 20 px border strip outside the map with a direction arrow. Place every box visually, centered on the graphic, never from a tile coordinate alone. Add each link's reciprocal on its destination.
-4. After each batch run `npm run check:data`, render overlays of the changed locations, and let the user check the result in the app. Adjust only from their feedback.
-5. Finish with the completeness audit in the skill: every link the game data implies is present or deliberately skipped, and `check:data` shows only expected warnings.
+2. Get the game's warp and seamless-connection data (decomp warp lists, zone event files and the overworld matrix, or the hack's own map data).
+3. After each batch, let the user check the result in the app and adjust only from their feedback.
 
-## 15. Split assignment and battle order
+## 16. Split assignment and battle order
 
-Run only after steps 13 and 14 are finished for every location. Work split by split, in `Game.splits` order:
+Run only after steps 13 to 15 are finished for every location. Work split by split, in `Game.splits` order:
 
 1. Ask the user which locations belong in the split's `locations`. List the game's locations so they can choose.
 2. Write exactly the list the user gives, then move to the next split.
 
-Never add a location to a split unprompted or infer membership. Per `.claude/docs/split-location-wiring.md`, a split lists only locations the player is required to go through.
+Never add a location to a split unprompted. Per `.claude/docs/split-location-wiring.md`, a split lists only locations the player is required to go through.
 
 ### Battle order
 
@@ -196,20 +202,20 @@ Never add a location to a split unprompted or infer membership. Per `.claude/doc
 For each split, in `Game.splits` order:
 
 1. List the locations that have battles of this split, with their battle counts. Use `Split.locations` order, with locations the split doesn't list after them as a default only.
-2. Ask the user for the order of those locations. Never infer it. Apply it exactly.
+2. Ask the user for the order of those locations and apply it exactly.
 3. Append the split's battles to `battle-order.ts` under a `// <Split>` comment: each location's battles of this split, in array order.
 
 Then `npm run check:data` must show the missing count drop by the split's size. To change the order within a location later, reorder its `battles` array and the list together.
 
 A tag partner's battle isn't placed in a location, so it isn't listed. In a variant group the list is shared, so list a version-exclusive battle once.
 
-## 16. Move AI
+## 17. Move AI
 
 Fill `Game.moveAi` following the `move-ai-rules` skill, after every battle's `aiFlags` are set. Reuse an existing rules set when the game shares its AI script; only a new or changed script needs new rule prose. Run `npm run check:data`: it rejects unknown moves, unknown rule keys, flags from the wrong generation and unused rules.
 
 If the game's generation has no AI reference tab yet (`src/components/references/AiTab/`), a new `Gen<N>AiFlag` enum and `Gen<N>Ai` tab are needed; ask the user before building them.
 
-## 17. Resources
+## 18. Resources
 
 Write each resource as `{ text, description, url }` in `Game.resources`. Every game gets these two, in addition to anything the user supplies:
 
@@ -218,20 +224,20 @@ Write each resource as `{ text, description, url }` in `Game.resources`. Every g
 
 Then ask the user for any further external resources (guides, resource packs, downloads, wikis) and add those too.
 
-## 18. Save parsing
+## 19. Save parsing
 
-Save import is per game, keyed by `Game.version`. Never copy another game's values unless the user confirms the layouts are identical.
+Save import is per game, keyed by `Game.version`. Derive every offset from the game's decomp, and copy another game's values only when the user confirms the layouts are identical. Without a decomp, ask the user.
 
 1. Add the game's `Game.version` as a `case` in `SaveFileParser.parse` (`src/lib/parsers/SaveFileParser.ts`), under its generation's parsers. If the generation has no parsers in `src/lib/parsers/`, ask the user.
-2. Gen 4: add a `GEN4_SAVE_LAYOUTS` entry in `gen4-save-layouts.ts`, keyed by `Game.version`, with `generalBlockSize`, `storageBlockSize`, `partyOffset`, `genderOffset`, `badgeMaskOffset` and `mainStoryClearedOffset`. Derive the offsets from the game's decomp. If there is no decomp, ask the user.
-3. Gen 3: add the game's `GameVersionGroup` to `FLAG_LAYOUT_BY_VERSION` in `Gen3SplitParser.ts` with `flagsOffset` (`SaveBlock1.flags` in the decomp's `include/global.h`) and `gameClearFlag` (`FLAG_SYS_GAME_CLEAR`, `SYSTEM_FLAGS + 0x04`, in `include/constants/flags.h`). Also check the shared `PARTY_OFFSET`, `GENDER_OFFSET`, `GEN3_ITEM_INDEX`, `GEN3_NATIONAL_DEX_BY_SPECIES` and the move IDs against the decomp. If there is no decomp, ask the user.
+2. Gen 4: add a `GEN4_SAVE_LAYOUTS` entry in `gen4-save-layouts.ts`, keyed by `Game.version`, with `generalBlockSize`, `storageBlockSize`, `partyOffset`, `genderOffset`, `badgeMaskOffset` and `mainStoryClearedOffset`.
+3. Gen 3: add the game's `GameVersionGroup` to `FLAG_LAYOUT_BY_VERSION` in `Gen3SplitParser.ts` with `flagsOffset` (`SaveBlock1.flags` in the decomp's `include/global.h`) and `gameClearFlag` (`FLAG_SYS_GAME_CLEAR`, `SYSTEM_FLAGS + 0x04`, in `include/constants/flags.h`). Also check the shared `PARTY_OFFSET`, `GENDER_OFFSET`, `GEN3_ITEM_INDEX`, `GEN3_NATIONAL_DEX_BY_SPECIES` and the move IDs against the decomp.
 4. Ask the user to import a save for the game and report the result. Never start a dev server.
 
-## 19. Cleanup
+## 20. Cleanup
 
 Delete everything onboarding brought in that the app doesn't use: cloned decomps, downloaded source files, raw JSON, throwaway scripts, and leftover screenshots on the Desktop. Keep `ONBOARDING.md`. Run `git status` and show the user any untracked path you are unsure about instead of deleting it.
 
-## 20. Final validation
+## 21. Final validation
 
 1. Set the game's `isEnabled` to `true` in `GAME_CHECK_CONFIGS`.
 2. Run `npm run check:data` and `npx tsc --noEmit`. Fix every violation (transition warnings must be only the expected one-way and later-variant links); a violation that needs a decision is a question for the user.

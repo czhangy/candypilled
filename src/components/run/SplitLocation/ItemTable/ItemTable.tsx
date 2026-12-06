@@ -1,6 +1,7 @@
 import { Fragment, useState } from 'react';
 import Image from 'next/image';
-import SectionToggle from '@/components/run/SplitLocation/SectionToggle/SectionToggle';
+import PanelGroupRow from '@/components/run/SplitLocation/PanelGroupRow/PanelGroupRow';
+import PanelTable from '@/components/run/SplitLocation/PanelTable/PanelTable';
 import { ItemCategory } from '@/lib/static/enums';
 import { GameDataSource, LocationItem } from '@/lib/static/types';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
@@ -118,98 +119,70 @@ const ItemTable: React.FC<ItemTableProps> = ({ dataSource, items }) => {
     // -------------------------------------------------------------------------
 
     return (
-        <div className={styles['item-table-wrapper']}>
-            <div className={styles.header}>
-                <span className={styles.label}>Items</span>
-            </div>
-            <table className={styles['item-table']}>
-                <colgroup>
-                    <col className={styles['col-item']} />
-                    <col className={styles['col-found']} />
-                </colgroup>
-                <tbody>
-                    {CATEGORY_ORDER.map((category) => {
-                        const rows = getCategoryRows(category);
-                        if (rows.length === 0) return null;
+        <PanelTable label="Items">
+            <colgroup>
+                <col className={styles['col-item']} />
+                <col className={styles['col-found']} />
+            </colgroup>
+            <tbody>
+                {CATEGORY_ORDER.map((category) => {
+                    const rows = getCategoryRows(category);
+                    if (rows.length === 0) return null;
 
-                        const isCollapsed =
-                            collapsedCategories.includes(category);
+                    const isCollapsed = collapsedCategories.includes(category);
 
-                        return (
-                            <Fragment key={category}>
-                                <tr className={styles['category-row']}>
-                                    <th colSpan={2}>
-                                        <SectionToggle
-                                            isCollapsed={isCollapsed}
-                                            onToggle={() =>
-                                                handleCategoryToggle(category)
-                                            }
-                                        >
-                                            {category}
-                                        </SectionToggle>
-                                    </th>
-                                </tr>
-                                {!isCollapsed &&
-                                    rows.map(
-                                        ({ item, name, sprite }, rowIndex) => (
-                                            <tr
-                                                className={styles.row}
-                                                key={`${item.slug}-${rowIndex}`}
+                    return (
+                        <Fragment key={category}>
+                            <PanelGroupRow
+                                isCollapsed={isCollapsed}
+                                onToggle={() => handleCategoryToggle(category)}
+                            >
+                                {category}
+                            </PanelGroupRow>
+                            {!isCollapsed &&
+                                rows.map(({ item, name, sprite }, rowIndex) => (
+                                    <tr
+                                        className={styles.row}
+                                        key={`${item.slug}-${rowIndex}`}
+                                    >
+                                        <td>
+                                            <span
+                                                className={styles['item-name']}
                                             >
-                                                <td>
+                                                <Image
+                                                    alt={name}
+                                                    height={ITEM_ICON_SIZE}
+                                                    src={sprite}
+                                                    width={ITEM_ICON_SIZE}
+                                                />
+                                                {item.count > 1
+                                                    ? `${name} ×${item.count}`
+                                                    : name}
+                                            </span>
+                                        </td>
+                                        <td className={styles['found-cell']}>
+                                            <div className={styles.found}>
+                                                <span>{item.method}</span>
+                                                {item.hidden && (
                                                     <span
                                                         className={
-                                                            styles['item-name']
+                                                            styles[
+                                                                'found__hidden'
+                                                            ]
                                                         }
                                                     >
-                                                        <Image
-                                                            alt={name}
-                                                            height={
-                                                                ITEM_ICON_SIZE
-                                                            }
-                                                            src={sprite}
-                                                            width={
-                                                                ITEM_ICON_SIZE
-                                                            }
-                                                        />
-                                                        {item.count > 1
-                                                            ? `${name} ×${item.count}`
-                                                            : name}
+                                                        Hidden
                                                     </span>
-                                                </td>
-                                                <td
-                                                    className={
-                                                        styles['found-cell']
-                                                    }
-                                                >
-                                                    <div
-                                                        className={styles.found}
-                                                    >
-                                                        <span>
-                                                            {item.method}
-                                                        </span>
-                                                        {item.hidden && (
-                                                            <span
-                                                                className={
-                                                                    styles[
-                                                                        'found__hidden'
-                                                                    ]
-                                                                }
-                                                            >
-                                                                Hidden
-                                                            </span>
-                                                        )}
-                                                    </div>
-                                                </td>
-                                            </tr>
-                                        )
-                                    )}
-                            </Fragment>
-                        );
-                    })}
-                </tbody>
-            </table>
-        </div>
+                                                )}
+                                            </div>
+                                        </td>
+                                    </tr>
+                                ))}
+                        </Fragment>
+                    );
+                })}
+            </tbody>
+        </PanelTable>
     );
 };
 

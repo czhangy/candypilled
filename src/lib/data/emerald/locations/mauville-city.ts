@@ -6,6 +6,43 @@ const MAUVILLE_CITY: Location = {
     name: 'Mauville City',
     map: mauvilleCity,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 600, slug: 'great-ball' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 350, slug: 'x-speed' },
+                { cost: 500, slug: 'x-attack' },
+                { cost: 550, slug: 'x-defense' },
+                { cost: 700, slug: 'guard-spec' },
+                { cost: 650, slug: 'dire-hit' },
+                { cost: 950, slug: 'x-accuracy' },
+            ],
+            name: 'Poké Mart',
+        },
+        {
+            currency: 'coins',
+            items: [
+                { cost: 1500, slug: 'double-team' },
+                { cost: 3500, slug: 'psychic' },
+                { cost: 4000, slug: 'flamethrower' },
+                { cost: 4000, slug: 'thunderbolt' },
+                { cost: 4000, slug: 'ice-beam' },
+            ],
+            name: 'Prize Exchange',
+        },
+    ],
+    tutorMoves: [
+        {
+            shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+            slug: 'rollout',
+        },
+    ],
     battles: [
         {
             battleKey: 'pkmn-trainer-wally',

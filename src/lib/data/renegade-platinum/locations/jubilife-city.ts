@@ -13,6 +13,20 @@ const JUBILIFE_CITY: Location = {
             name: 'City',
             map: jubilifeCityCity,
             mapAnchor: MapAnchor.BottomLeft,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 50, slug: 'poke-ball' },
+                        { cost: 300, slug: 'potion' },
+                        { cost: 100, slug: 'antidote' },
+                        { cost: 200, slug: 'paralyze-heal' },
+                        { cost: 50, slug: 'air-mail' },
+                        { cost: 300, slug: 'heal-ball' },
+                    ],
+                    name: 'Poké Mart',
+                },
+            ],
             items: [
                 {
                     category: ItemCategory.KeyItem,

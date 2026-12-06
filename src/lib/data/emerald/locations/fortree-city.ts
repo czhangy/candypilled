@@ -6,6 +6,30 @@ const FORTREE_CITY: Location = {
     name: 'Fortree City',
     map: fortreeCity,
     mapAnchor: MapAnchor.Left,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 600, slug: 'great-ball' },
+                { cost: 1200, slug: 'ultra-ball' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 1200, slug: 'hyper-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 1500, slug: 'revive' },
+                { cost: 500, slug: 'super-repel' },
+                { cost: 50, slug: 'wood-mail' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
+    tutorMoves: [
+        {
+            shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+            slug: 'sleep-talk',
+        },
+    ],
     encountersKey: 'fortree-city',
     methodSplits: [{ method: EncounterMethod.Trade, split: 'Winona' }],
     transitions: [

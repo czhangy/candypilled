@@ -14,6 +14,60 @@ const ROUTE_212: Location = {
             name: 'South',
             map: route212South,
             mapAnchor: MapAnchor.Right,
+            tutorMoves: [
+                {
+                    shards: { blue: 4, green: 0, red: 2, yellow: 2 },
+                    slug: 'dive',
+                },
+                {
+                    shards: { blue: 8, green: 0, red: 0, yellow: 0 },
+                    slug: 'fury-cutter',
+                },
+                {
+                    shards: { blue: 6, green: 2, red: 0, yellow: 0 },
+                    slug: 'icy-wind',
+                },
+                {
+                    shards: { blue: 6, green: 0, red: 2, yellow: 0 },
+                    slug: 'thunder-punch',
+                },
+                {
+                    shards: { blue: 6, green: 0, red: 2, yellow: 0 },
+                    slug: 'fire-punch',
+                },
+                {
+                    shards: { blue: 6, green: 0, red: 2, yellow: 0 },
+                    slug: 'ice-punch',
+                },
+                {
+                    shards: { blue: 6, green: 2, red: 0, yellow: 0 },
+                    slug: 'ominous-wind',
+                },
+                {
+                    shards: { blue: 4, green: 2, red: 2, yellow: 0 },
+                    slug: 'air-cutter',
+                },
+                {
+                    shards: { blue: 4, green: 0, red: 0, yellow: 4 },
+                    slug: 'zen-headbutt',
+                },
+                {
+                    shards: { blue: 4, green: 2, red: 2, yellow: 0 },
+                    slug: 'vacuum-wave',
+                },
+                {
+                    shards: { blue: 4, green: 0, red: 0, yellow: 4 },
+                    slug: 'trick',
+                },
+                {
+                    shards: { blue: 4, green: 0, red: 4, yellow: 0 },
+                    slug: 'knock-off',
+                },
+                {
+                    shards: { blue: 6, green: 0, red: 0, yellow: 2 },
+                    slug: 'sucker-punch',
+                },
+            ],
             transitions: [
                 {
                     direction: 'right',

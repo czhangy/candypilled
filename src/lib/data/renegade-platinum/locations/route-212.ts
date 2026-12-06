@@ -210,6 +210,160 @@ const ROUTE_212: Location = {
             name: 'South',
             map: route212South,
             mapAnchor: MapAnchor.Right,
+            tutorMoves: [
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'air-cutter',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'ancient-power',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'aqua-tail',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'bounce',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'dive',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'earth-power',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'endeavor',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'fire-punch',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'fury-cutter',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'gastro-acid',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'gunk-shot',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'heat-wave',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'helping-hand',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'ice-punch',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'icy-wind',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'iron-defense',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'iron-head',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'knock-off',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'last-resort',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'magnet-rise',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'mud-slap',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'ominous-wind',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'outrage',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'rollout',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'seed-bomb',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'signal-beam',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'snore',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'spite',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'sucker-punch',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'superpower',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'swift',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'synthesis',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'thunder-punch',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'trick',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'twister',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'uproar',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'vacuum-wave',
+                },
+                {
+                    shards: { blue: 0, green: 0, red: 0, yellow: 0 },
+                    slug: 'zen-headbutt',
+                },
+            ],
             encountersKey: 'sinnoh-route-212-south',
             items: [
                 {

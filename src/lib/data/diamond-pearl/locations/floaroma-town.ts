@@ -6,6 +6,27 @@ const FLOAROMA_TOWN: Location = {
     name: 'Floaroma Town',
     map: floaromaTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 250, slug: 'burn-heal' },
+                { cost: 250, slug: 'ice-heal' },
+                { cost: 550, slug: 'escape-rope' },
+                { cost: 350, slug: 'repel' },
+                { cost: 50, slug: 'bloom-mail' },
+                { cost: 300, slug: 'heal-ball' },
+                { cost: 1000, slug: 'net-ball' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     transitions: [
         {
             direction: 'up',

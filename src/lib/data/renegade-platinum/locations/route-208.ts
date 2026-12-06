@@ -6,6 +6,26 @@ const ROUTE_208: Location = {
     name: 'Route 208',
     map: route208,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 10000, slug: 'liechi-berry' },
+                { cost: 10000, slug: 'ganlon-berry' },
+                { cost: 10000, slug: 'salac-berry' },
+                { cost: 10000, slug: 'petaya-berry' },
+                { cost: 10000, slug: 'apicot-berry' },
+                { cost: 10000, slug: 'lansat-berry' },
+                { cost: 10000, slug: 'starf-berry' },
+                { cost: 10000, slug: 'enigma-berry' },
+                { cost: 10000, slug: 'micle-berry' },
+                { cost: 10000, slug: 'custap-berry' },
+                { cost: 10000, slug: 'jaboca-berry' },
+                { cost: 10000, slug: 'rowap-berry' },
+            ],
+            name: 'Rare Berry Seller',
+        },
+    ],
     encountersKey: 'sinnoh-route-208',
     items: [
         {

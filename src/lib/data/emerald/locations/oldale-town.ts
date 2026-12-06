@@ -6,6 +6,19 @@ const OLDALE_TOWN: Location = {
     name: 'Oldale Town',
     map: oldaleTown,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     transitions: [
         {
             direction: 'up',

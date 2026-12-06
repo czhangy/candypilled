@@ -37,7 +37,9 @@ const StarterSelectModal: React.FC<StarterSelectModalProps> = ({
     // STATE
     // -------------------------------------------------------------------------
 
-    const [activeStarter, setActiveStarter] = useState<string | null>(null);
+    const [activeStarter, setActiveStarter] = useState<string>(
+        game.starters[0]
+    );
     const [speciesOverride, setSpeciesOverride] = useState<string | undefined>(
         undefined
     );
@@ -47,7 +49,6 @@ const StarterSelectModal: React.FC<StarterSelectModalProps> = ({
     // -------------------------------------------------------------------------
 
     const variant = game.pokemonAssetFolder ?? game.version;
-    const defaultSpecies = activeStarter ?? speciesOverride ?? null;
     const starterLocation = EncounterHelpers.getStarterLocationName(game);
 
     // -------------------------------------------------------------------------
@@ -72,32 +73,30 @@ const StarterSelectModal: React.FC<StarterSelectModalProps> = ({
     const handleSelectSpeciesLink = (): void => {};
 
     const handleSelectClick = (): void => {
-        if (!defaultSpecies) return;
-
         onSelect({
             ability: (PokemonHelpers.getPokemonAbilities(
                 game.dataSource,
-                defaultSpecies,
+                activeStarter,
                 game.generation
             )?.slot1 ?? '') as AbilitySlug,
             evs: undefined,
-            gender: PokemonHelpers.isGenderless(game.dataSource, defaultSpecies)
+            gender: PokemonHelpers.isGenderless(game.dataSource, activeStarter)
                 ? 'genderless'
                 : (PokemonHelpers.getFixedGender(
                       game.dataSource,
-                      defaultSpecies
+                      activeStarter
                   ) ?? 'male'),
             ivs: 0,
             level: STARTER_LEVEL,
             location: starterLocation,
             moves: PokemonHelpers.getMovesAtLevel(
                 game.dataSource,
-                defaultSpecies,
+                activeStarter,
                 game.version,
                 STARTER_LEVEL
             ),
             nature: Nature.Adamant,
-            slug: defaultSpecies as PokemonSlug,
+            slug: activeStarter as PokemonSlug,
             status: PokemonStatus.Alive,
         });
     };
@@ -135,10 +134,8 @@ const StarterSelectModal: React.FC<StarterSelectModalProps> = ({
                             onSelectMove={handleSelectMove}
                             onSelectSpecies={handleSelectSpecies}
                             onSelectSpeciesLink={handleSelectSpeciesLink}
-                            originalSpecies={activeStarter ?? undefined}
-                            species={
-                                speciesOverride ?? activeStarter ?? undefined
-                            }
+                            originalSpecies={activeStarter}
+                            species={speciesOverride ?? activeStarter}
                             usedLocations={[]}
                             variant={variant}
                         />
@@ -146,7 +143,6 @@ const StarterSelectModal: React.FC<StarterSelectModalProps> = ({
                     <div className={styles.footer}>
                         <button
                             className={styles.select}
-                            disabled={!defaultSpecies}
                             onClick={handleSelectClick}
                             type="button"
                         >

@@ -9,6 +9,28 @@ const HEARTHOME_CITY: Location = {
             name: 'City',
             map: hearthomeCity,
             mapAnchor: MapAnchor.BottomLeft,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 200, slug: 'poke-ball' },
+                        { cost: 300, slug: 'potion' },
+                        { cost: 700, slug: 'super-potion' },
+                        { cost: 100, slug: 'antidote' },
+                        { cost: 200, slug: 'paralyze-heal' },
+                        { cost: 250, slug: 'awakening' },
+                        { cost: 250, slug: 'burn-heal' },
+                        { cost: 250, slug: 'ice-heal' },
+                        { cost: 550, slug: 'escape-rope' },
+                        { cost: 350, slug: 'repel' },
+                        { cost: 50, slug: 'heart-mail' },
+                        { cost: 300, slug: 'heal-ball' },
+                        { cost: 1000, slug: 'net-ball' },
+                        { cost: 1000, slug: 'nest-ball' },
+                    ],
+                    name: 'Poké Mart',
+                },
+            ],
             transitions: [
                 {
                     height: 32,

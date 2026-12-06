@@ -1,0 +1,17 @@
+@use '@/styles/mixins' as *;
+
+.col-item {
+    width: 13rem;
+}
+
+.col-cost {
+    width: 8.5rem;
+}
+
+.item-name {
+    @include icon-label;
+}
+
+.cost {
+    text-align: right;
+}
