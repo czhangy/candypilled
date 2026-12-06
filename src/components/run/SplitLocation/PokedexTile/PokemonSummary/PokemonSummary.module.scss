@@ -160,6 +160,16 @@ $label-width: 5.5rem;
             color: $text-mid;
             font-size: 0.7rem;
 
+            .gender-share {
+                .gender {
+                    @include gender-symbol;
+                }
+
+                & + .gender-share {
+                    margin-left: 0.75rem;
+                }
+            }
+
             &--changed {
                 color: $pink;
             }
