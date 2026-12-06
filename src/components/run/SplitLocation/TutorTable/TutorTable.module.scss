@@ -1,0 +1,27 @@
+.col-move {
+    width: 10rem;
+}
+
+.col-cost {
+    width: 11.5rem;
+}
+
+.cost {
+    text-align: right;
+
+    .shards {
+        align-items: center;
+        display: inline-flex;
+        gap: 0.75rem;
+        justify-content: flex-end;
+
+        .shard {
+            align-items: center;
+            display: inline-flex;
+
+            img {
+                image-rendering: pixelated;
+            }
+        }
+    }
+}

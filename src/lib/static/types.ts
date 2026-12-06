@@ -604,6 +604,34 @@ export type ItemLocation = {
     name: string;
 };
 
+// One item a shop always has in stock, for the Shops panel. Stock that
+// only appears after a progress gate (e.g. more badges) isn't listed.
+export type ShopItem = {
+    cost: number;
+    slug: ItemSlug;
+};
+
+export type ShopCurrency = 'coins' | 'money';
+
+export type Shop = {
+    currency: ShopCurrency;
+    items: ShopItem[];
+    name: string;
+};
+
+// A move tutor's price in Gen 4 shards, 0 for a color the move doesn't cost.
+export type ShardCost = {
+    blue: number;
+    green: number;
+    red: number;
+    yellow: number;
+};
+
+export type TutorMove = {
+    shards: ShardCost;
+    slug: MoveSlug;
+};
+
 export type Subarea = {
     name: string;
     encountersKey?: string;
@@ -614,6 +642,8 @@ export type Subarea = {
     mapAnchor: MapAnchor;
     battles?: Battle[];
     items?: LocationItem[];
+    shops?: Shop[];
+    tutorMoves?: TutorMove[];
     // Usually one entry; two when the partner's identity is gender-split
     // (e.g. Dawn for a male run, Lucas for a female run).
     tagPartner?: TagPartner[];
@@ -626,6 +656,8 @@ export type Location = {
     methodSplits?: MethodSplit[];
     battles?: Battle[];
     items?: LocationItem[];
+    shops?: Shop[];
+    tutorMoves?: TutorMove[];
     // Only meaningful for a location with no subareas — a subarea-based
     // location sets tagPartner per-subarea instead (Subarea.tagPartner),
     // since a partner's company is usually confined to one area. Usually
@@ -2995,8 +3027,10 @@ export type ItemSlug =
     | 'bullet-seed'
     | 'burn-drive'
     | 'burn-heal'
+    | 'calcium'
     | 'calm-mind'
     | 'captivate'
+    | 'carbos'
     | 'casteliacone'
     | 'cell-battery'
     | 'charcoal'
@@ -3057,6 +3091,7 @@ export type ItemSlug =
     | 'energy-powder'
     | 'energy-root'
     | 'enigma-berry'
+    | 'escape-rope'
     | 'everstone'
     | 'eviolite'
     | 'exp-share'
@@ -3123,6 +3158,7 @@ export type ItemSlug =
     | 'hidden-power'
     | 'hondew-berry'
     | 'honey'
+    | 'hp-up'
     | 'hurricane'
     | 'hyper-beam'
     | 'hyper-potion'
@@ -3136,6 +3172,7 @@ export type ItemSlug =
     | 'icy-rock'
     | 'inquiry-mail'
     | 'insect-plate'
+    | 'iron'
     | 'iron-ball'
     | 'iron-plate'
     | 'iron-tail'
@@ -3173,6 +3210,7 @@ export type ItemSlug =
     | 'magost-berry'
     | 'master-ball'
     | 'max-potion'
+    | 'max-repel'
     | 'meadow-plate'
     | 'mech-mail'
     | 'mental-herb'
@@ -3188,6 +3226,7 @@ export type ItemSlug =
     | 'muscle-band'
     | 'mystic-water'
     | 'nanab-berry'
+    | 'natural-gift'
     | 'nest-ball'
     | 'net-ball'
     | 'never-melt-ice'
@@ -3224,6 +3263,7 @@ export type ItemSlug =
     | 'poison-gem'
     | 'poison-jab'
     | 'poke-ball'
+    | 'poke-doll'
     | 'poke-radar'
     | 'pomeg-berry'
     | 'potion'
@@ -3239,6 +3279,7 @@ export type ItemSlug =
     | 'prism-scale'
     | 'protect'
     | 'protector'
+    | 'protein'
     | 'psych-up'
     | 'psychic'
     | 'psychic-gem'
@@ -3267,10 +3308,13 @@ export type ItemSlug =
     | 'relic-statue'
     | 'relic-vase'
     | 'repeat-ball'
+    | 'repel'
     | 'reply-mail'
     | 'rest'
     | 'retro-mail'
     | 'return'
+    | 'revival-herb'
+    | 'revive'
     | 'rindo-berry'
     | 'ring-target'
     | 'roar'
@@ -3346,6 +3390,7 @@ export type ItemSlug =
     | 'sun-stone'
     | 'sunny-day'
     | 'super-potion'
+    | 'super-repel'
     | 'super-rod'
     | 'surf'
     | 'swagger'
@@ -3405,4 +3450,5 @@ export type ItemSlug =
     | 'yache-berry'
     | 'yellow-scarf'
     | 'zap-plate'
+    | 'zinc'
     | 'zoom-lens';

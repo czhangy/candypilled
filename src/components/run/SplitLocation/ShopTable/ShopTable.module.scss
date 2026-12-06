@@ -1,0 +1,21 @@
+.col-item {
+    width: 13rem;
+}
+
+.col-cost {
+    width: 8.5rem;
+}
+
+.item-name {
+    align-items: center;
+    display: flex;
+    gap: 0.5rem;
+
+    img {
+        image-rendering: pixelated;
+    }
+}
+
+.cost {
+    text-align: right;
+}

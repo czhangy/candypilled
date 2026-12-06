@@ -6,6 +6,31 @@ const PASTORIA_CITY: Location = {
     name: 'Pastoria City',
     map: pastoriaCity,
     mapAnchor: MapAnchor.TopRight,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 600, slug: 'great-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 700, slug: 'super-potion' },
+                { cost: 1500, slug: 'revive' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 250, slug: 'awakening' },
+                { cost: 250, slug: 'burn-heal' },
+                { cost: 250, slug: 'ice-heal' },
+                { cost: 550, slug: 'escape-rope' },
+                { cost: 350, slug: 'repel' },
+                { cost: 500, slug: 'super-repel' },
+                { cost: 50, slug: 'air-mail' },
+                { cost: 1000, slug: 'nest-ball' },
+                { cost: 1000, slug: 'dusk-ball' },
+                { cost: 1000, slug: 'quick-ball' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     encountersKey: 'pastoria-city',
     items: [
         {

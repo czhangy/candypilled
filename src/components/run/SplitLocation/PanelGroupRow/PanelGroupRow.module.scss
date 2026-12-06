@@ -1,0 +1,9 @@
+@use '@/styles/constants' as *;
+
+.group-row {
+    th {
+        background: $background-light;
+        border-bottom: 1px solid $border-subtle;
+        padding: 0;
+    }
+}

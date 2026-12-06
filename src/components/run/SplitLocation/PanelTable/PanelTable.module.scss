@@ -1,0 +1,44 @@
+@use '@/styles/constants' as *;
+@use '@/styles/mixins' as *;
+
+.panel-table-wrapper {
+    border: 1px solid $border-subtle;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    width: 100%;
+
+    .header {
+        align-items: center;
+        background: $background-light;
+        border-bottom: 1px solid $border-subtle;
+        display: flex;
+        padding: 0.5rem 1.5rem;
+
+        .label {
+            @include uppercase-label;
+        }
+    }
+
+    .panel-table {
+        border-collapse: separate;
+        border-spacing: 0;
+        table-layout: fixed;
+        width: 100%;
+
+        // Zero specificity so each table's own cell classes can override.
+        :where(td) {
+            border-bottom: 1px solid $border-subtle;
+            color: $foreground;
+            font-size: 0.8rem;
+            overflow: hidden;
+            padding: 0.35rem 1.5rem;
+            text-align: left;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        :where(tr:last-child td) {
+            border-bottom: none;
+        }
+    }
+}

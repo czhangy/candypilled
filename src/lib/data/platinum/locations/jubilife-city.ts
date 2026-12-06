@@ -7,6 +7,20 @@ const JUBILIFE_CITY: Location = {
     name: 'Jubilife City',
     map: jubilifeCity,
     mapAnchor: MapAnchor.BottomLeft,
+    shops: [
+        {
+            currency: 'money',
+            items: [
+                { cost: 200, slug: 'poke-ball' },
+                { cost: 300, slug: 'potion' },
+                { cost: 100, slug: 'antidote' },
+                { cost: 200, slug: 'paralyze-heal' },
+                { cost: 50, slug: 'air-mail' },
+                { cost: 300, slug: 'heal-ball' },
+            ],
+            name: 'Poké Mart',
+        },
+    ],
     tagPartner: [
         {
             battleKey: 'pkmn-trainer-dawn-jubilife-city-tag',
