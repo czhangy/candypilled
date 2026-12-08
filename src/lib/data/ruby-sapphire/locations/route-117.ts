@@ -7,6 +7,14 @@ const ROUTE_117: Location = {
     name: 'Route 117',
     map: route117,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 3, hidden: false, slug: 'wepear-berry', x: 69.17, y: 67.5 },
+        { count: 3, hidden: false, slug: 'wepear-berry', x: 70.83, y: 67.5 },
+        { count: 3, hidden: false, slug: 'wepear-berry', x: 72.5, y: 67.5 },
+        { count: 1, hidden: false, slug: 'great-ball', x: 27.5, y: 92.5 },
+        { count: 1, hidden: false, slug: 'revive', x: 15.83, y: 7.5 },
+        { count: 1, hidden: true, slug: 'repel', x: 5.83, y: 92.5 },
+    ],
     encountersKey: 'hoenn-route-117',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Brawly' },

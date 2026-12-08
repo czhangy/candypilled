@@ -2,7 +2,7 @@ import {
     valleyWindworks,
     valleyWindworksInterior,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const VALLEY_WINDWORKS: Location = {
@@ -13,29 +13,6 @@ const VALLEY_WINDWORKS: Location = {
             map: valleyWindworks,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'valley-windworks',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Above the fence, to the right of the windmill',
-                    slug: 'thunderbolt',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In the top-left of the patch of grass',
-                    slug: 'shock-wave',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'In the bottom-right, to the right of the windmill',
-                    slug: 'magnet',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.Surf, split: 'Byron' },

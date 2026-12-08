@@ -6,6 +6,10 @@ const ROUTE_133: Location = {
     name: 'Route 133',
     map: route133,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 1, hidden: false, slug: 'big-pearl', x: 73.12, y: 38.75 },
+        { count: 1, hidden: false, slug: 'star-piece', x: 10.62, y: 26.25 },
+    ],
     encountersKey: 'hoenn-route-133',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

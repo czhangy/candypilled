@@ -1,5 +1,5 @@
 import { route203 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_203: Location = {
@@ -7,36 +7,6 @@ const ROUTE_203: Location = {
     map: route203,
     mapAnchor: MapAnchor.Left,
     encountersKey: 'sinnoh-route-203',
-    items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'endure',
-        },
-        {
-            category: ItemCategory.HeldItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Barry',
-            slug: 'exp-share',
-        },
-        {
-            category: ItemCategory.HeldItem,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'silk-scarf',
-        },
-        {
-            category: ItemCategory.HeldItem,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'soothe-bell',
-        },
-    ],
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },
         { method: EncounterMethod.Surf, split: 'Byron' },

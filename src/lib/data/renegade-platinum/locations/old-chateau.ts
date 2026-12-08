@@ -3,7 +3,7 @@ import {
     oldChateauDiningRoom,
     oldChateauEntrance,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const OLD_CHATEAU: Location = {
@@ -49,15 +49,6 @@ const OLD_CHATEAU: Location = {
             map: oldChateauDiningRoom,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'old-chateau-entrance-and-dining-room',
-            items: [
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Far right side',
-                    slug: 'spell-tag',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Gardenia' },
             ],

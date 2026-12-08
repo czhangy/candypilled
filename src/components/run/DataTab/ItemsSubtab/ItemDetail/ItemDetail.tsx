@@ -32,6 +32,11 @@ const ItemDetail: React.FC<ItemDetailProps> = ({
         itemSlug,
         game.generation
     );
+    const sprite = ItemHelpers.getPickupSprite(
+        game.dataSource,
+        itemSlug,
+        game.generation
+    );
     const locations = ItemHelpers.getItemLocations(game, itemSlug);
 
     // -------------------------------------------------------------------------
@@ -42,13 +47,13 @@ const ItemDetail: React.FC<ItemDetailProps> = ({
         <div className={styles['item-detail']}>
             <div className={styles.header}>Details</div>
             <div className={styles.content}>
-                {itemData && (
+                {itemData && sprite && (
                     <>
                         <div className={styles.top}>
                             <Image
                                 alt={itemData.name}
                                 height={SPRITE_SIZE}
-                                src={itemData.sprite}
+                                src={sprite}
                                 width={SPRITE_SIZE}
                             />
                             <span className={styles.name}>{itemData.name}</span>

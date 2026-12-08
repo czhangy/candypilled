@@ -55,16 +55,55 @@ export default class ItemHelpers {
         );
     }
 
-    /** Every TM and HM in dataSource that exists as of generation. */
+    /** Every TM and HM in dataSource that exists as of generation, each with that generation's sprite. */
     static getBrowsableTms(
         dataSource: GameDataSource,
         generation: number
     ): ItemData[] {
-        return Object.values(dataSource.items).filter(
-            (item) =>
-                item.category === ItemHelpers.TM_CATEGORY &&
-                ItemHelpers.existsInGeneration(item, generation)
-        );
+        return Object.values(dataSource.items)
+            .filter(
+                (item) =>
+                    item.category === ItemHelpers.TM_CATEGORY &&
+                    ItemHelpers.existsInGeneration(item, generation)
+            )
+            .map((item) => ({
+                ...item,
+                sprite: ItemHelpers.resolveSprite(item, generation),
+            }));
+    }
+
+    /** The sprite path slug had as of generation in dataSource, or undefined if no item matches. */
+    static getPickupSprite(
+        dataSource: GameDataSource,
+        slug: string,
+        generation: number
+    ): string | undefined {
+        const item = ItemHelpers.getHeldItemData(dataSource, slug);
+        return item && ItemHelpers.resolveSprite(item, generation);
+    }
+
+    /**
+     * The name of slug in dataSource, suffixed with "TM"/"HM" for a machine
+     * (named after its move alone) and followed by "×count" when count is
+     * above 1.
+     */
+    static getPickupLabel(
+        dataSource: GameDataSource,
+        slug: string,
+        count: number,
+        generation: number
+    ): string {
+        const item = ItemHelpers.getHeldItemData(dataSource, slug);
+        const suffix =
+            item?.category === ItemHelpers.TM_CATEGORY
+                ? ItemHelpers.resolveSprite(item, generation).startsWith(
+                      '/items/hm-'
+                  )
+                    ? ' HM'
+                    : ' TM'
+                : '';
+        const name = `${item?.name ?? slug}${suffix}`;
+        return count > 1 ? `${name} ×${count}` : name;
     }
 
     /**
@@ -83,8 +122,15 @@ export default class ItemHelpers {
                 : [{ items: location.items, name: location.name }];
 
             return sources.flatMap(({ items, name }) => {
+                // Gendered entries are one pickup at two spots, so only one
+                // gender's is counted.
                 const count = (items ?? [])
-                    .filter((item) => item.slug === slug)
+                    .filter(
+                        (item) =>
+                            item.slug === slug &&
+                            !('gender' in item && item.gender === 'female') &&
+                            (!('game' in item) || item.game === game.name)
+                    )
                     .reduce((total, item) => total + item.count, 0);
 
                 return count > 0
@@ -131,6 +177,15 @@ export default class ItemHelpers {
         'stat-boosts',
         'status-cures',
     ];
+
+    private static resolveSprite(item: ItemData, generation: number): string {
+        return (
+            GenerationHelpers.resolveGeneration(
+                item.valuesByGeneration,
+                generation
+            )?.sprite ?? item.sprite
+        );
+    }
 
     private static existsInGeneration(
         item: ItemData,

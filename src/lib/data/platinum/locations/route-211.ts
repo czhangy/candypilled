@@ -1,5 +1,5 @@
 import { route211East, route211West } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_211: Location = {
@@ -73,36 +73,6 @@ const ROUTE_211: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-211-east-towards-celestic-town',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aspear-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'iapapa-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'grepa-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Byron' },
                 { method: EncounterMethod.HoneyTree, split: 'Byron' },

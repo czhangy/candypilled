@@ -2,7 +2,7 @@ import {
     sandgemTownLab,
     sandgemTownTown,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SANDGEM_TOWN: Location = {
@@ -22,22 +22,6 @@ const SANDGEM_TOWN: Location = {
                         { cost: 200, slug: 'paralyze-heal' },
                     ],
                     name: 'Poké Mart',
-                },
-            ],
-            items: [
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Rowan',
-                    slug: 'poke-radar',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'Poké Mart',
-                    slug: 'poke-ball',
                 },
             ],
             transitions: [

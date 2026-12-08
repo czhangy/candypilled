@@ -7,6 +7,11 @@ const ROUTE_124: Location = {
     name: 'Route 124',
     map: route124,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'red-shard', x: 35.62, y: 15.62 },
+        { count: 1, hidden: false, slug: 'blue-shard', x: 39.38, y: 66.88 },
+        { count: 1, hidden: false, slug: 'yellow-shard', x: 73.12, y: 14.37 },
+    ],
     encountersKey: 'hoenn-route-124-area',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },
@@ -40,6 +45,7 @@ const ROUTE_124: Location = {
             direction: 'right',
             height: 1280,
             location: 'Mossdeep City',
+            subarea: 'City',
             width: 20,
             x: 100.78,
             y: 50,

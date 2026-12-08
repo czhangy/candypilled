@@ -10,6 +10,15 @@ const ROUTE_118: Location = {
             name: 'West',
             map: route118West,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 52.08,
+                    y: 72.5,
+                },
+            ],
             encountersKey: 'hoenn-route-118-west',
             methodSplits: [
                 { method: EncounterMethod.OldRod, split: 'Brawly' },
@@ -58,6 +67,31 @@ const ROUTE_118: Location = {
             name: 'East',
             map: route118East,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'sitrus-berry',
+                    x: 20.54,
+                    y: 27.5,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'sitrus-berry',
+                    x: 24.11,
+                    y: 27.5,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'hyper-potion',
+                    x: 81.25,
+                    y: 37.5,
+                },
+                { count: 1, hidden: true, slug: 'iron', x: 13.39, y: 67.5 },
+                { count: 1, npc: true, slug: 'good-rod', x: 8.04, y: 41.72 },
+            ],
             encountersKey: 'hoenn-route-118',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Winona' },

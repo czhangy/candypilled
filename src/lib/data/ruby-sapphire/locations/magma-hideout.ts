@@ -44,6 +44,15 @@ const MAGMA_HIDEOUT: Location = {
             name: '1F',
             map: magmaHideoutB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'nest-ball',
+                    x: 92.65,
+                    y: 85.42,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-f-magma-hideout-5',
@@ -100,6 +109,23 @@ const MAGMA_HIDEOUT: Location = {
             name: '2F',
             map: magmaHideoutB1f,
             mapAnchor: MapAnchor.Left,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'master-ball',
+                    x: 42.74,
+                    y: 43.75,
+                },
+                { count: 1, hidden: false, slug: 'nugget', x: 42.74, y: 47.92 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 23.39,
+                    y: 77.08,
+                },
+            ],
             encountersKey: 'team-magma-hideout',
             methodSplits: [{ method: EncounterMethod.Static, split: 'Winona' }],
             battles: [

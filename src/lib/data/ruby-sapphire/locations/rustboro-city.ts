@@ -6,6 +6,15 @@ const RUSTBORO_CITY: Location = {
     name: 'Rustboro City',
     map: rustboroCity,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 1, hidden: false, slug: 'x-defense', x: 91.25, y: 85.83 },
+        { count: 1, npc: true, slug: 'great-ball', x: 76.25, y: 17.24 },
+        { count: 1, hidden: false, slug: 'cut', x: 23.75, y: 64.17 },
+        { count: 1, hidden: false, slug: 'letter', x: 28.12, y: 25.83 },
+        { count: 1, hidden: false, slug: 'exp-share', x: 31.88, y: 25.83 },
+        { count: 1, hidden: false, slug: 'premier-ball', x: 13.75, y: 85.83 },
+        { count: 1, hidden: false, slug: 'quick-claw', x: 68.75, y: 57.5 },
+    ],
     shops: [
         {
             currency: 'money',

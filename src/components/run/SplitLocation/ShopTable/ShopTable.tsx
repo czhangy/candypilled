@@ -1,9 +1,9 @@
 import { Fragment, useState } from 'react';
 import Image from 'next/image';
-import PanelGroupRow from '@/components/run/SplitLocation/PanelGroupRow/PanelGroupRow';
 import PanelTable from '@/components/run/SplitLocation/PanelTable/PanelTable';
 import { GameDataSource, Shop, ShopCurrency } from '@/lib/static/types';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
+import PanelGroupRow from './PanelGroupRow/PanelGroupRow';
 import styles from './ShopTable.module.scss';
 
 type ShopTableProps = {

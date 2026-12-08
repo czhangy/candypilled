@@ -17,6 +17,16 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 1',
             map: trickHousePuzzle1,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'orange-mail',
+                    x: 63.33,
+                    y: 56.82,
+                },
+                { count: 1, hidden: false, slug: 'rare-candy', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'lass-sally',
@@ -39,6 +49,23 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 2',
             map: trickHousePuzzle2,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wave-mail',
+                    x: 36.67,
+                    y: 88.64,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'harbor-mail',
+                    x: 3.33,
+                    y: 11.36,
+                },
+                { count: 1, hidden: false, slug: 'timer-ball', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'school-kid-m-ted',
@@ -61,6 +88,23 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 3',
             map: trickHousePuzzle3,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wood-mail',
+                    x: 3.33,
+                    y: 52.27,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shadow-mail',
+                    x: 50,
+                    y: 11.36,
+                },
+                { count: 1, hidden: false, slug: 'hard-stone', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'camper-justin',
@@ -83,6 +127,16 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 4',
             map: trickHousePuzzle4,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'mech-mail',
+                    x: 30,
+                    y: 20.45,
+                },
+                { count: 1, hidden: false, slug: 'smoke-ball', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'black-belt-yuji',
@@ -105,11 +159,22 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 5',
             map: trickHousePuzzle5,
             mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, hidden: false, slug: 'taunt', x: 90, y: 6.82 }],
         },
         {
             name: 'Puzzle 6',
             map: trickHousePuzzle6,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'glitter-mail',
+                    x: 56.67,
+                    y: 11.36,
+                },
+                { count: 1, hidden: false, slug: 'magnet', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'bird-keeper-benny',
@@ -132,6 +197,16 @@ const TRICK_HOUSE: Location = {
             name: 'Puzzle 7',
             map: trickHousePuzzle7,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'tropic-mail',
+                    x: 76.67,
+                    y: 47.73,
+                },
+                { count: 1, hidden: false, slug: 'pp-max', x: 90, y: 6.82 },
+            ],
             battles: [
                 {
                     battleKey: 'hex-maniac-patricia',

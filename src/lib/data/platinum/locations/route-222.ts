@@ -1,5 +1,5 @@
 import { route222Main, route222PikachuFanClub } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_222: Location = {
@@ -36,36 +36,6 @@ const ROUTE_222: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-222',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'wiki-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'mago-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aguav-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'qualot-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Volkner' },
                 { method: EncounterMethod.Grass, split: 'Volkner' },

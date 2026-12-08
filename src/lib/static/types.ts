@@ -8,7 +8,6 @@ import {
     Gen3AiFlag,
     Gen4AiFlag,
     GrowthRate,
-    ItemCategory,
     MapAnchor,
     Nature,
     PokemonStatus,
@@ -584,16 +583,49 @@ export type MethodSplit = {
     split: string;
 };
 
-// An item the player picks up in a location or subarea. `count` is how many
-// are picked up (shown after the name when above 1), and `hidden` marks an
+// An item lying on a location's map, placed like a Battle (center x/y, in %
+// of the map image). `count` is how many are picked up, and `hidden` marks an
 // item that isn't visible in the overworld (found with the Dowsing Machine).
-export type LocationItem = {
-    category: ItemCategory;
+export type FieldItem = {
     count: number;
+    // Restricts this marker to runs of the matching gender, for a spot that
+    // moves with it (e.g. the door of the player's own house).
+    gender?: 'male' | 'female';
     hidden: boolean;
-    method: string;
+    slug: ItemSlug;
+    x: number;
+    y: number;
+};
+
+// An item an NPC hands over, shown as a display-only box over their sprite
+// (center x/y, placed like a Battle) tagged with the item.
+export type NpcItem = {
+    count: number;
+    // Restricts this marker to the matching Game.name, for a gift that differs
+    // by version.
+    game?: string;
+    npc: true;
+    slug: ItemSlug;
+    x: number;
+    y: number;
+};
+
+// An item awarded for winning a battle placed in the same location or
+// subarea. It has no spot of its own: it's a badge on that battle's marker.
+export type BattleRewardItem = {
+    battleKey: string;
+    count: number;
+    // Restricts this reward to the matching Game.name, for a battle that only
+    // one version has.
+    game?: string;
+    // Restricts this reward to one player gender, for a battle that differs by
+    // gender.
+    gender?: 'male' | 'female';
     slug: ItemSlug;
 };
+
+// An item the player picks up in a location or subarea.
+export type LocationItem = FieldItem | NpcItem | BattleRewardItem;
 
 // One place an item can be picked up, for the Items data tab. `locationName`
 // is the top-level Location (used for linking); `name` additionally carries
@@ -1014,6 +1046,9 @@ export type AbilityData = {
 export type ItemValuesByGeneration = {
     fromGeneration: number;
     description: string;
+    // Replaces ItemData.sprite for these generations, for a machine that was
+    // an HM in one generation and a TM in another.
+    sprite?: string;
 };
 
 export type ItemData = {
@@ -2981,6 +3016,45 @@ export type AbilitySlug =
 
 // Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
 export type ItemSlug =
+    | 'pp-max'
+    | 'devon-goods'
+    | 'shoal-salt'
+    | 'shoal-shell'
+    | 'pokeblock-case'
+    | 'attract'
+    | 'earthquake'
+    | 'letter'
+    | 'elixir'
+    | 'devon-scope'
+    | 'red-shard'
+    | 'blue-shard'
+    | 'yellow-shard'
+    | 'green-shard'
+    | 'sandstorm'
+    | 'itemfinder'
+    | 'soot-sack'
+    | 'max-revive'
+    | 'ether'
+    | 'wailmer-pail'
+    | 'storage-key'
+    | 'basement-key'
+    | 'mach-bike'
+    | 'acro-bike'
+    | 'meteorite'
+    | 'max-ether'
+    | 'red-orb'
+    | 'blue-orb'
+    | 'dive'
+    | 'max-elixir'
+    | 'rare-candy'
+    | 'pp-up'
+    | 'heart-scale'
+    | 'go-goggles'
+    | 'room-1-key'
+    | 'room-2-key'
+    | 'room-4-key'
+    | 'room-6-key'
+    | 'scanner'
     | 'absorb-bulb'
     | 'adamant-orb'
     | 'aerial-ace'

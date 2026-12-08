@@ -5764,12 +5764,12 @@
         "name": "Surf",
         "category": "all-machines",
         "effect": "Teaches Surf to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/hm-water.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Surf to a compatible Pokémon."
             }
         ]
@@ -5779,12 +5779,12 @@
         "name": "Return",
         "category": "all-machines",
         "effect": "Teaches Return to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Return to a compatible Pokémon."
             }
         ]
@@ -5824,12 +5824,12 @@
         "name": "Aerial Ace",
         "category": "all-machines",
         "effect": "Teaches Aerial Ace to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-flying.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Aerial Ace to a compatible Pokémon."
             }
         ]
@@ -5839,12 +5839,12 @@
         "name": "Flamethrower",
         "category": "all-machines",
         "effect": "Teaches Flamethrower to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fire.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Flamethrower to a compatible Pokémon."
             }
         ]
@@ -5854,12 +5854,12 @@
         "name": "Frustration",
         "category": "all-machines",
         "effect": "Teaches Frustration to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Frustration to a compatible Pokémon."
             }
         ]
@@ -5869,12 +5869,12 @@
         "name": "Snatch",
         "category": "all-machines",
         "effect": "Teaches Snatch to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-dark.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Snatch to a compatible Pokémon."
             }
         ]
@@ -5884,12 +5884,12 @@
         "name": "Fly",
         "category": "all-machines",
         "effect": "Teaches Fly to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/hm-flying.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Fly to a compatible Pokémon."
             }
         ]
@@ -5899,12 +5899,12 @@
         "name": "Protect",
         "category": "all-machines",
         "effect": "Teaches Protect to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Protect to a compatible Pokémon."
             }
         ]
@@ -5914,12 +5914,12 @@
         "name": "Sludge Bomb",
         "category": "all-machines",
         "effect": "Teaches Sludge Bomb to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-poison.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Sludge Bomb to a compatible Pokémon."
             }
         ]
@@ -5929,12 +5929,12 @@
         "name": "Shadow Ball",
         "category": "all-machines",
         "effect": "Teaches Shadow Ball to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-ghost.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Shadow Ball to a compatible Pokémon."
             }
         ]
@@ -5944,12 +5944,12 @@
         "name": "Rest",
         "category": "all-machines",
         "effect": "Teaches Rest to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Rest to a compatible Pokémon."
             }
         ]
@@ -5974,12 +5974,12 @@
         "name": "Iron Tail",
         "category": "all-machines",
         "effect": "Teaches Iron Tail to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-steel.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Iron Tail to a compatible Pokémon."
             }
         ]
@@ -5989,12 +5989,12 @@
         "name": "Strength",
         "category": "all-machines",
         "effect": "Teaches Strength to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/hm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Strength to a compatible Pokémon."
             }
         ]
@@ -6004,12 +6004,12 @@
         "name": "Hidden Power",
         "category": "all-machines",
         "effect": "Teaches Hidden Power to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Hidden Power to a compatible Pokémon."
             }
         ]
@@ -6019,12 +6019,12 @@
         "name": "Facade",
         "category": "all-machines",
         "effect": "Teaches Facade to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Facade to a compatible Pokémon."
             }
         ]
@@ -6034,12 +6034,12 @@
         "name": "Thunder",
         "category": "all-machines",
         "effect": "Teaches Thunder to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-electric.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Thunder to a compatible Pokémon."
             }
         ]
@@ -6049,12 +6049,12 @@
         "name": "Fire Blast",
         "category": "all-machines",
         "effect": "Teaches Fire Blast to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fire.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Fire Blast to a compatible Pokémon."
             }
         ]
@@ -6064,12 +6064,12 @@
         "name": "Dragon Claw",
         "category": "all-machines",
         "effect": "Teaches Dragon Claw to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-dragon.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Dragon Claw to a compatible Pokémon."
             }
         ]
@@ -6124,12 +6124,12 @@
         "name": "Focus Punch",
         "category": "all-machines",
         "effect": "Teaches Focus Punch to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fighting.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Focus Punch to a compatible Pokémon."
             }
         ]
@@ -6139,12 +6139,12 @@
         "name": "Brick Break",
         "category": "all-machines",
         "effect": "Teaches Brick Break to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fighting.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Brick Break to a compatible Pokémon."
             }
         ]
@@ -6154,10 +6154,15 @@
         "name": "Flash",
         "category": "all-machines",
         "effect": "Teaches Flash to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Flash to a compatible Pokémon.",
+                "sprite": "/items/hm-normal.png"
+            },
             {
                 "fromGeneration": 4,
                 "description": "Teaches Flash to a compatible Pokémon."
@@ -6169,12 +6174,12 @@
         "name": "Rock Smash",
         "category": "all-machines",
         "effect": "Teaches Rock Smash to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/hm-fighting.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Rock Smash to a compatible Pokémon."
             }
         ]
@@ -6184,12 +6189,12 @@
         "name": "Giga Drain",
         "category": "all-machines",
         "effect": "Teaches Giga Drain to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-grass.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Giga Drain to a compatible Pokémon."
             }
         ]
@@ -6199,12 +6204,12 @@
         "name": "Steel Wing",
         "category": "all-machines",
         "effect": "Teaches Steel Wing to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-steel.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Steel Wing to a compatible Pokémon."
             }
         ]
@@ -6229,12 +6234,12 @@
         "name": "Solar Beam",
         "category": "all-machines",
         "effect": "Teaches Solar Beam to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-grass.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Solar Beam to a compatible Pokémon."
             }
         ]
@@ -6289,12 +6294,12 @@
         "name": "Taunt",
         "category": "all-machines",
         "effect": "Teaches Taunt to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-dark.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Taunt to a compatible Pokémon."
             }
         ]
@@ -6304,12 +6309,12 @@
         "name": "Sunny Day",
         "category": "all-machines",
         "effect": "Teaches Sunny Day to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fire.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Sunny Day to a compatible Pokémon."
             }
         ]
@@ -6319,12 +6324,12 @@
         "name": "Safeguard",
         "category": "all-machines",
         "effect": "Teaches Safeguard to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Safeguard to a compatible Pokémon."
             }
         ]
@@ -6334,12 +6339,12 @@
         "name": "Toxic",
         "category": "all-machines",
         "effect": "Teaches Toxic to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-poison.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Toxic to a compatible Pokémon."
             }
         ]
@@ -6394,12 +6399,12 @@
         "name": "Calm Mind",
         "category": "all-machines",
         "effect": "Teaches Calm Mind to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Calm Mind to a compatible Pokémon."
             }
         ]
@@ -6439,12 +6444,12 @@
         "name": "Light Screen",
         "category": "all-machines",
         "effect": "Teaches Light Screen to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Light Screen to a compatible Pokémon."
             }
         ]
@@ -6454,12 +6459,12 @@
         "name": "Reflect",
         "category": "all-machines",
         "effect": "Teaches Reflect to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Reflect to a compatible Pokémon."
             }
         ]
@@ -6484,12 +6489,12 @@
         "name": "Thunderbolt",
         "category": "all-machines",
         "effect": "Teaches Thunderbolt to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-electric.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Thunderbolt to a compatible Pokémon."
             }
         ]
@@ -6499,12 +6504,12 @@
         "name": "Shock Wave",
         "category": "all-machines",
         "effect": "Teaches Shock Wave to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-electric.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Shock Wave to a compatible Pokémon."
             }
         ]
@@ -6559,12 +6564,12 @@
         "name": "Double Team",
         "category": "all-machines",
         "effect": "Teaches Double Team to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Double Team to a compatible Pokémon."
             }
         ]
@@ -6589,12 +6594,12 @@
         "name": "Water Pulse",
         "category": "all-machines",
         "effect": "Teaches Water Pulse to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-water.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Water Pulse to a compatible Pokémon."
             }
         ]
@@ -6604,12 +6609,12 @@
         "name": "Roar",
         "category": "all-machines",
         "effect": "Teaches Roar to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Roar to a compatible Pokémon."
             }
         ]
@@ -6619,12 +6624,12 @@
         "name": "Hail",
         "category": "all-machines",
         "effect": "Teaches Hail to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-ice.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Hail to a compatible Pokémon."
             }
         ]
@@ -6634,12 +6639,12 @@
         "name": "Bulk Up",
         "category": "all-machines",
         "effect": "Teaches Bulk Up to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fighting.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Bulk Up to a compatible Pokémon."
             }
         ]
@@ -6649,12 +6654,12 @@
         "name": "Bullet Seed",
         "category": "all-machines",
         "effect": "Teaches Bullet Seed to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-grass.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Bullet Seed to a compatible Pokémon."
             }
         ]
@@ -6664,12 +6669,12 @@
         "name": "Ice Beam",
         "category": "all-machines",
         "effect": "Teaches Ice Beam to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-ice.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Ice Beam to a compatible Pokémon."
             }
         ]
@@ -6679,12 +6684,12 @@
         "name": "Blizzard",
         "category": "all-machines",
         "effect": "Teaches Blizzard to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-ice.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Blizzard to a compatible Pokémon."
             }
         ]
@@ -6694,12 +6699,12 @@
         "name": "Hyper Beam",
         "category": "all-machines",
         "effect": "Teaches Hyper Beam to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Hyper Beam to a compatible Pokémon."
             }
         ]
@@ -6709,12 +6714,12 @@
         "name": "Rain Dance",
         "category": "all-machines",
         "effect": "Teaches Rain Dance to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-water.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Rain Dance to a compatible Pokémon."
             }
         ]
@@ -6724,12 +6729,12 @@
         "name": "Dig",
         "category": "all-machines",
         "effect": "Teaches Dig to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-ground.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Dig to a compatible Pokémon."
             }
         ]
@@ -6739,12 +6744,12 @@
         "name": "Psychic",
         "category": "all-machines",
         "effect": "Teaches Psychic to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Psychic to a compatible Pokémon."
             }
         ]
@@ -6754,12 +6759,12 @@
         "name": "Rock Tomb",
         "category": "all-machines",
         "effect": "Teaches Rock Tomb to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-rock.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Rock Tomb to a compatible Pokémon."
             }
         ]
@@ -6769,12 +6774,12 @@
         "name": "Torment",
         "category": "all-machines",
         "effect": "Teaches Torment to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-dark.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Torment to a compatible Pokémon."
             }
         ]
@@ -6784,12 +6789,12 @@
         "name": "Thief",
         "category": "all-machines",
         "effect": "Teaches Thief to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-dark.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Thief to a compatible Pokémon."
             }
         ]
@@ -6799,12 +6804,12 @@
         "name": "Skill Swap",
         "category": "all-machines",
         "effect": "Teaches Skill Swap to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-psychic.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Skill Swap to a compatible Pokémon."
             }
         ]
@@ -6814,12 +6819,12 @@
         "name": "Overheat",
         "category": "all-machines",
         "effect": "Teaches Overheat to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/tm-fire.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Overheat to a compatible Pokémon."
             }
         ]
@@ -7129,12 +7134,12 @@
         "name": "Cut",
         "category": "all-machines",
         "effect": "Teaches Cut to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
-        "sprite": "/items/tm-grass.png",
+        "sprite": "/items/hm-normal.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Cut to a compatible Pokémon."
             }
         ]
@@ -7144,12 +7149,12 @@
         "name": "Waterfall",
         "category": "all-machines",
         "effect": "Teaches Waterfall to a compatible Pokémon.",
-        "introducedInGeneration": 4,
+        "introducedInGeneration": 3,
         "isDangerous": false,
         "sprite": "/items/hm-water.png",
         "valuesByGeneration": [
             {
-                "fromGeneration": 4,
+                "fromGeneration": 3,
                 "description": "Teaches Waterfall to a compatible Pokémon."
             }
         ]
@@ -7161,7 +7166,7 @@
         "effect": "Teaches Rock Climb to a compatible Pokémon.",
         "introducedInGeneration": 4,
         "isDangerous": false,
-        "sprite": "/items/tm-rock.png",
+        "sprite": "/items/hm-normal.png",
         "valuesByGeneration": [
             {
                 "fromGeneration": 4,
@@ -8391,6 +8396,591 @@
             {
                 "fromGeneration": 3,
                 "description": "Teaches Secret Power to a compatible Pokémon."
+            }
+        ]
+    },
+    "room-1-key": {
+        "slug": "room-1-key",
+        "name": "Room 1 Key",
+        "category": "plot-advancement",
+        "effect": "Opens a locked door in the Abandoned Ship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/room-1-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that opens a door inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "room-2-key": {
+        "slug": "room-2-key",
+        "name": "Room 2 Key",
+        "category": "plot-advancement",
+        "effect": "Opens a locked door in the Abandoned Ship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/room-2-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that opens a door inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "room-4-key": {
+        "slug": "room-4-key",
+        "name": "Room 4 Key",
+        "category": "plot-advancement",
+        "effect": "Opens a locked door in the Abandoned Ship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/room-4-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that opens a door inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "room-6-key": {
+        "slug": "room-6-key",
+        "name": "Room 6 Key",
+        "category": "plot-advancement",
+        "effect": "Opens a locked door in the Abandoned Ship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/room-6-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that opens a door inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "scanner": {
+        "slug": "scanner",
+        "name": "Scanner",
+        "category": "plot-advancement",
+        "effect": "Can be traded to Captain Stern for an evolution item.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/scanner.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A device found inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "rare-candy": {
+        "slug": "rare-candy",
+        "name": "Rare Candy",
+        "category": "medicine",
+        "effect": "Raises a Pokémon's level by one.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/rare-candy.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the level of a POKéMON by one."
+            }
+        ]
+    },
+    "pp-up": {
+        "slug": "pp-up",
+        "name": "PP Up",
+        "category": "medicine",
+        "effect": "Raises the maximum PP of one move.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/pp-up.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the maximum PP of a selected move."
+            }
+        ]
+    },
+    "heart-scale": {
+        "slug": "heart-scale",
+        "name": "Heart Scale",
+        "category": "loot",
+        "effect": "Can be traded to the move tutor who reteaches forgotten moves.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/heart-scale.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A lovely scale. It is coveted by collectors."
+            }
+        ]
+    },
+    "go-goggles": {
+        "slug": "go-goggles",
+        "name": "Go-Goggles",
+        "category": "plot-advancement",
+        "effect": "Allows travel through the desert sandstorm.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/go-goggles.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Nifty goggles that protect eyes from desert sandstorms."
+            }
+        ]
+    },
+    "max-elixir": {
+        "slug": "max-elixir",
+        "name": "Max Elixir",
+        "category": "medicine",
+        "effect": "Fully restores the PP of all of a Pokémon's moves.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/max-elixir.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Fully restores the PP of a POKéMON's moves."
+            }
+        ]
+    },
+    "basement-key": {
+        "slug": "basement-key",
+        "name": "Basement Key",
+        "category": "plot-advancement",
+        "effect": "Opens the door to New Mauville.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/basement-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "The key for NEW MAUVILLE beneath MAUVILLE CITY."
+            }
+        ]
+    },
+    "mach-bike": {
+        "slug": "mach-bike",
+        "name": "Mach Bike",
+        "category": "gameplay",
+        "effect": "A bicycle that reaches high speeds.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/mach-bike.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A folding bicycle that more than doubles foot speed."
+            }
+        ]
+    },
+    "acro-bike": {
+        "slug": "acro-bike",
+        "name": "Acro Bike",
+        "category": "gameplay",
+        "effect": "A bicycle that can hop and do wheelies.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/acro-bike.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A folding bicycle capable of jumps and wheelies."
+            }
+        ]
+    },
+    "meteorite": {
+        "slug": "meteorite",
+        "name": "Meteorite",
+        "category": "plot-advancement",
+        "effect": "Can be traded to Professor Cozmo for a TM.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/meteorite.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A meteorite found at METEOR FALLS."
+            }
+        ]
+    },
+    "max-ether": {
+        "slug": "max-ether",
+        "name": "Max Ether",
+        "category": "medicine",
+        "effect": "Fully restores the PP of one of a Pokémon's moves.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/max-ether.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Fully restores the PP of a selected move."
+            }
+        ]
+    },
+    "red-orb": {
+        "slug": "red-orb",
+        "name": "Red Orb",
+        "category": "plot-advancement",
+        "effect": "An orb tied to the legend of Groudon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/red-orb.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A red, glowing orb said to contain an ancient power."
+            }
+        ]
+    },
+    "blue-orb": {
+        "slug": "blue-orb",
+        "name": "Blue Orb",
+        "category": "plot-advancement",
+        "effect": "An orb tied to the legend of Kyogre.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/blue-orb.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A blue, glowing orb said to contain an ancient power."
+            }
+        ]
+    },
+    "dive": {
+        "slug": "dive",
+        "name": "Dive",
+        "category": "all-machines",
+        "effect": "Teaches Dive to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/hm-water.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Dive to a compatible Pokémon."
+            }
+        ]
+    },
+    "storage-key": {
+        "slug": "storage-key",
+        "name": "Storage Key",
+        "category": "plot-advancement",
+        "effect": "Opens the storage room in the Abandoned Ship.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/storage-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that opens a door inside the ABANDONED SHIP."
+            }
+        ]
+    },
+    "max-revive": {
+        "slug": "max-revive",
+        "name": "Max Revive",
+        "category": "medicine",
+        "effect": "Revives a fainted Pokémon with full HP.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/max-revive.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Revives a fainted POKéMON with all its HP."
+            }
+        ]
+    },
+    "ether": {
+        "slug": "ether",
+        "name": "Ether",
+        "category": "medicine",
+        "effect": "Restores 10 PP of one move.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/ether.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Restores the PP of a selected move by 10."
+            }
+        ]
+    },
+    "wailmer-pail": {
+        "slug": "wailmer-pail",
+        "name": "Wailmer Pail",
+        "category": "gameplay",
+        "effect": "Used to water berry plants.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/wailmer-pail.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A tool used for watering BERRIES and plants."
+            }
+        ]
+    },
+    "itemfinder": {
+        "slug": "itemfinder",
+        "name": "Itemfinder",
+        "category": "gameplay",
+        "effect": "Signals when a hidden item is nearby.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/itemfinder.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A device that signals an invisible item by sound."
+            }
+        ]
+    },
+    "soot-sack": {
+        "slug": "soot-sack",
+        "name": "Soot Sack",
+        "category": "gameplay",
+        "effect": "Collects volcanic ash on Route 113.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/soot-sack.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A sack used to gather and hold volcanic ash."
+            }
+        ]
+    },
+    "sandstorm": {
+        "slug": "sandstorm",
+        "name": "Sandstorm",
+        "category": "all-machines",
+        "effect": "Teaches Sandstorm to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tm-rock.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Sandstorm to a compatible Pokémon."
+            }
+        ]
+    },
+    "elixir": {
+        "slug": "elixir",
+        "name": "Elixir",
+        "category": "medicine",
+        "effect": "Restores 10 PP of every move.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/elixir.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Restores the PP of all moves by 10."
+            }
+        ]
+    },
+    "devon-scope": {
+        "slug": "devon-scope",
+        "name": "Devon Scope",
+        "category": "gameplay",
+        "effect": "Reveals invisible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/devon-scope.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A device by DEVON that signals any unseeable POKéMON."
+            }
+        ]
+    },
+    "red-shard": {
+        "slug": "red-shard",
+        "name": "Red Shard",
+        "category": "loot",
+        "effect": "Can be traded to the Treasure Hunter.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/red-shard.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A shard from an ancient item. Can be sold cheaply."
+            }
+        ]
+    },
+    "blue-shard": {
+        "slug": "blue-shard",
+        "name": "Blue Shard",
+        "category": "loot",
+        "effect": "Can be traded to the Treasure Hunter.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/blue-shard.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A shard from an ancient item. Can be sold cheaply."
+            }
+        ]
+    },
+    "yellow-shard": {
+        "slug": "yellow-shard",
+        "name": "Yellow Shard",
+        "category": "loot",
+        "effect": "Can be traded to the Treasure Hunter.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/yellow-shard.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A shard from an ancient item. Can be sold cheaply."
+            }
+        ]
+    },
+    "green-shard": {
+        "slug": "green-shard",
+        "name": "Green Shard",
+        "category": "loot",
+        "effect": "Can be traded to the Treasure Hunter.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/green-shard.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A shard from an ancient item. Can be sold cheaply."
+            }
+        ]
+    },
+    "letter": {
+        "slug": "letter",
+        "name": "Letter",
+        "category": "plot-advancement",
+        "effect": "To be delivered to Steven.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/letter.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A letter to STEVEN from the PRESIDENT of the DEVON CORP."
+            }
+        ]
+    },
+    "attract": {
+        "slug": "attract",
+        "name": "Attract",
+        "category": "all-machines",
+        "effect": "Teaches Attract to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tm-normal.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Attract to a compatible Pokémon."
+            }
+        ]
+    },
+    "earthquake": {
+        "slug": "earthquake",
+        "name": "Earthquake",
+        "category": "all-machines",
+        "effect": "Teaches Earthquake to a compatible Pokémon.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tm-ground.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Teaches Earthquake to a compatible Pokémon."
+            }
+        ]
+    },
+    "devon-goods": {
+        "slug": "devon-goods",
+        "name": "Devon Goods",
+        "category": "plot-advancement",
+        "effect": "To be returned to the Devon employee.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/devon-goods.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A package that contains DEVON's machine parts."
+            }
+        ]
+    },
+    "shoal-salt": {
+        "slug": "shoal-salt",
+        "name": "Shoal Salt",
+        "category": "loot",
+        "effect": "Four of them and four Shoal Shells make a Shell Bell.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/shoal-salt.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Salt obtained from deep inside the SHOAL CAVE."
+            }
+        ]
+    },
+    "shoal-shell": {
+        "slug": "shoal-shell",
+        "name": "Shoal Shell",
+        "category": "loot",
+        "effect": "Four of them and four Shoal Salts make a Shell Bell.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/shoal-shell.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A seashell found deep inside the SHOAL CAVE."
+            }
+        ]
+    },
+    "pokeblock-case": {
+        "slug": "pokeblock-case",
+        "name": "Pokéblock Case",
+        "category": "gameplay",
+        "effect": "Holds Pokéblocks.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/pokeblock-case.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A case for holding Pokéblocks made with a BERRY BLENDER."
+            }
+        ]
+    },
+    "pp-max": {
+        "slug": "pp-max",
+        "name": "PP Max",
+        "category": "medicine",
+        "effect": "Raises the maximum PP of a move to its limit.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/pp-max.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Raises the PP of a move to its maximum points."
             }
         ]
     }

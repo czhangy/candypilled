@@ -1,6 +1,7 @@
 import {
     abandonedShip1f,
     abandonedShipB1f,
+    abandonedShipCaptainsOffice,
     abandonedShipDeck,
     abandonedShipHiddenFloor,
 } from '@/lib/data/ruby-sapphire/maps';
@@ -47,6 +48,14 @@ const ABANDONED_SHIP: Location = {
                     y: 44.64,
                 },
                 {
+                    height: 32,
+                    location: 'Abandoned Ship',
+                    subarea: "Captain's Office",
+                    width: 32,
+                    x: 54.35,
+                    y: 25.6,
+                },
+                {
                     direction: 'down',
                     height: 20,
                     location: 'Route 108',
@@ -60,6 +69,16 @@ const ABANDONED_SHIP: Location = {
             name: '1F',
             map: abandonedShip1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 16.67, y: 57.63 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'harbor-mail',
+                    x: 50,
+                    y: 61.02,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'tuber-m-charlie',
@@ -112,6 +131,23 @@ const ABANDONED_SHIP: Location = {
             name: 'B1F',
             map: abandonedShipB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'dive-ball', x: 50, y: 51.85 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ice-beam',
+                    x: 83.33,
+                    y: 55.56,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 24.07,
+                    y: 98.15,
+                },
+            ],
             encountersKey: 'abandoned-ship',
             methodSplits: SHIP_METHOD_SPLITS,
             battles: [
@@ -152,6 +188,58 @@ const ABANDONED_SHIP: Location = {
             name: 'Hidden Floor',
             map: abandonedShipHiddenFloor,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'luxury-ball',
+                    x: 94.32,
+                    y: 60.38,
+                },
+                { count: 1, hidden: false, slug: 'scanner', x: 37.5, y: 83.02 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rain-dance',
+                    x: 12.5,
+                    y: 86.79,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'water-stone',
+                    x: 71.59,
+                    y: 86.79,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'room-1-key',
+                    x: 96.59,
+                    y: 83.02,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'room-2-key',
+                    x: 46.59,
+                    y: 64.15,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'room-4-key',
+                    x: 3.41,
+                    y: 90.57,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'room-6-key',
+                    x: 3.41,
+                    y: 52.83,
+                },
+            ],
             encountersKey: 'abandoned-ship',
             methodSplits: HIDDEN_FLOOR_METHOD_SPLITS,
             transitions: [
@@ -162,6 +250,30 @@ const ABANDONED_SHIP: Location = {
                     width: 32,
                     x: 37.5,
                     y: 37.74,
+                },
+            ],
+        },
+        {
+            name: "Captain's Office",
+            map: abandonedShipCaptainsOffice,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'storage-key',
+                    x: 5.56,
+                    y: 92.86,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Abandoned Ship',
+                    subarea: 'Deck',
+                    width: 32,
+                    x: 88.89,
+                    y: 92.86,
                 },
             ],
         },

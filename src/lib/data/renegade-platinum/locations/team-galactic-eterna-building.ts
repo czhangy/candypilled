@@ -4,7 +4,7 @@ import {
     teamGalacticEternaBuilding3f,
     teamGalacticEternaBuilding4f,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
@@ -65,15 +65,6 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '2F',
             map: teamGalacticEternaBuilding2f,
             mapAnchor: MapAnchor.Center,
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In left room',
-                    slug: 'thunder-wave',
-                },
-            ],
             battles: [
                 {
                     battleKey:
@@ -127,15 +118,6 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '3F',
             map: teamGalacticEternaBuilding3f,
             mapAnchor: MapAnchor.Center,
-            items: [
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'In second room',
-                    slug: 'wise-glasses',
-                },
-            ],
             battles: [
                 {
                     battleKey:
@@ -189,29 +171,6 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             map: teamGalacticEternaBuilding4f,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'team-galactic-eterna-building-4f',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In middle room',
-                    slug: 'light-screen',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In middle room',
-                    slug: 'reflect',
-                },
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Right side of the room',
-                    slug: 'secret-key',
-                },
-            ],
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Fantina' }],
             battles: [
                 {

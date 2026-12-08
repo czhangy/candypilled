@@ -6,6 +6,10 @@ const PACIFIDLOG_TOWN: Location = {
     name: 'Pacifidlog Town',
     map: pacifidlogTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'return', x: 13.75, y: 56.25 },
+        { count: 1, hidden: false, slug: 'frustration', x: 21.25, y: 56.25 },
+    ],
     encountersKey: 'pacifidlog-town',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

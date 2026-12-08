@@ -23,6 +23,30 @@ const METEOR_FALLS: Location = {
             name: '1F',
             map: meteorFalls1f,
             mapAnchor: MapAnchor.Top,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'iron-tail',
+                    x: 8.33,
+                    y: 10.71,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'moon-stone',
+                    x: 8.33,
+                    y: 34.52,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-heal',
+                    x: 91.67,
+                    y: 13.1,
+                },
+                { count: 1, hidden: false, slug: 'pp-up', x: 88.33, y: 77.38 },
+            ],
             encountersKey: 'meteor-falls-area',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Flannery' },
@@ -188,6 +212,15 @@ const METEOR_FALLS: Location = {
             name: 'B1F Back',
             map: meteorFallsB1fBack,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-claw',
+                    x: 50,
+                    y: 19.44,
+                },
+            ],
             encountersKey: 'meteor-falls-backsmall-room',
             methodSplits: STEVEN_METHOD_SPLITS,
             transitions: [

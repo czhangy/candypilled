@@ -1,11 +1,14 @@
 import Tooltip from '@/components/common/Tooltip/Tooltip';
+import ItemTag from '@/components/run/SplitLocation/LocationMap/ItemTag/ItemTag';
 import CrownIcon from '@/lib/icons/CrownIcon';
 import DoubleExclamationMarkIcon from '@/lib/icons/DoubleExclamationMarkIcon';
 import ExclamationMarkIcon from '@/lib/icons/ExclamationMarkIcon';
 import SkullIcon from '@/lib/icons/SkullIcon';
+import { SPRITE_MARKER_SIZE_BY_GENERATION } from '@/lib/static/constants';
 import { BattleMetadata } from '@/lib/static/enums';
-import { Battle, Game } from '@/lib/static/types';
+import { Battle, BattleRewardItem, Game } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
+import ItemHelpers from '@/lib/utils/ItemHelpers';
 import NotesHelpers from '@/lib/utils/NotesHelpers';
 import PersonalBestHelpers from '@/lib/utils/PersonalBestHelpers';
 import styles from './TrainerMarker.module.scss';
@@ -16,6 +19,7 @@ type TrainerMarkerProps = {
     mapHeight: number;
     mapWidth: number;
     onClick: (trainer: Battle) => void;
+    rewardItems: BattleRewardItem[];
     trainer: Battle;
 };
 
@@ -25,29 +29,14 @@ const TrainerMarker: React.FC<TrainerMarkerProps> = ({
     mapHeight,
     mapWidth,
     onClick,
+    rewardItems,
     trainer,
 }) => {
-    // -------------------------------------------------------------------------
-    // CONSTANTS
-    // -------------------------------------------------------------------------
-
-    // Default marker box per generation, since sprite art scale differs by
-    // generation. Gen 5 has no games onboarded yet, so it defaults to Gen
-    // 4's size until a Gen 5 game's own sprites say otherwise.
-    const DEFAULT_MARKER_SIZE_BY_GENERATION: Record<
-        number,
-        { width: number; height: number }
-    > = {
-        3: { width: 19, height: 25 },
-        4: { width: 19, height: 28 },
-        5: { width: 19, height: 28 },
-    };
-
     // -------------------------------------------------------------------------
     // RENDERING
     // -------------------------------------------------------------------------
 
-    const defaultSize = DEFAULT_MARKER_SIZE_BY_GENERATION[game.generation];
+    const defaultSize = SPRITE_MARKER_SIZE_BY_GENERATION[game.generation];
     const width = ((trainer.customWidth ?? defaultSize.width) / mapWidth) * 100;
     const height =
         ((trainer.customHeight ?? defaultSize.height) / mapHeight) * 100;
@@ -118,6 +107,24 @@ const TrainerMarker: React.FC<TrainerMarkerProps> = ({
             {!isPersonalBest && !isBoss && isMiniboss && (
                 <span className={styles['trainer-marker__annotation']}>
                     <ExclamationMarkIcon />
+                </span>
+            )}
+            {rewardItems.length > 0 && (
+                <span className={styles['trainer-marker__rewards']}>
+                    {rewardItems.map((item) => (
+                        <ItemTag
+                            className={styles['trainer-marker__reward']}
+                            game={game}
+                            key={item.slug}
+                            slug={item.slug}
+                            text={ItemHelpers.getPickupLabel(
+                                game.dataSource,
+                                item.slug,
+                                item.count,
+                                game.generation
+                            )}
+                        />
+                    ))}
                 </span>
             )}
             {wipeCount > 0 && (

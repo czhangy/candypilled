@@ -1,7 +1,9 @@
 import {
     slateportCity,
-    slateportCityOceanicMuseumAqua,
-    slateportCityOceanicMuseumMagma,
+    slateportCityOceanicMuseum1fAqua,
+    slateportCityOceanicMuseum1fMagma,
+    slateportCityOceanicMuseum2fAqua,
+    slateportCityOceanicMuseum2fMagma,
 } from '@/lib/data/ruby-sapphire/maps';
 import { GEN_3_TRUE_DOUBLE_HEIGHT } from '@/lib/static/constants';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
@@ -14,6 +16,43 @@ const SLATEPORT_CITY: Location = {
             name: 'City',
             map: slateportCity,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-tooth',
+                    x: 69.38,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-scale',
+                    x: 73.12,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pokeblock-case',
+                    x: 24.38,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'torment',
+                    x: 28.12,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'soothe-bell',
+                    x: 11.25,
+                    y: 44.17,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -62,7 +101,7 @@ const SLATEPORT_CITY: Location = {
                 {
                     height: 32,
                     location: 'Slateport City',
-                    subarea: 'Oceanic Museum',
+                    subarea: 'Oceanic Museum 1F',
                     width: 32,
                     x: 77.5,
                     y: 43.75,
@@ -95,10 +134,37 @@ const SLATEPORT_CITY: Location = {
             ],
         },
         {
-            name: 'Oceanic Museum',
+            name: 'Oceanic Museum 1F',
             map: {
-                Ruby: slateportCityOceanicMuseumMagma,
-                Sapphire: slateportCityOceanicMuseumAqua,
+                Ruby: slateportCityOceanicMuseum1fMagma,
+                Sapphire: slateportCityOceanicMuseum1fAqua,
+            },
+            mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, npc: true, slug: 'thief', x: 47.5, y: 48.26 }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Slateport City',
+                    subarea: 'City',
+                    width: 32,
+                    x: 50,
+                    y: 94.44,
+                },
+                {
+                    height: 32,
+                    location: 'Slateport City',
+                    subarea: 'Oceanic Museum 2F',
+                    width: 32,
+                    x: 32.5,
+                    y: 14.58,
+                },
+            ],
+        },
+        {
+            name: 'Oceanic Museum 2F',
+            map: {
+                Ruby: slateportCityOceanicMuseum2fMagma,
+                Sapphire: slateportCityOceanicMuseum2fAqua,
             },
             mapAnchor: MapAnchor.Center,
             battles: [
@@ -121,7 +187,7 @@ const SLATEPORT_CITY: Location = {
                 {
                     height: 32,
                     location: 'Slateport City',
-                    subarea: 'City',
+                    subarea: 'Oceanic Museum 1F',
                     width: 32,
                     x: 32.5,
                     y: 14.58,

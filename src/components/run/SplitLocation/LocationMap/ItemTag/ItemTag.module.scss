@@ -1,0 +1,17 @@
+@use '@/styles/constants' as *;
+
+// An item sprite in a small ringed disc, hung off another marker's corner.
+.item-tag {
+    background: $background;
+    border: 1.5px solid var(--accent-color);
+    border-radius: 50%;
+    box-shadow: $marker-ring;
+    height: 1.1rem;
+    justify-content: center;
+    width: 1.1rem;
+
+    img {
+        height: 100%;
+        width: 100%;
+    }
+}

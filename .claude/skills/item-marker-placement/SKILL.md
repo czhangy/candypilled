@@ -1,0 +1,100 @@
+---
+name: item-marker-placement
+description: Mark a game's obtainable items on its location maps (ground and hidden items, plants, NPC gifts, battle rewards) from the game's own data. Use when onboarding a game's items, backfilling or redoing a game's items, or adding or moving any item marker.
+---
+
+# Item markers
+
+Every item the player can get for free is a marker on a map. This skill is the whole process: what to mark, which kind it is, where it goes, and how to check it.
+
+Items live in `items: LocationItem[]` on a `Location` (when it has one map) or on each `Subarea` (`src/lib/static/types.ts`). They are data only; never change a component for a game. They carry no split.
+
+## Data model
+
+| Kind               | Shape                              | Shows as                                | Use for                                 |
+| ------------------ | ---------------------------------- | --------------------------------------- | --------------------------------------- |
+| `FieldItem`        | `{ count, hidden, slug, x, y }`    | A round chip (dashed when `hidden`)     | An item picked up from the map          |
+| `NpcItem`          | `{ count, npc: true, slug, x, y }` | A box over the NPC with an item tag     | An item an NPC hands over               |
+| `BattleRewardItem` | `{ battleKey, count, slug }`       | An item tag on that battle's own marker | An item awarded for winning that battle |
+
+- `x`/`y` are the marker's **center** as a percentage of the image, rounded from exact pixels to two decimals.
+- `count` is how many the player receives at once.
+- `hidden` is `true` only for an item with nothing drawn on the map (found with a detector item or by facing the spot).
+- `game` restricts a marker to one version of a variant group, and `gender` to one player gender. Set them only when the item, spot or battle truly differs; otherwise keep one marker. Add the field to a kind that lacks it only when the game needs it.
+- NPC items with the same `x`/`y` share one box with stacked tags.
+- A reward's battle must be placed in the same location or subarea. Its tag only shows while the battle's marker does, so a split view that hides the battle hides the item: tell the user when that happens.
+
+## What to mark
+
+| Source in the game's data                      | Marker                                                                           |
+| ---------------------------------------------- | -------------------------------------------------------------------------------- |
+| Visible item pickups (map objects)             | `FieldItem`, `hidden: false`                                                     |
+| Hidden items (background or signpost events)   | `FieldItem`, `hidden: true`                                                      |
+| Plants the player harvests (berry trees, etc.) | One `FieldItem` per plant stocked at a new game, `count` = its unwatered minimum |
+| One-time NPC gifts                             | `NpcItem`                                                                        |
+| Items given for winning a battle               | `BattleRewardItem`                                                               |
+
+Gifts are scripted, so search both each map's own scripts and the shared script files that several maps call.
+
+**Leave out**, unless the user says otherwise:
+
+- Daily, random or repeatable gifts, including NPCs who hand out a new plant item each day.
+- Empty planting plots.
+- Contest, minigame and record-breaking prizes.
+- Decorations and cosmetics.
+- Anything bought or exchanged (shops and tutors are their own data).
+- Fake pickups that are really Pokémon.
+
+Ask about anything that fits neither list, and about an item that only appears after later progress in a spot that cannot show that condition. Tell the user what you skipped.
+
+## Where it goes
+
+Positions come from the game's event data (the tile of the object, event or NPC), never from a guess on the image.
+
+- **Ground, hidden and plant items:** the center of the tile.
+- **NPC items:** positioned exactly like a battle marker (the formulas in the `battle-marker-placement` skill).
+- **Image origin and awkward maps** (cropped interiors, stitched rooms, tilted cameras, elevation): follow `battle-marker-placement`.
+- **An interior with no map** (a house, a shop): a `FieldItem` with `hidden: false` on that building's door, whatever kind it would otherwise be. Two items behind one door sit side by side, 12 px either side of its center.
+- **An unmapped part of a place that is already mapped** (a missing floor or room of a modeled building or cave): don't use a door. Ask the user for that map and add it as a subarea.
+- **An item goes on the area whose image shows its spot.** When one source map is cut into several subareas, check which image holds the tile. When one area has several images (before and after an event, high and low water, per version or gender), put the item on each state it can be collected in, and ask when that isn't clear.
+
+A script that finds the tile's surroundings in the app's image (render the game's own map layout, then pixel-match) saves time on large or cropped maps. Treat its answer as a candidate: repeating terrain (water, tiled floors) matches the wrong spot or lands a tile off, and weather or lighting tints defeat it. Confirm with tile arithmetic and a zoomed crop.
+
+## Maps that don't show an item
+
+Captures often lack a pickup already collected, a plant not yet grown or an NPC who has left.
+
+- Keep the correct kind and position anyway. Never turn an undrawn NPC into a ground chip.
+- List every undrawn NPC, pickup and plant for the user so they can recapture the map.
+- A recapture must come from the same game, not a sister version that draws the place differently.
+- When a recaptured image changes size or crop, every `x`/`y` on it is stale: recompute its items, battles and transitions, and check them on the image.
+- Add new captures with the `wire-location` skill's stitch step.
+
+## New items
+
+Every slug needs all three, added by hand:
+
+1. The slug in `ItemSlug` (`types.ts`).
+2. An entry in `src/lib/data/raw/items.json`, shaped like its neighbours. `introducedInGeneration` and `valuesByGeneration` must cover the game's generation. The `category` decides whether it is listed in the Items tab (`ItemHelpers.HIDDEN_CATEGORIES`).
+3. A 30×30 sprite at `public/items/<slug>.png`, made from the game's own item icons. Tell the user about any you can't source.
+
+**TMs and HMs** use the move's slug. Their sprite path decides both the disc color and the "TM" or "HM" label, so check each machine against this game: which moves are TMs and which are HMs, and each move's type, differ between games. `items.json` is shared and vanilla. A difference between generations goes in `valuesByGeneration[].sprite`; a hack's difference goes in its own `items.ts` overrides, wired into its data source.
+
+## Source data
+
+Use the game's own data, never memory or another game.
+
+- **Decomp:** the map event files (objects and background events), map and shared scripts, the item pickup table and the new-game script that stocks plants.
+- **No decomp, or a hack:** the hack's own map data or documentation. The base game's items don't apply to a hack. Ask the user for whatever the source doesn't give, including positions and subareas.
+- **Variant group:** check every version's data before sharing a marker, and don't miss version-exclusive locations, which aren't in the shared `locations.ts`.
+
+## Workflow
+
+1. Work in `locations.ts` order, in batches of the size the user sets. Battles must already be placed, so rewards have a marker to attach to.
+2. Per location: list every item source from the game data, decide the kind or skip it, place it, and add any new item.
+3. After a batch: run `npx prettier --write` and `npx eslint` on the changed files, then `npm run check:data` and `npx tsc --noEmit`. Render the markers over each map and look at them.
+4. Report skips, undrawn sprites, missing maps and guesses plainly, then wait for the user to check the batch in the app. Never start a dev server.
+
+## Completeness audit
+
+Before calling a game finished, list every pickup, hidden item, stocked plant and gift script in the game's data, including every version of a variant group, and diff it against the app's items. Every gap must be a deliberate skip or a map the app doesn't have. Name both to the user.

@@ -40,6 +40,7 @@ const ROUTE_125: Location = {
             direction: 'down',
             height: 20,
             location: 'Mossdeep City',
+            subarea: 'City',
             width: 1280,
             x: 50,
             y: 101.56,
