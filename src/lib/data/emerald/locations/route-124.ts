@@ -7,6 +7,15 @@ const ROUTE_124: Location = {
     name: 'Route 124',
     map: route124,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'red-shard', x: 35.62, y: 15.62 },
+        { count: 1, hidden: false, slug: 'blue-shard', x: 39.38, y: 66.88 },
+        { count: 1, hidden: false, slug: 'yellow-shard', x: 73.12, y: 14.37 },
+        { count: 1, hidden: false, slug: 'fire-stone', x: 87.19, y: 59.69 },
+        { count: 1, hidden: false, slug: 'thunder-stone', x: 89.06, y: 59.69 },
+        { count: 1, hidden: false, slug: 'water-stone', x: 87.19, y: 61.56 },
+        { count: 1, hidden: false, slug: 'leaf-stone', x: 89.06, y: 61.56 },
+    ],
     encountersKey: 'hoenn-route-124-area',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

@@ -7,6 +7,7 @@ const ROUTE_125: Location = {
     name: 'Route 125',
     map: route125,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ count: 1, hidden: false, slug: 'big-pearl', x: 58.13, y: 43.75 }],
     encountersKey: 'hoenn-route-125',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

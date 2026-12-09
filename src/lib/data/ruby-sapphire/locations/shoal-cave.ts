@@ -119,8 +119,8 @@ const SHOAL_CAVE: Location = {
             map: shoalCaveEntranceRoomLow,
             mapAnchor: MapAnchor.Center,
             items: [
-                { count: 1, npc: true, slug: 'shell-bell', x: 52.86, y: 43.84 },
                 { count: 1, hidden: false, slug: 'big-pearl', x: 87.14, y: 10 },
+                { count: 1, npc: true, slug: 'shell-bell', x: 52.86, y: 43.84 },
             ],
             encountersKey: 'shoal-cave-low-tide',
             methodSplits: CAVE_WINONA,

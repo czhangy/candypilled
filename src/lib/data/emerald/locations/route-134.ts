@@ -6,6 +6,10 @@ const ROUTE_134: Location = {
     name: 'Route 134',
     map: route134,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 1, hidden: false, slug: 'carbos', x: 63.12, y: 43.75 },
+        { count: 1, hidden: false, slug: 'star-piece', x: 28.12, y: 68.75 },
+    ],
     encountersKey: 'hoenn-route-134',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

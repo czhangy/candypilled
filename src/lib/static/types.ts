@@ -643,7 +643,7 @@ export type ShopItem = {
     slug: ItemSlug;
 };
 
-export type ShopCurrency = 'coins' | 'money';
+export type ShopCurrency = 'ash' | 'coins' | 'money' | 'powder';
 
 export type Shop = {
     currency: ShopCurrency;
@@ -3016,6 +3016,13 @@ export type AbilitySlug =
 
 // Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
 export type ItemSlug =
+    | 'powder-jar'
+    | 'magma-emblem'
+    | 'blue-flute'
+    | 'yellow-flute'
+    | 'red-flute'
+    | 'white-flute'
+    | 'black-flute'
     | 'pp-max'
     | 'devon-goods'
     | 'shoal-salt'

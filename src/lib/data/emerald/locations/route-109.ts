@@ -14,6 +14,33 @@ const ROUTE_109: Location = {
             name: 'Beach',
             map: route109Beach,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'potion', x: 63.75, y: 24.07 },
+                { count: 1, hidden: true, slug: 'revive', x: 41.25, y: 87.04 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 83.75,
+                    y: 20.37,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'great-ball',
+                    x: 23.75,
+                    y: 38.89,
+                },
+                { count: 1, hidden: true, slug: 'ether', x: 71.25, y: 75.93 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 33.75,
+                    y: 61.11,
+                },
+                { count: 1, npc: true, slug: 'soft-sand', x: 63.75, y: 67.94 },
+            ],
             encountersKey: 'hoenn-route-109',
             methodSplits: [
                 { method: EncounterMethod.GoodRod, split: 'Winona' },
@@ -93,6 +120,9 @@ const ROUTE_109: Location = {
             name: 'Seashore House',
             map: route109SeashoreHouse,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 6, npc: true, slug: 'soda-pop', x: 43.33, y: 23.44 },
+            ],
             battles: [
                 {
                     battleKey: 'tuber-m-simon',
@@ -125,6 +155,16 @@ const ROUTE_109: Location = {
             name: 'Ocean',
             map: route109Ocean,
             mapAnchor: MapAnchor.Left,
+            items: [
+                { count: 1, hidden: false, slug: 'pp-up', x: 68.75, y: 54.17 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 21.25,
+                    y: 43.06,
+                },
+            ],
             encountersKey: 'hoenn-route-109',
             methodSplits: [
                 { method: EncounterMethod.GoodRod, split: 'Winona' },

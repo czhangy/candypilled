@@ -20,20 +20,6 @@ const SLATEPORT_CITY: Location = {
                 {
                     count: 1,
                     hidden: false,
-                    slug: 'deep-sea-tooth',
-                    x: 69.38,
-                    y: 20.83,
-                },
-                {
-                    count: 1,
-                    hidden: false,
-                    slug: 'deep-sea-scale',
-                    x: 73.12,
-                    y: 20.83,
-                },
-                {
-                    count: 1,
-                    hidden: false,
                     slug: 'pokeblock-case',
                     x: 24.38,
                     y: 20.83,
@@ -51,6 +37,20 @@ const SLATEPORT_CITY: Location = {
                     slug: 'soothe-bell',
                     x: 11.25,
                     y: 44.17,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-tooth',
+                    x: 69.38,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-scale',
+                    x: 73.12,
+                    y: 20.83,
                 },
             ],
             shops: [

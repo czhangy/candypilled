@@ -9,6 +9,9 @@ const SOOTOPOLIS_GYM: Location = {
             name: '1F',
             map: sootopolisGym1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { battleKey: 'leader-juan', count: 1, slug: 'water-pulse' },
+            ],
             battles: [
                 {
                     battleKey: 'leader-juan',

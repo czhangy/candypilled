@@ -12,6 +12,15 @@ const MT_CHIMNEY: Location = {
             name: 'Pre-Lavaridge',
             map: mtChimneyPreLavaridge,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'meteorite',
+                    x: 36.25,
+                    y: 13.83,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-f-mt-chimney',
@@ -57,6 +66,15 @@ const MT_CHIMNEY: Location = {
             name: 'Post-Lavaridge',
             map: mtChimneyPostLavaridge,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'meteorite',
+                    x: 36.25,
+                    y: 13.83,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'beauty-shirley',

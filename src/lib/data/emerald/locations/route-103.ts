@@ -61,6 +61,37 @@ const ROUTE_103: Location = {
             name: 'East',
             map: { male: route103EastMay, female: route103EastBrendan },
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'cheri-berry',
+                    x: 60.19,
+                    y: 25,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'leppa-berry',
+                    x: 62.04,
+                    y: 25,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'cheri-berry',
+                    x: 63.89,
+                    y: 25,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'guard-spec',
+                    x: 45.37,
+                    y: 25,
+                },
+                { count: 1, hidden: false, slug: 'pp-up', x: 71.3, y: 34.09 },
+            ],
             encountersKey: 'hoenn-route-103',
             methodSplits: [
                 { method: EncounterMethod.GoodRod, split: 'Winona' },

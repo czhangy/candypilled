@@ -8983,5 +8983,130 @@
                 "description": "Raises the PP of a move to its maximum points."
             }
         ]
+    },
+    "blue-flute": {
+        "slug": "blue-flute",
+        "name": "Blue Flute",
+        "category": "status-cures",
+        "effect": "Cures sleep.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/blue-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A glass flute that awakens sleeping POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A blue flute made from blown glass. Its melody awakens a single Pokémon from sleep."
+            }
+        ]
+    },
+    "yellow-flute": {
+        "slug": "yellow-flute",
+        "name": "Yellow Flute",
+        "category": "status-cures",
+        "effect": "Cures confusion.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/yellow-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A glass flute that snaps POKéMON out of confusion."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A yellow flute made from blown glass. Its melody snaps a single Pokémon out of confusion."
+            }
+        ]
+    },
+    "red-flute": {
+        "slug": "red-flute",
+        "name": "Red Flute",
+        "category": "status-cures",
+        "effect": "Cures attraction.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/red-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A glass flute that snaps POKéMON out of attraction."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A red flute made from blown glass. Its melody snaps a single Pokémon out of infatuation."
+            }
+        ]
+    },
+    "white-flute": {
+        "slug": "white-flute",
+        "name": "White Flute",
+        "category": "gameplay",
+        "effect": "Doubles the wild Pokémon encounter rate.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/white-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A glass flute that lures wild POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A white flute made from blown glass. Its melody makes wild Pokémon more likely to appear."
+            }
+        ]
+    },
+    "black-flute": {
+        "slug": "black-flute",
+        "name": "Black Flute",
+        "category": "gameplay",
+        "effect": "Halves the wild Pokémon encounter rate.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/black-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A glass flute that keeps away wild POKéMON."
+            },
+            {
+                "fromGeneration": 4,
+                "description": "A black flute made from blown glass. Its melody makes wild Pokémon less likely to appear."
+            }
+        ]
+    },
+    "magma-emblem": {
+        "slug": "magma-emblem",
+        "name": "Magma Emblem",
+        "category": "plot-advancement",
+        "effect": "Opens the way into the Magma Hideout.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/magma-emblem.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A medal-like item in the same shape as TEAM MAGMA's mark."
+            }
+        ]
+    },
+    "powder-jar": {
+        "slug": "powder-jar",
+        "name": "Powder Jar",
+        "category": "gameplay",
+        "effect": "Holds the Berry Powder made by crushing Berries.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/powder-jar.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Stores BERRY POWDER made using a BERRY CRUSHER."
+            }
+        ]
     }
 }

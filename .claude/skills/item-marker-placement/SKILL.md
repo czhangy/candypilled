@@ -5,7 +5,7 @@ description: Mark a game's obtainable items on its location maps (ground and hid
 
 # Item markers
 
-Every item the player can get for free is a marker on a map. This skill is the whole process: what to mark, which kind it is, where it goes, and how to check it.
+Every item the player can get without paying a currency is a marker on a map. This skill is the whole process: what to mark, which kind it is, where it goes, and how to check it.
 
 Items live in `items: LocationItem[]` on a `Location` (when it has one map) or on each `Subarea` (`src/lib/static/types.ts`). They are data only; never change a component for a game. They carry no split.
 
@@ -38,14 +38,22 @@ Gifts are scripted, so search both each map's own scripts and the shared script 
 
 **Leave out**, unless the user says otherwise:
 
-- Daily, random or repeatable gifts, including NPCs who hand out a new plant item each day.
+- Daily, random or repeatable free gifts, including NPCs who hand out a new plant item each day.
 - Empty planting plots.
 - Contest, minigame and record-breaking prizes.
 - Decorations and cosmetics.
-- Anything bought or exchanged (shops and tutors are their own data).
+- Anything bought with a currency. That is shop data (see below).
 - Fake pickups that are really Pokémon.
 
 Ask about anything that fits neither list, and about an item that only appears after later progress in a spot that cannot show that condition. Tell the user what you skipped.
+
+## Shops and trades
+
+What the player pays with decides where it goes.
+
+- **A currency** (money, coins, or a gathered resource that the game counts like one): `{ currency, items: [{ cost, slug }], name }` in `shops` on that `Location` or `Subarea`, never a marker. Add the unit to `ShopCurrency` if it is new.
+- **Other items:** a marker like any gift, one for every item on offer, even when only one can be picked or it repeats.
+- A free gift from a shop NPC (such as the container that holds a resource) is still a marker.
 
 ## Where it goes
 
@@ -54,7 +62,7 @@ Positions come from the game's event data (the tile of the object, event or NPC)
 - **Ground, hidden and plant items:** the center of the tile.
 - **NPC items:** positioned exactly like a battle marker (the formulas in the `battle-marker-placement` skill).
 - **Image origin and awkward maps** (cropped interiors, stitched rooms, tilted cameras, elevation): follow `battle-marker-placement`.
-- **An interior with no map** (a house, a shop): a `FieldItem` with `hidden: false` on that building's door, whatever kind it would otherwise be. Two items behind one door sit side by side, 12 px either side of its center.
+- **An interior with no map** (a house, a shop): a `FieldItem` with `hidden: false` on that building's door, whatever kind it would otherwise be. Several items behind one door form a compact block, 24 px apart (two side by side, more wrapped into rows), with the whole block centered on the door both across and down.
 - **An unmapped part of a place that is already mapped** (a missing floor or room of a modeled building or cave): don't use a door. Ask the user for that map and add it as a subarea.
 - **An item goes on the area whose image shows its spot.** When one source map is cut into several subareas, check which image holds the tile. When one area has several images (before and after an event, high and low water, per version or gender), put the item on each state it can be collected in, and ask when that isn't clear.
 

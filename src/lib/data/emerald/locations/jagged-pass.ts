@@ -6,6 +6,11 @@ const JAGGED_PASS: Location = {
     name: 'Jagged Pass',
     map: jaggedPass,
     mapAnchor: MapAnchor.Top,
+    items: [
+        { count: 1, hidden: false, slug: 'burn-heal', x: 78.33, y: 53.26 },
+        { count: 1, hidden: true, slug: 'full-heal', x: 28.33, y: 22.83 },
+        { count: 1, hidden: true, slug: 'great-ball', x: 25, y: 64.13 },
+    ],
     encountersKey: 'jagged-pass',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Flannery' }],
     battles: [

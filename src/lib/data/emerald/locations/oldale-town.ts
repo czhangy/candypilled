@@ -6,6 +6,7 @@ const OLDALE_TOWN: Location = {
     name: 'Oldale Town',
     map: oldaleTown,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, npc: true, slug: 'potion', x: 67.5, y: 36.72 }],
     shops: [
         {
             currency: 'money',

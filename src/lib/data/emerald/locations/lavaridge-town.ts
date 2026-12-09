@@ -1,11 +1,19 @@
-import { lavaridgeTown } from '@/lib/data/emerald/maps';
+import {
+    lavaridgeTownBrendan,
+    lavaridgeTownMay,
+} from '@/lib/data/emerald/maps';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const LAVARIDGE_TOWN: Location = {
     name: 'Lavaridge Town',
-    map: lavaridgeTown,
+    map: { male: lavaridgeTownMay, female: lavaridgeTownBrendan },
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'ice-heal', x: 22.5, y: 27.5 },
+        { count: 1, hidden: false, slug: 'charcoal', x: 62.5, y: 77.5 },
+        { count: 1, npc: true, slug: 'go-goggles', x: 32.5, y: 81.72 },
+    ],
     shops: [
         {
             currency: 'money',

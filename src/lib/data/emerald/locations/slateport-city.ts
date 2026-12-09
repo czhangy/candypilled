@@ -1,6 +1,7 @@
 import {
     slateportCity,
-    slateportCityOceanicMuseum,
+    slateportCityOceanicMuseum1f,
+    slateportCityOceanicMuseum2f,
 } from '@/lib/data/emerald/maps';
 import { GEN_3_TRUE_DOUBLE_HEIGHT } from '@/lib/static/constants';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
@@ -13,6 +14,37 @@ const SLATEPORT_CITY: Location = {
             name: 'City',
             map: slateportCity,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'torment',
+                    x: 26.25,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'soothe-bell',
+                    x: 11.25,
+                    y: 44.17,
+                },
+                { count: 1, npc: true, slug: 'powder-jar', x: 28.75, y: 62.24 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-tooth',
+                    x: 69.38,
+                    y: 20.83,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'deep-sea-scale',
+                    x: 73.12,
+                    y: 20.83,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -49,6 +81,23 @@ const SLATEPORT_CITY: Location = {
                     ],
                     name: 'TM Shop',
                 },
+                {
+                    currency: 'powder',
+                    items: [
+                        { cost: 50, slug: 'energy-powder' },
+                        { cost: 80, slug: 'energy-root' },
+                        { cost: 50, slug: 'heal-powder' },
+                        { cost: 300, slug: 'revival-herb' },
+                        { cost: 1000, slug: 'protein' },
+                        { cost: 1000, slug: 'iron' },
+                        { cost: 1000, slug: 'carbos' },
+                        { cost: 1000, slug: 'calcium' },
+                        { cost: 1000, slug: 'zinc' },
+                        { cost: 1000, slug: 'hp-up' },
+                        { cost: 3000, slug: 'pp-up' },
+                    ],
+                    name: 'Berry Powder',
+                },
             ],
             tutorMoves: [
                 {
@@ -83,7 +132,7 @@ const SLATEPORT_CITY: Location = {
                 {
                     height: 32,
                     location: 'Slateport City',
-                    subarea: 'Oceanic Museum',
+                    subarea: 'Oceanic Museum 1F',
                     width: 32,
                     x: 77.5,
                     y: 43.75,
@@ -100,8 +149,32 @@ const SLATEPORT_CITY: Location = {
             ],
         },
         {
-            name: 'Oceanic Museum',
-            map: slateportCityOceanicMuseum,
+            name: 'Oceanic Museum 1F',
+            map: slateportCityOceanicMuseum1f,
+            mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, npc: true, slug: 'thief', x: 47.5, y: 48.26 }],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Slateport City',
+                    subarea: 'City',
+                    width: 32,
+                    x: 50,
+                    y: 94.44,
+                },
+                {
+                    height: 32,
+                    location: 'Slateport City',
+                    subarea: 'Oceanic Museum 2F',
+                    width: 32,
+                    x: 32.5,
+                    y: 14.58,
+                },
+            ],
+        },
+        {
+            name: 'Oceanic Museum 2F',
+            map: slateportCityOceanicMuseum2f,
             mapAnchor: MapAnchor.Center,
             battles: [
                 {
@@ -115,7 +188,7 @@ const SLATEPORT_CITY: Location = {
                 {
                     height: 32,
                     location: 'Slateport City',
-                    subarea: 'City',
+                    subarea: 'Oceanic Museum 1F',
                     width: 32,
                     x: 32.5,
                     y: 14.58,

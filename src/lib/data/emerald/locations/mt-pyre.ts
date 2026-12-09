@@ -21,6 +21,15 @@ const MT_PYRE: Location = {
             name: '1F',
             map: mtPyre1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'cleanse-tag',
+                    x: 97.73,
+                    y: 12.34,
+                },
+            ],
             encountersKey: 'mt-pyre-1f',
             methodSplits: GRASS_WINONA,
             transitions: [
@@ -53,6 +62,15 @@ const MT_PYRE: Location = {
             name: '2F',
             map: mtPyre2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ultra-ball',
+                    x: 3.85,
+                    y: 80.77,
+                },
+            ],
             encountersKey: 'mt-pyre-2f',
             methodSplits: GRASS_WINONA,
             battles: [
@@ -109,6 +127,15 @@ const MT_PYRE: Location = {
             name: '3F',
             map: mtPyre3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-repel',
+                    x: 3.85,
+                    y: 57.69,
+                },
+            ],
             encountersKey: 'mt-pyre-3f',
             methodSplits: GRASS_WINONA,
             battles: [
@@ -167,6 +194,15 @@ const MT_PYRE: Location = {
             name: '4F',
             map: mtPyre4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sea-incense',
+                    x: 26.92,
+                    y: 88.46,
+                },
+            ],
             encountersKey: 'mt-pyre-4f',
             methodSplits: GRASS_WINONA,
             battles: [
@@ -215,6 +251,15 @@ const MT_PYRE: Location = {
             name: '5F',
             map: mtPyre5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'lax-incense',
+                    x: 50,
+                    y: 88.46,
+                },
+            ],
             encountersKey: 'mt-pyre-5f',
             methodSplits: GRASS_WINONA,
             battles: [
@@ -263,6 +308,15 @@ const MT_PYRE: Location = {
             name: '6F',
             map: mtPyre6f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shadow-ball',
+                    x: 50,
+                    y: 73.08,
+                },
+            ],
             encountersKey: 'mt-pyre-6f',
             methodSplits: GRASS_WINONA,
             battles: [
@@ -300,6 +354,30 @@ const MT_PYRE: Location = {
             name: 'Exterior',
             map: mtPyreExterior,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-potion',
+                    x: 72.37,
+                    y: 30.39,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'skill-swap',
+                    x: 51.32,
+                    y: 79.41,
+                },
+                { count: 1, hidden: true, slug: 'ultra-ball', x: 25, y: 16.67 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-ether',
+                    x: 43.42,
+                    y: 44.12,
+                },
+            ],
             encountersKey: 'mt-pyre-outside',
             methodSplits: GRASS_WINONA,
             transitions: [
@@ -326,6 +404,11 @@ const MT_PYRE: Location = {
             name: 'Summit',
             map: mtPyreSummit,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                { count: 1, npc: true, slug: 'magma-emblem', x: 47, y: 14.44 },
+                { count: 1, hidden: true, slug: 'zinc', x: 19, y: 68.92 },
+                { count: 1, hidden: true, slug: 'rare-candy', x: 75, y: 20.27 },
+            ],
             encountersKey: 'mt-pyre-summit',
             methodSplits: GRASS_WINONA,
             battles: [

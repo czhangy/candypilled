@@ -6,6 +6,7 @@ const PETALBURG_GYM: Location = {
     name: 'Petalburg Gym',
     map: petalburgGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-norman', count: 1, slug: 'facade' }],
     battles: [
         {
             battleKey: 'cooltrainer-m-randall',

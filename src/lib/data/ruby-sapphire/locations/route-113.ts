@@ -7,6 +7,19 @@ const ROUTE_113: Location = {
     name: 'Route 113',
     map: route113,
     mapAnchor: MapAnchor.Right,
+    shops: [
+        {
+            currency: 'ash',
+            items: [
+                { cost: 250, slug: 'blue-flute' },
+                { cost: 500, slug: 'yellow-flute' },
+                { cost: 500, slug: 'red-flute' },
+                { cost: 1000, slug: 'white-flute' },
+                { cost: 1000, slug: 'black-flute' },
+            ],
+            name: 'Glass Workshop',
+        },
+    ],
     items: [
         { count: 1, hidden: false, slug: 'max-ether', x: 53.5, y: 37.5 },
         { count: 1, hidden: false, slug: 'super-repel', x: 78.5, y: 27.5 },
