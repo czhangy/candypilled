@@ -7,6 +7,13 @@ const FLOAROMA_MEADOW: Location = {
     name: 'Floaroma Meadow',
     map: floaromaMeadow,
     mapAnchor: MapAnchor.BottomLeft,
+    shops: [
+        {
+            currency: 'money',
+            items: [{ cost: 100, slug: 'honey' }],
+            name: 'Honey Man',
+        },
+    ],
     encountersKey: 'floaroma-meadow',
     methodSplits: [{ method: EncounterMethod.HoneyTree, split: 'Gardenia' }],
     battles: [

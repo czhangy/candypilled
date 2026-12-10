@@ -13,7 +13,6 @@ const ETERNA_CITY: Location = {
         { count: 1, hidden: true, slug: 'pp-up', x: 92.97, y: 8.59 },
         { count: 1, npc: true, slug: 'cut', x: 36.77, y: 17.29 },
         { count: 1, hidden: false, slug: 'recycle', x: 42.97, y: 57.03 },
-        { count: 1, hidden: false, slug: 'up-grade', x: 16.41, y: 78.91 },
         { count: 1, hidden: false, slug: 'exp-share', x: 26.71, y: 92.09 },
         { count: 1, hidden: false, slug: 'explorer-kit', x: 35.16, y: 28.91 },
     ],

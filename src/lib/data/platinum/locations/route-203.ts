@@ -6,6 +6,11 @@ const ROUTE_203: Location = {
     name: 'Route 203',
     map: route203,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 1, hidden: false, slug: 'repel', x: 47.66, y: 29.69 },
+        { count: 1, hidden: false, slug: 'poke-ball', x: 30.47, y: 45.31 },
+        { count: 1, hidden: false, slug: 'x-defense', x: 61.72, y: 57.81 },
+    ],
     encountersKey: 'sinnoh-route-203',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },
@@ -17,7 +22,7 @@ const ROUTE_203: Location = {
         {
             battleKey: 'pkmn-trainer-barry-route-203',
             x: 8.64,
-            y: 70.51,
+            y: 68.95,
         },
         {
             battleKey: 'youngster-michael',

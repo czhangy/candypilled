@@ -1,5 +1,5 @@
 import {
-    valleyWindworks,
+    valleyWindworksExterior,
     valleyWindworksInterior,
 } from '@/lib/data/platinum/maps';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
@@ -10,12 +10,36 @@ const VALLEY_WINDWORKS: Location = {
     subareas: [
         {
             name: 'Exterior',
-            map: valleyWindworks,
+            map: valleyWindworksExterior,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'thunderbolt',
+                    x: 57.81,
+                    y: 14.06,
+                },
+                { count: 1, hidden: false, slug: 'potion', x: 70.31, y: 64.06 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'electirizer',
+                    x: 26.56,
+                    y: 29.69,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 39.06,
+                    y: 35.94,
+                },
+            ],
             transitions: [
                 {
                     direction: 'left',
-                    height: 407,
+                    height: 512,
                     location: 'Route 205',
                     subarea: 'South',
                     width: 20,
@@ -27,8 +51,8 @@ const VALLEY_WINDWORKS: Location = {
                     location: 'Valley Windworks',
                     subarea: 'Interior',
                     width: 32,
-                    x: 61.28,
-                    y: 43,
+                    x: 60.94,
+                    y: 44.92,
                 },
             ],
             encountersKey: 'valley-windworks',
@@ -43,8 +67,8 @@ const VALLEY_WINDWORKS: Location = {
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-valley-windworks',
-                    x: 61.28,
-                    y: 44.96,
+                    x: 61.04,
+                    y: 47.07,
                 },
             ],
         },

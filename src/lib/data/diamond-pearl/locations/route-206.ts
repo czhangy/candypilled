@@ -17,7 +17,6 @@ const ROUTE_206: Location = {
         { count: 1, hidden: false, slug: 'rawst-berry', x: 20.31, y: 40.23 },
         { count: 1, hidden: false, slug: 'razz-berry', x: 23.44, y: 90.23 },
         { count: 1, hidden: false, slug: 'razz-berry', x: 26.56, y: 90.23 },
-        { count: 1, hidden: false, slug: 'exp-share', x: 53.13, y: 0.39 },
     ],
     encountersKey: 'sinnoh-route-206',
     methodSplits: [

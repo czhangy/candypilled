@@ -1,11 +1,15 @@
-import { route202 } from '@/lib/data/platinum/maps';
+import { route202Dawn, route202Lucas } from '@/lib/data/platinum/maps';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_202: Location = {
     name: 'Route 202',
-    map: route202,
+    map: { male: route202Dawn, female: route202Lucas },
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'potion', x: 7.81, y: 20.31 },
+        { count: 5, npc: true, slug: 'poke-ball', x: 61.04, y: 84.57 },
+    ],
     encountersKey: 'sinnoh-route-202',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Roark' }],
     battles: [

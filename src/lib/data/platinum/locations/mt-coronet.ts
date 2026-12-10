@@ -9,6 +9,7 @@ import {
     mtCoronet6f,
     mtCoronetB1f,
     mtCoronetExterior,
+    mtCoronetRuins,
     mtCoronetSummit,
     mtCoronetTunnel,
 } from '@/lib/data/platinum/maps';
@@ -22,6 +23,72 @@ const MT_CORONET: Location = {
             name: '1F (211)',
             map: mtCoronet1f211,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 45.31,
+                    y: 35.34,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rock-polish',
+                    x: 7.81,
+                    y: 43.97,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 89.06,
+                    y: 64.66,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-claw',
+                    x: 39.06,
+                    y: 93.97,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ice-heal',
+                    x: 39.06,
+                    y: 54.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'red-shard',
+                    x: 45.31,
+                    y: 6.03,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'star-piece',
+                    x: 73.44,
+                    y: 50.86,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 48.44,
+                    y: 56.03,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'energy-powder',
+                    x: 14.06,
+                    y: 61.21,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 39.06, y: 92.24 },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -63,6 +130,29 @@ const MT_CORONET: Location = {
             name: '1F (207)',
             map: mtCoronet1f207,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'protein',
+                    x: 42.19,
+                    y: 29.69,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dawn-stone',
+                    x: 89.06,
+                    y: 89.06,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 42.19,
+                    y: 57.81,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -99,6 +189,72 @@ const MT_CORONET: Location = {
             name: 'B1F',
             map: mtCoronetB1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 54.69, y: 17.97 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'soft-sand',
+                    x: 20.31,
+                    y: 28.91,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'light-clay',
+                    x: 70.31,
+                    y: 57.03,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 82.81,
+                    y: 27.34,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 92.19,
+                    y: 50.78,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ultra-ball',
+                    x: 7.81,
+                    y: 94.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'star-piece',
+                    x: 39.06,
+                    y: 17.97,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 20.31,
+                    y: 5.47,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'blue-shard',
+                    x: 23.44,
+                    y: 42.97,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'green-shard',
+                    x: 7.81,
+                    y: 96.09,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -130,6 +286,15 @@ const MT_CORONET: Location = {
             name: '1F (216)',
             map: mtCoronet1f216,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'yellow-shard',
+                    x: 76.32,
+                    y: 15.56,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -146,14 +311,97 @@ const MT_CORONET: Location = {
                     x: 47.04,
                     y: 77.04,
                 },
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: 'Ruins',
+                    width: 32,
+                    x: 81.25,
+                    y: 8.95,
+                },
             ],
             encountersKey: 'mt-coronet-1f-route-216',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Candice' }],
         },
         {
+            name: 'Ruins',
+            map: mtCoronetRuins,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'never-melt-ice',
+                    x: 41.67,
+                    y: 41.67,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: '1F (216)',
+                    width: 32,
+                    x: 41.67,
+                    y: 73.44,
+                },
+            ],
+        },
+        {
             name: '2F',
             map: mtCoronet2f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-revive',
+                    x: 10.94,
+                    y: 49.22,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-repel',
+                    x: 73.44,
+                    y: 58.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rock-slide',
+                    x: 10.94,
+                    y: 86.72,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 42.19,
+                    y: 94.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'star-piece',
+                    x: 79.69,
+                    y: 17.97,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'red-shard',
+                    x: 51.56,
+                    y: 55.47,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'black-flute',
+                    x: 32.91,
+                    y: 40.72,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -194,6 +442,15 @@ const MT_CORONET: Location = {
             name: '3F',
             map: mtCoronet3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-repel',
+                    x: 13.97,
+                    y: 21.43,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -239,6 +496,29 @@ const MT_CORONET: Location = {
             name: 'Exterior',
             map: mtCoronetExterior,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'star-piece',
+                    x: 74.17,
+                    y: 22.83,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'blue-shard',
+                    x: 22.5,
+                    y: 64.13,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-potion',
+                    x: 52.5,
+                    y: 72.83,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -272,6 +552,71 @@ const MT_CORONET: Location = {
             name: '4F',
             map: mtCoronet4f,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'adamant-orb',
+                    x: 89.84,
+                    y: 7.81,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'lustrous-orb',
+                    x: 96.09,
+                    y: 7.81,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'sun-stone',
+                    x: 8.59,
+                    y: 20.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-heal',
+                    x: 30.47,
+                    y: 10.94,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-revive',
+                    x: 46.09,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heal-powder',
+                    x: 41.41,
+                    y: 57.81,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'yellow-shard',
+                    x: 46.09,
+                    y: 76.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 60.16,
+                    y: 45.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stone-plate',
+                    x: 92.97,
+                    y: 10.94,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -322,6 +667,36 @@ const MT_CORONET: Location = {
             name: 'Summit',
             map: mtCoronetSummit,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'star-piece',
+                    x: 66.94,
+                    y: 83.76,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 54.03,
+                    y: 17.88,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 31.45,
+                    y: 23.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'moon-stone',
+                    x: 70.16,
+                    y: 32.94,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -355,6 +730,50 @@ const MT_CORONET: Location = {
             name: 'Tunnel',
             map: mtCoronetTunnel,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'green-shard',
+                    x: 20.31,
+                    y: 36.72,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 57.81,
+                    y: 47.66,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heal-powder',
+                    x: 51.56,
+                    y: 55.47,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-potion',
+                    x: 51.56,
+                    y: 30.47,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 76.56,
+                    y: 60.16,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'green-shard',
+                    x: 64.06,
+                    y: 91.41,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -398,6 +817,22 @@ const MT_CORONET: Location = {
             name: '5F',
             map: mtCoronet5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 78.57,
+                    y: 58.67,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 78.57,
+                    y: 83.56,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

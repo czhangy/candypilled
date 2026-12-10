@@ -6,6 +6,9 @@ const VERITY_LAKEFRONT: Location = {
     name: 'Verity Lakefront',
     map: verityLakefront,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'tiny-mushroom', x: 69.92, y: 55.08 },
+    ],
     transitions: [
         {
             height: 32,

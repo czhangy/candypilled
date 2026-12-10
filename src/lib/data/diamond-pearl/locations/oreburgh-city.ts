@@ -9,8 +9,7 @@ const OREBURGH_CITY: Location = {
     items: [
         { count: 1, hidden: true, slug: 'stardust', x: 55.47, y: 57.03 },
         { count: 1, npc: true, slug: 'super-potion', x: 88.33, y: 89.16 },
-        { count: 1, hidden: false, slug: 'dusk-ball', x: 23.05, y: 16.41 },
-        { count: 1, hidden: false, slug: 'hard-stone', x: 25.39, y: 16.41 },
+        { count: 1, hidden: false, slug: 'dusk-ball', x: 24.22, y: 16.41 },
         { count: 1, hidden: false, slug: 'heal-ball', x: 35.16, y: 16.41 },
         { count: 1, hidden: false, slug: 'great-ball', x: 88.28, y: 44.53 },
     ],

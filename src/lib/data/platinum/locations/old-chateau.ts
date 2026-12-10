@@ -13,6 +13,15 @@ const OLD_CHATEAU: Location = {
             name: 'Entrance',
             map: oldChateauEntrance,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'old-gateau',
+                    x: 12.3,
+                    y: 41.63,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -48,6 +57,23 @@ const OLD_CHATEAU: Location = {
             name: 'Dining Room',
             map: oldChateauDiningRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 13.18,
+                    y: 25.62,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'big-pearl',
+                    x: 97.53,
+                    y: 58.02,
+                },
+                { count: 3, hidden: true, slug: 'honey', x: 5.27, y: 88.89 },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -67,6 +93,22 @@ const OLD_CHATEAU: Location = {
             name: 'Bedrooms',
             map: oldChateauBedrooms,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dread-plate',
+                    x: 8.06,
+                    y: 26.75,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'substitute',
+                    x: 88.84,
+                    y: 26.75,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

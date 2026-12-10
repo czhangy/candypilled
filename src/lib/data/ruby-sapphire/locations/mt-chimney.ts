@@ -95,6 +95,13 @@ const MT_CHIMNEY: Location = {
                     y: 13.83,
                 },
             ],
+            shops: [
+                {
+                    currency: 'money',
+                    items: [{ cost: 200, slug: 'lava-cookie' }],
+                    name: 'Old Woman',
+                },
+            ],
             battles: [
                 {
                     battleKey: 'beauty-shirley',

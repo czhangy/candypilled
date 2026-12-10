@@ -57,6 +57,7 @@ const VEILSTONE_STORE: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
+                    subarea: 'City',
                     width: 32,
                     x: 47.5,
                     y: 95.29,
@@ -207,6 +208,15 @@ const VEILSTONE_STORE: Location = {
             name: '5F',
             map: veilstoneStore5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'sticky-barb',
+                    x: 47.66,
+                    y: 80.72,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',

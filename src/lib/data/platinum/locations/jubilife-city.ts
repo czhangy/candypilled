@@ -7,6 +7,13 @@ const JUBILIFE_CITY: Location = {
     name: 'Jubilife City',
     map: jubilifeCity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'potion', x: 22.66, y: 47.66 },
+        { count: 1, hidden: true, slug: 'stardust', x: 63.28, y: 92.97 },
+        { count: 1, hidden: false, slug: 'quick-claw', x: 82.03, y: 30.47 },
+        { count: 1, npc: true, slug: 'vs-recorder', x: 91.46, y: 31.35 },
+        { count: 1, npc: true, slug: 'fashion-case', x: 72.71, y: 9.47 },
+    ],
     shops: [
         {
             currency: 'money',

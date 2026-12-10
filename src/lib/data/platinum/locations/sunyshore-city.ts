@@ -6,6 +6,12 @@ const SUNYSHORE_CITY: Location = {
     name: 'Sunyshore City',
     map: sunyshoreCity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'thunder-stone', x: 77.34, y: 68.04 },
+        { count: 1, hidden: true, slug: 'carbos', x: 36.72, y: 36.75 },
+        { count: 1, hidden: true, slug: 'zap-plate', x: 89.84, y: 88.37 },
+        { count: 1, npc: true, slug: 'waterfall', x: 39.89, y: 7.92 },
+    ],
     shops: [
         {
             currency: 'money',

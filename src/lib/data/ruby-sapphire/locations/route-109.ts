@@ -114,6 +114,13 @@ const ROUTE_109: Location = {
             items: [
                 { count: 6, npc: true, slug: 'soda-pop', x: 43.33, y: 23.44 },
             ],
+            shops: [
+                {
+                    currency: 'money',
+                    items: [{ cost: 300, slug: 'soda-pop' }],
+                    name: 'Seashore House',
+                },
+            ],
             battles: [
                 {
                     battleKey: 'tuber-m-simon',

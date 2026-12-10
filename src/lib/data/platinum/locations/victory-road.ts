@@ -14,6 +14,46 @@ const VICTORY_ROAD: Location = {
             name: '1F',
             map: victoryRoad1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 79.81,
+                    y: 59.38,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-repel',
+                    x: 52.88,
+                    y: 56.88,
+                },
+                { count: 1, hidden: false, slug: 'torment', x: 12.5, y: 75.63 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'razor-claw',
+                    x: 24.04,
+                    y: 46.88,
+                },
+                { count: 1, hidden: false, slug: 'zinc', x: 83.65, y: 44.38 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 68.27,
+                    y: 50.63,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-revive',
+                    x: 37.5,
+                    y: 39.38,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 18.27, y: 31.88 },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -119,6 +159,50 @@ const VICTORY_ROAD: Location = {
             name: '2F',
             map: victoryRoad2f,
             mapAnchor: MapAnchor.TopLeft,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dark-pulse',
+                    x: 26.24,
+                    y: 8.75,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 5.93,
+                    y: 11.25,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 56.72,
+                    y: 53.75,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'stone-edge',
+                    x: 71.96,
+                    y: 28.75,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 75.34,
+                    y: 83.75,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 17.78,
+                    y: 56.25,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -175,6 +259,43 @@ const VICTORY_ROAD: Location = {
             name: 'B1F',
             map: victoryRoadB1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-pulse',
+                    x: 32.05,
+                    y: 35.71,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ultra-ball',
+                    x: 83.33,
+                    y: 31.63,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'calcium',
+                    x: 88.46,
+                    y: 78.57,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 60.26,
+                    y: 70.41,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 11.54,
+                    y: 47.96,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

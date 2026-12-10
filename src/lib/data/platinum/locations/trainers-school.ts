@@ -6,6 +6,11 @@ const TRAINERS_SCHOOL: Location = {
     name: "Trainers' School",
     map: trainersSchool,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'x-attack', x: 3.33, y: 22.08 },
+        { count: 1, npc: true, slug: 'town-map', x: 36.88, y: 6.68 },
+        { battleKey: 'school-kid-m-harrison', count: 1, slug: 'potion' },
+    ],
     battles: [
         {
             battleKey: 'school-kid-m-harrison',

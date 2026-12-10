@@ -6,6 +6,18 @@ const ROUTE_206: Location = {
     name: 'Route 206',
     map: route206,
     mapAnchor: MapAnchor.Top,
+    items: [
+        { count: 1, hidden: false, slug: 'poison-barb', x: 14.06, y: 37.11 },
+        { count: 1, hidden: false, slug: 'pp-up', x: 79.69, y: 80.86 },
+        { count: 1, hidden: false, slug: 'burn-heal', x: 45.31, y: 59.77 },
+        { count: 1, hidden: false, slug: 'super-repel', x: 82.81, y: 43.36 },
+        { count: 1, hidden: true, slug: 'ether', x: 79.69, y: 55.86 },
+        { count: 1, hidden: true, slug: 'tiny-mushroom', x: 23.44, y: 46.48 },
+        { count: 1, hidden: false, slug: 'rawst-berry', x: 17.19, y: 40.23 },
+        { count: 1, hidden: false, slug: 'rawst-berry', x: 20.31, y: 40.23 },
+        { count: 1, hidden: false, slug: 'razz-berry', x: 23.44, y: 90.23 },
+        { count: 1, hidden: false, slug: 'razz-berry', x: 26.56, y: 90.23 },
+    ],
     encountersKey: 'sinnoh-route-206',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Fantina' },

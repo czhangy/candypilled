@@ -6,6 +6,14 @@ const PASTORIA_CITY: Location = {
     name: 'Pastoria City',
     map: pastoriaCity,
     mapAnchor: MapAnchor.TopRight,
+    items: [
+        { count: 1, hidden: false, slug: 'mystic-water', x: 77.34, y: 46.09 },
+        { count: 1, hidden: true, slug: 'zinc', x: 11.72, y: 89.84 },
+        { count: 1, hidden: false, slug: 'persim-berry', x: 50.78, y: 44.53 },
+        { count: 1, hidden: false, slug: 'persim-berry', x: 55.47, y: 44.53 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 52.34, y: 44.53 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 53.91, y: 44.53 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -40,7 +48,7 @@ const PASTORIA_CITY: Location = {
     battles: [
         {
             battleKey: 'pkmn-trainer-barry-pastoria-city',
-            x: 24.27,
+            x: 22.71,
             y: 43.85,
         },
     ],
