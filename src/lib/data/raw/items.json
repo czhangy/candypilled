@@ -9108,5 +9108,95 @@
                 "description": "Stores BERRY POWDER made using a BERRY CRUSHER."
             }
         ]
+    },
+    "pluck": {
+        "slug": "pluck",
+        "name": "Pluck",
+        "category": "all-machines",
+        "effect": "Teaches Pluck to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-flying.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Pluck to a compatible Pokémon."
+            }
+        ]
+    },
+    "brine": {
+        "slug": "brine",
+        "name": "Brine",
+        "category": "all-machines",
+        "effect": "Teaches Brine to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-water.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Brine to a compatible Pokémon."
+            }
+        ]
+    },
+    "odd-keystone": {
+        "slug": "odd-keystone",
+        "name": "Odd Keystone",
+        "category": "loot",
+        "effect": "Sell to a Poké Mart for half its price.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/odd-keystone.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "A vital item that is needed to keep a stone tower from collapsing. Voices can be heard from it occasionally."
+            }
+        ]
+    },
+    "silver-wind": {
+        "slug": "silver-wind",
+        "name": "Silver Wind",
+        "category": "all-machines",
+        "effect": "Teaches Silver Wind to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-bug.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Silver Wind to a compatible Pokémon."
+            }
+        ]
+    },
+    "charge-beam": {
+        "slug": "charge-beam",
+        "name": "Charge Beam",
+        "category": "all-machines",
+        "effect": "Teaches Charge Beam to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-electric.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Charge Beam to a compatible Pokémon."
+            }
+        ]
+    },
+    "dream-eater": {
+        "slug": "dream-eater",
+        "name": "Dream Eater",
+        "category": "all-machines",
+        "effect": "Teaches Dream Eater to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-psychic.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Dream Eater to a compatible Pokémon."
+            }
+        ]
     }
 }

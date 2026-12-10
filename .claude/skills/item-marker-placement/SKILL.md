@@ -26,13 +26,13 @@ Items live in `items: LocationItem[]` on a `Location` (when it has one map) or o
 
 ## What to mark
 
-| Source in the game's data                      | Marker                                                                           |
-| ---------------------------------------------- | -------------------------------------------------------------------------------- |
-| Visible item pickups (map objects)             | `FieldItem`, `hidden: false`                                                     |
-| Hidden items (background or signpost events)   | `FieldItem`, `hidden: true`                                                      |
-| Plants the player harvests (berry trees, etc.) | One `FieldItem` per plant stocked at a new game, `count` = its unwatered minimum |
-| One-time NPC gifts                             | `NpcItem`                                                                        |
-| Items given for winning a battle               | `BattleRewardItem`                                                               |
+| Source in the game's data                      | Marker                                                                                                                                                          |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Visible item pickups (map objects)             | `FieldItem`, `hidden: false`                                                                                                                                    |
+| Hidden items (background or signpost events)   | `FieldItem`, `hidden: true`                                                                                                                                     |
+| Plants the player harvests (berry trees, etc.) | One `FieldItem` per plant stocked at a new game, `count` = its unwatered minimum. Scan every map for them, not just a few; patches sit on routes and some towns |
+| One-time NPC gifts                             | `NpcItem`                                                                                                                                                       |
+| Items given for winning a battle               | `BattleRewardItem`                                                                                                                                              |
 
 Gifts are scripted, so search both each map's own scripts and the shared script files that several maps call.
 
@@ -62,7 +62,7 @@ Positions come from the game's event data (the tile of the object, event or NPC)
 - **Ground, hidden and plant items:** the center of the tile.
 - **NPC items:** positioned exactly like a battle marker (the formulas in the `battle-marker-placement` skill).
 - **Image origin and awkward maps** (cropped interiors, stitched rooms, tilted cameras, elevation): follow `battle-marker-placement`.
-- **An interior with no map** (a house, a shop): a `FieldItem` with `hidden: false` on that building's door, whatever kind it would otherwise be. Several items behind one door form a compact block, 24 px apart (two side by side, more wrapped into rows), with the whole block centered on the door both across and down.
+- **An interior with no map** (a house, a shop): a `FieldItem` on that building's door, whatever kind it would otherwise be. Keep `hidden: true` for an item that is hidden in the game, since hidden items are never ordinary. Several items behind one door form a compact block, 24 px apart (two side by side, more wrapped into rows), with the whole block centered on the door both across and down.
 - **An unmapped part of a place that is already mapped** (a missing floor or room of a modeled building or cave): don't use a door. Ask the user for that map and add it as a subarea.
 - **An item goes on the area whose image shows its spot.** When one source map is cut into several subareas, check which image holds the tile. When one area has several images (before and after an event, high and low water, per version or gender), put the item on each state it can be collected in, and ask when that isn't clear.
 
@@ -73,6 +73,7 @@ A script that finds the tile's surroundings in the app's image (render the game'
 Captures often lack a pickup already collected, a plant not yet grown or an NPC who has left.
 
 - Keep the correct kind and position anyway. Never turn an undrawn NPC into a ground chip.
+- **Berry patches are expected to be empty on the map.** Every stocked patch still gets its marker on the soil plot, and a map showing bare soil or a pot is correct. Don't flag it for recapture or skip the patch for having no tree. Only a rendered tree (Mirage Island) is unusual.
 - List every undrawn NPC, pickup and plant for the user so they can recapture the map.
 - A recapture must come from the same game, not a sister version that draws the place differently.
 - When a recaptured image changes size or crop, every `x`/`y` on it is stale: recompute its items, battles and transitions, and check them on the image.

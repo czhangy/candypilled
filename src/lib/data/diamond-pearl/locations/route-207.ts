@@ -1,11 +1,26 @@
-import { route207 } from '@/lib/data/diamond-pearl/maps';
+import { route207Dawn, route207Lucas } from '@/lib/data/diamond-pearl/maps';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_207: Location = {
     name: 'Route 207',
-    map: route207,
+    map: { male: route207Dawn, female: route207Lucas },
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, npc: true, slug: 'vs-seeker', x: 80.52, y: 25.2 },
+        { count: 1, hidden: false, slug: 'poke-ball', x: 5.47, y: 23.44 },
+        { count: 1, hidden: false, slug: 'dire-hit', x: 55.47, y: 82.81 },
+        { count: 1, hidden: false, slug: 'iron', x: 74.22, y: 67.19 },
+        { count: 1, hidden: false, slug: 'super-potion', x: 61.72, y: 35.94 },
+        { count: 1, hidden: true, slug: 'rare-candy', x: 39.84, y: 48.44 },
+        { count: 1, hidden: true, slug: 'super-potion', x: 96.09, y: 67.19 },
+        { count: 1, hidden: true, slug: 'poke-ball', x: 17.97, y: 23.44 },
+        { count: 1, hidden: true, slug: 'revive', x: 30.47, y: 20.31 },
+        { count: 1, hidden: false, slug: 'oran-berry', x: 3.91, y: 7.81 },
+        { count: 1, hidden: false, slug: 'cheri-berry', x: 5.47, y: 7.81 },
+        { count: 1, hidden: false, slug: 'bluk-berry', x: 7.03, y: 7.81 },
+        { count: 1, hidden: false, slug: 'oran-berry', x: 8.59, y: 7.81 },
+    ],
     encountersKey: 'sinnoh-route-207',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },

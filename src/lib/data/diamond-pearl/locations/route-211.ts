@@ -9,6 +9,16 @@ const ROUTE_211: Location = {
             name: 'West',
             map: route211West,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'taunt', x: 51.56, y: 73.44 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'poke-ball',
+                    x: 10.94,
+                    y: 29.69,
+                },
+            ],
             encountersKey: 'sinnoh-route-211-west-towards-eterna-city',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
@@ -53,6 +63,39 @@ const ROUTE_211: Location = {
             name: 'East',
             map: route211East,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'psychic', x: 26.56, y: 7.81 },
+                { count: 1, hidden: true, slug: 'zinc', x: 48.44, y: 7.81 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 60.94,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'aspear-berry',
+                    x: 64.06,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'iapapa-berry',
+                    x: 67.19,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'grepa-berry',
+                    x: 70.31,
+                    y: 39.06,
+                },
+                { count: 1, npc: true, slug: 'psych-up', x: 45.41, y: 53.32 },
+            ],
             encountersKey: 'sinnoh-route-211-east-towards-celestic-town',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Fantina' },

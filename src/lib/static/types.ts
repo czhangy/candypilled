@@ -588,6 +588,9 @@ export type MethodSplit = {
 // item that isn't visible in the overworld (found with the Dowsing Machine).
 export type FieldItem = {
     count: number;
+    // Restricts this marker to the matching Game.name, for a pickup that
+    // differs by version.
+    game?: string;
     // Restricts this marker to runs of the matching gender, for a spot that
     // moves with it (e.g. the door of the player's own house).
     gender?: 'male' | 'female';
@@ -3016,6 +3019,7 @@ export type AbilitySlug =
 
 // Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
 export type ItemSlug =
+    | 'pluck'
     | 'powder-jar'
     | 'magma-emblem'
     | 'blue-flute'
@@ -3101,6 +3105,7 @@ export type ItemSlug =
     | 'bridge-mail-t'
     | 'bridge-mail-v'
     | 'bright-powder'
+    | 'brine'
     | 'bubble-mail'
     | 'bug-buzz'
     | 'bug-gem'
@@ -3115,6 +3120,7 @@ export type ItemSlug =
     | 'casteliacone'
     | 'cell-battery'
     | 'charcoal'
+    | 'charge-beam'
     | 'charti-berry'
     | 'cheri-berry'
     | 'cherish-ball'
@@ -3157,6 +3163,7 @@ export type ItemSlug =
     | 'dragon-scale'
     | 'drain-punch'
     | 'dread-plate'
+    | 'dream-eater'
     | 'dream-mail'
     | 'dubious-disc'
     | 'durin-berry'
@@ -3318,6 +3325,7 @@ export type ItemSlug =
     | 'nugget'
     | 'occa-berry'
     | 'odd-incense'
+    | 'odd-keystone'
     | 'old-amber'
     | 'old-charm'
     | 'old-gateau'
@@ -3437,6 +3445,7 @@ export type ItemSlug =
     | 'shuca-berry'
     | 'silk-scarf'
     | 'silver-powder'
+    | 'silver-wind'
     | 'sitrus-berry'
     | 'skill-swap'
     | 'skull-fossil'

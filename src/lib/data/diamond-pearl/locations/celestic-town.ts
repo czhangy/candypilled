@@ -9,6 +9,29 @@ const CELESTIC_TOWN: Location = {
             name: 'Town',
             map: celesticTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'choice-specs',
+                    x: 5.47,
+                    y: 8.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'black-glasses',
+                    x: 10.16,
+                    y: 8.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wise-glasses',
+                    x: 7.81,
+                    y: 13.28,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -80,6 +103,7 @@ const CELESTIC_TOWN: Location = {
             name: 'Ruins',
             map: celesticRuins,
             mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, npc: true, slug: 'surf', x: 50.18, y: 9.35 }],
             transitions: [
                 {
                     height: 32,

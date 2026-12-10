@@ -10,6 +10,23 @@ const ROUTE_204: Location = {
             name: 'South',
             map: route204South,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sea-incense',
+                    x: 7.81,
+                    y: 89.06,
+                },
+                { count: 1, hidden: false, slug: 'hp-up', x: 92.19, y: 39.06 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'paralyze-heal',
+                    x: 54.69,
+                    y: 57.81,
+                },
+            ],
             encountersKey: 'sinnoh-route-204-south-towards-jubilife-city',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Roark' },
@@ -56,6 +73,23 @@ const ROUTE_204: Location = {
             name: 'North',
             map: route204North,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'bullet-seed',
+                    x: 7.81,
+                    y: 32.81,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'awakening',
+                    x: 64.06,
+                    y: 73.44,
+                },
+                { count: 1, npc: true, slug: 'captivate', x: 98.54, y: 12.7 },
+            ],
             encountersKey: 'sinnoh-route-204-north-towards-floaroma-town',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },

@@ -6,6 +6,11 @@ const HEARTHOME_CITY: Location = {
     name: 'Hearthome City',
     map: hearthomeCity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [
+        { count: 1, hidden: true, slug: 'tiny-mushroom', x: 35.16, y: 14.84 },
+        { count: 1, hidden: false, slug: 'shell-bell', x: 72.66, y: 60.16 },
+        { count: 1, hidden: false, slug: 'poffin-case', x: 63.28, y: 60.16 },
+    ],
     shops: [
         {
             currency: 'money',

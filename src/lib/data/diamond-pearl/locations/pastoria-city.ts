@@ -6,6 +6,15 @@ const PASTORIA_CITY: Location = {
     name: 'Pastoria City',
     map: pastoriaCity,
     mapAnchor: MapAnchor.TopRight,
+    items: [
+        { count: 1, hidden: false, slug: 'persim-berry', x: 50.78, y: 44.53 },
+        { count: 1, hidden: false, slug: 'persim-berry', x: 55.47, y: 44.53 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 52.34, y: 44.53 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 53.91, y: 44.53 },
+        { count: 1, hidden: false, slug: 'mystic-water', x: 77.34, y: 46.09 },
+        { count: 1, hidden: true, slug: 'full-heal', x: 11.72, y: 89.84 },
+        { count: 1, hidden: false, slug: 'macho-brace', x: 39.84, y: 55.47 },
+    ],
     shops: [
         {
             currency: 'money',

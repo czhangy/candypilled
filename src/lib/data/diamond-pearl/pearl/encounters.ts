@@ -12911,6 +12911,15 @@ export const ENCOUNTERS: Record<string, Encounter[]> = {
             chance: 100,
         },
     ],
+    'spear-pillar': [
+        {
+            species: 'palkia',
+            method: EncounterMethod.Static,
+            minLevel: 47,
+            maxLevel: 47,
+            chance: null,
+        },
+    ],
     'sunyshore-city': [
         {
             species: 'tentacruel',

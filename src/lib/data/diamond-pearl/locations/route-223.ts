@@ -6,6 +6,11 @@ const ROUTE_223: Location = {
     name: 'Route 223',
     map: route223,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 1, hidden: false, slug: 'rain-dance', x: 26.61, y: 59.79 },
+        { count: 1, hidden: false, slug: 'pearl', x: 57.93, y: 32.44 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 86.11, y: 77.77 },
+    ],
     encountersKey: 'sinnoh-sea-route-223',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Volkner' },

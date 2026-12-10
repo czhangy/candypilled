@@ -54,7 +54,7 @@ const VALOR_LAKEFRONT: Location = {
         },
         {
             height: 32,
-            location: 'Seven Stars Restaurant',
+            location: 'Restaurant',
             width: 32,
             x: 54,
             y: 86.52,
