@@ -6,6 +6,11 @@ const DEWFORD_TOWN: Location = {
     name: 'Dewford Town',
     map: dewfordTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, npc: true, slug: 'old-rod', x: 62.5, y: 71.72 },
+        { count: 1, hidden: false, slug: 'sludge-bomb', x: 17.5, y: 17.5 },
+        { count: 1, hidden: false, slug: 'silk-scarf', x: 42.5, y: 42.5 },
+    ],
     encountersKey: 'dewford-town',
     methodSplits: [
         { method: EncounterMethod.GoodRod, split: 'Winona' },

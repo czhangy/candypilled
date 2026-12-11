@@ -9,6 +9,13 @@ const LILYCOVE_CITY: Location = {
     name: 'Lilycove City',
     map: { male: lilycoveCityMay, female: lilycoveCityBrendan },
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'max-repel', x: 76.88, y: 91.25 },
+        { count: 1, hidden: false, slug: 'rest', x: 69.38, y: 38.75 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 45.62, y: 78.75 },
+        { count: 1, hidden: true, slug: 'pp-up', x: 76.88, y: 18.75 },
+        { count: 1, hidden: true, slug: 'poke-ball', x: 80.62, y: 78.75 },
+    ],
     shops: [
         {
             currency: 'money',

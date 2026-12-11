@@ -1,5 +1,5 @@
 import { route222Main, route222PikachuFanClub } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_222: Location = {
@@ -9,6 +9,74 @@ const ROUTE_222: Location = {
             name: 'Main',
             map: route222Main,
             mapAnchor: MapAnchor.Left,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 51.56,
+                    y: 42.19,
+                },
+                { count: 1, hidden: false, slug: 'carbos', x: 83.85, y: 48.44 },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'wiki-berry',
+                    x: 25.52,
+                    y: 14.06,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'mago-berry',
+                    x: 26.56,
+                    y: 14.06,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'aguav-berry',
+                    x: 27.6,
+                    y: 14.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'qualot-berry',
+                    x: 28.65,
+                    y: 14.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'quick-ball',
+                    x: 76.56,
+                    y: 70.31,
+                },
+                { count: 1, hidden: false, slug: 'pp-up', x: 65.1, y: 45.31 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 73.44,
+                    y: 76.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 80.73,
+                    y: 76.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 49.48,
+                    y: 20.31,
+                },
+                { count: 1, npc: true, slug: 'fling', x: 54.72, y: 40.82 },
+            ],
             transitions: [
                 {
                     direction: 'left',
@@ -36,36 +104,6 @@ const ROUTE_222: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-222',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'wiki-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'mago-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aguav-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'qualot-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Volkner' },
                 { method: EncounterMethod.Grass, split: 'Volkner' },

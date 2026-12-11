@@ -2,7 +2,7 @@ import {
     route204North,
     route204South,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_204: Location = {
@@ -62,29 +62,6 @@ const ROUTE_204: Location = {
             map: route204North,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'sinnoh-route-204-north-towards-floaroma-town',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Far left, past the fences',
-                    slug: 'bullet-seed',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from lady in top-right',
-                    slug: 'captivate',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'On the ledge, past Aroma Lady Taylor',
-                    slug: 'miracle-seed',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },

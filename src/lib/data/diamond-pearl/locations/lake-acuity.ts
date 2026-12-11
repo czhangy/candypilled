@@ -6,6 +6,7 @@ const LAKE_ACUITY: Location = {
     name: 'Lake Acuity',
     map: lakeAcuity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [{ count: 1, hidden: false, slug: 'blizzard', x: 60.16, y: 13.28 }],
     encountersKey: 'lake-acuity-area',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Volkner' },
@@ -18,16 +19,16 @@ const LAKE_ACUITY: Location = {
             height: 32,
             location: 'Acuity Cavern',
             width: 32,
-            x: 46.81,
-            y: 58.92,
+            x: 50.78,
+            y: 50.78,
         },
         {
             direction: 'down',
             height: 20,
             location: 'Acuity Lakefront',
-            width: 752,
+            width: 1024,
             x: 50,
-            y: 101.64,
+            y: 100.98,
         },
     ],
 };

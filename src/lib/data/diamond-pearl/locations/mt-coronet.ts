@@ -24,22 +24,75 @@ const MT_CORONET: Location = {
             name: '1F (211)',
             map: mtCoronet1f211,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 45.31,
+                    y: 35.34,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rock-polish',
+                    x: 7.81,
+                    y: 43.97,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 89.06,
+                    y: 64.66,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-claw',
+                    x: 39.06,
+                    y: 93.97,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 45.31,
+                    y: 6.03,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 73.44,
+                    y: 50.86,
+                },
+                { count: 1, hidden: true, slug: 'elixir', x: 48.44, y: 56.03 },
+                { count: 1, hidden: true, slug: 'revive', x: 14.06, y: 61.21 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'hyper-potion',
+                    x: 39.06,
+                    y: 92.24,
+                },
+            ],
             transitions: [
                 {
                     height: 48,
                     location: 'Mt. Coronet',
                     subarea: 'B1F',
                     width: 32,
-                    x: 31.25,
-                    y: 10.61,
+                    x: 30.47,
+                    y: 7.76,
                 },
                 {
                     height: 32,
                     location: 'Route 211',
                     subarea: 'West',
                     width: 32,
-                    x: 4.88,
-                    y: 62.49,
+                    x: 6.05,
+                    y: 61.21,
                 },
                 {
                     height: 32,
@@ -47,15 +100,15 @@ const MT_CORONET: Location = {
                     subarea: 'East',
                     width: 32,
                     x: 94.53,
-                    y: 52.23,
+                    y: 50.86,
                 },
                 {
                     height: 32,
                     location: 'Mt. Coronet',
                     subarea: 'Tunnel',
                     width: 32,
-                    x: 67.38,
-                    y: 98.07,
+                    x: 67.19,
+                    y: 97.2,
                 },
             ],
             encountersKey: 'mt-coronet-1f-route-211',
@@ -65,6 +118,23 @@ const MT_CORONET: Location = {
             name: '1F (207)',
             map: mtCoronet1f207,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'protein',
+                    x: 42.19,
+                    y: 29.69,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dawn-stone',
+                    x: 89.06,
+                    y: 89.06,
+                },
+                { count: 1, hidden: true, slug: 'ether', x: 42.19, y: 57.81 },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -101,6 +171,60 @@ const MT_CORONET: Location = {
             name: 'B1F',
             map: mtCoronetB1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 54.69, y: 17.97 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 82.81,
+                    y: 27.34,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'soft-sand',
+                    x: 20.31,
+                    y: 28.91,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 92.19,
+                    y: 50.78,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'light-clay',
+                    x: 70.31,
+                    y: 57.03,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'stardust',
+                    x: 7.81,
+                    y: 94.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 7.81,
+                    y: 5.47,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 35.94,
+                    y: 19.53,
+                },
+                { count: 1, hidden: true, slug: 'pp-up', x: 23.44, y: 42.97 },
+                { count: 1, hidden: true, slug: 'nugget', x: 7.81, y: 96.09 },
+            ],
             transitions: [
                 {
                     height: 48,
@@ -108,7 +232,7 @@ const MT_CORONET: Location = {
                     subarea: '1F (211)',
                     width: 32,
                     x: 31.25,
-                    y: 95.1,
+                    y: 94.53,
                 },
                 {
                     height: 48,
@@ -116,7 +240,7 @@ const MT_CORONET: Location = {
                     subarea: '1F (216)',
                     width: 32,
                     x: 31.25,
-                    y: 6.49,
+                    y: 5.47,
                 },
             ],
             encountersKey: 'mt-coronet-b1f',
@@ -132,13 +256,16 @@ const MT_CORONET: Location = {
             name: '1F (216)',
             map: mtCoronet1f216,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: true, slug: 'hp-up', x: 76.32, y: 15.56 },
+            ],
             transitions: [
                 {
                     height: 32,
                     location: 'Route 216',
                     width: 32,
-                    x: 7.24,
-                    y: 26.32,
+                    x: 10.53,
+                    y: 21.79,
                 },
                 {
                     height: 48,
@@ -146,7 +273,7 @@ const MT_CORONET: Location = {
                     subarea: 'B1F',
                     width: 32,
                     x: 47.04,
-                    y: 84.21,
+                    y: 77.82,
                 },
             ],
             encountersKey: 'mt-coronet-1f-route-216',
@@ -156,6 +283,38 @@ const MT_CORONET: Location = {
             name: '2F',
             map: mtCoronet2f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 10.94, y: 49.22 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-potion',
+                    x: 73.44,
+                    y: 58.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rock-slide',
+                    x: 10.94,
+                    y: 86.72,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 42.19,
+                    y: 94.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-revive',
+                    x: 79.69,
+                    y: 17.97,
+                },
+                { count: 1, hidden: true, slug: 'ether', x: 51.56, y: 55.47 },
+            ],
             transitions: [
                 {
                     height: 48,
@@ -196,6 +355,15 @@ const MT_CORONET: Location = {
             name: '3F',
             map: mtCoronet3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'super-repel',
+                    x: 9.98,
+                    y: 16.67,
+                },
+            ],
             transitions: [
                 {
                     height: 48,
@@ -241,6 +409,24 @@ const MT_CORONET: Location = {
             name: 'Exterior',
             map: mtCoronetExterior,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: true, slug: 'stardust', x: 69.17, y: 16.3 },
+                { count: 1, hidden: true, slug: 'nugget', x: 74.17, y: 22.83 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-potion',
+                    x: 22.5,
+                    y: 64.13,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-heal',
+                    x: 52.5,
+                    y: 72.83,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -274,6 +460,39 @@ const MT_CORONET: Location = {
             name: '4F',
             map: mtCoronet4f,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                { count: 1, hidden: true, slug: 'revive', x: 8.59, y: 20.31 },
+                { count: 1, hidden: true, slug: 'ether', x: 24.22, y: 7.81 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'escape-rope',
+                    x: 36.72,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 41.41,
+                    y: 57.81,
+                },
+                { count: 1, hidden: true, slug: 'pp-up', x: 46.09, y: 76.56 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 60.16,
+                    y: 45.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stone-plate',
+                    x: 92.97,
+                    y: 10.94,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -324,6 +543,37 @@ const MT_CORONET: Location = {
             name: 'Summit',
             map: mtCoronetSummit,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 66.94,
+                    y: 83.76,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 71.77, y: 89.41 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'big-mushroom',
+                    x: 54.03,
+                    y: 17.88,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 34.68,
+                    y: 36.71,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 70.16,
+                    y: 32.94,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -355,6 +605,38 @@ const MT_CORONET: Location = {
             name: 'Tunnel',
             map: mtCoronetTunnel,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 17.19,
+                    y: 11.72,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 35.94, y: 16.41 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 51.56,
+                    y: 55.47,
+                },
+                { count: 1, hidden: true, slug: 'revive', x: 60.94, y: 61.72 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-ether',
+                    x: 79.69,
+                    y: 88.28,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'big-mushroom',
+                    x: 64.06,
+                    y: 91.41,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -397,6 +679,16 @@ const MT_CORONET: Location = {
             name: '5F',
             map: mtCoronet5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-potion',
+                    x: 71.43,
+                    y: 62.22,
+                },
+                { count: 1, hidden: true, slug: 'stardust', x: 61.9, y: 90.67 },
+            ],
             transitions: [
                 {
                     height: 32,

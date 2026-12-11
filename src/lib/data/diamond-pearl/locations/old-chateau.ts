@@ -15,6 +15,15 @@ const OLD_CHATEAU: Location = {
             name: 'Entrance',
             map: oldChateauEntrance,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'old-gateau',
+                    x: 12.3,
+                    y: 41.63,
+                },
+            ],
             encountersKey: 'old-chateau-entrance',
             methodSplits: WALKING_MAYLENE,
             transitions: [
@@ -48,6 +57,15 @@ const OLD_CHATEAU: Location = {
             name: 'Dining Room',
             map: oldChateauDiningRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'antidote',
+                    x: 15.82,
+                    y: 25.62,
+                },
+            ],
             encountersKey: 'old-chateau-dining-room',
             methodSplits: WALKING_MAYLENE,
             transitions: [
@@ -65,6 +83,22 @@ const OLD_CHATEAU: Location = {
             name: 'Bedrooms',
             map: oldChateauBedrooms,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dread-plate',
+                    x: 8.06,
+                    y: 26.75,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'substitute',
+                    x: 88.84,
+                    y: 26.75,
+                },
+            ],
             encountersKey: 'old-chateau-2f',
             transitions: [
                 {

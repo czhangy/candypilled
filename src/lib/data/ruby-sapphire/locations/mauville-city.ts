@@ -6,6 +6,15 @@ const MAUVILLE_CITY: Location = {
     name: 'Mauville City',
     map: mauvilleCity,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'x-speed', x: 71.25, y: 97.5 },
+        { count: 1, npc: true, slug: 'basement-key', x: 73.75, y: 46.72 },
+        { count: 1, npc: true, slug: 'thunderbolt', x: 73.75, y: 46.72 },
+        { count: 1, hidden: false, slug: 'mach-bike', x: 86.88, y: 27.5 },
+        { count: 1, hidden: false, slug: 'acro-bike', x: 90.62, y: 27.5 },
+        { count: 1, hidden: false, slug: 'rock-smash', x: 81.25, y: 72.5 },
+        { count: 1, hidden: false, slug: 'coin-case', x: 48.75, y: 72.5 },
+    ],
     shops: [
         {
             currency: 'money',

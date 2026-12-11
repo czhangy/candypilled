@@ -6,6 +6,11 @@ const ROUTE_102: Location = {
     name: 'Route 102',
     map: route102,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'potion', x: 23, y: 77.5 },
+        { count: 2, hidden: false, slug: 'oran-berry', x: 49, y: 12.5 },
+        { count: 2, hidden: false, slug: 'pecha-berry', x: 51, y: 12.5 },
+    ],
     encountersKey: 'hoenn-route-102',
     methodSplits: [
         { method: EncounterMethod.GoodRod, split: 'Winona' },

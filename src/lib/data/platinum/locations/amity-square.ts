@@ -6,6 +6,12 @@ const AMITY_SQUARE: Location = {
     name: 'Amity Square',
     map: amitySquare,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'attract', x: 58.59, y: 32.03 },
+        { count: 1, hidden: false, slug: 'secret-power', x: 42.97, y: 57.03 },
+        { count: 1, hidden: false, slug: 'spooky-plate', x: 71.09, y: 66.41 },
+        { count: 1, hidden: false, slug: 'amulet-coin', x: 64.84, y: 14.84 },
+    ],
     transitions: [
         {
             direction: 'down',

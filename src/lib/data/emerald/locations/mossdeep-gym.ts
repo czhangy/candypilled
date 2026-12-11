@@ -7,6 +7,7 @@ const MOSSDEEP_GYM: Location = {
     name: 'Mossdeep Gym',
     map: mossdeepGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-tate-and-liza', count: 1, slug: 'calm-mind' }],
     battles: [
         {
             battleKey: 'psychic-m-preston',

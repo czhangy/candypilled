@@ -1,11 +1,31 @@
 import { spearPillar } from '@/lib/data/diamond-pearl/maps';
-import { MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SPEAR_PILLAR: Location = {
     name: 'Spear Pillar',
     map: spearPillar,
     mapAnchor: MapAnchor.Bottom,
+    encountersKey: 'spear-pillar',
+    methodSplits: [{ method: EncounterMethod.Static, split: 'Volkner' }],
+    items: [
+        {
+            count: 1,
+            game: 'Diamond',
+            hidden: false,
+            slug: 'adamant-orb',
+            x: 49.57,
+            y: 14.66,
+        },
+        {
+            count: 1,
+            game: 'Pearl',
+            hidden: false,
+            slug: 'lustrous-orb',
+            x: 49.57,
+            y: 14.66,
+        },
+    ],
     tagPartner: [{ battleKey: 'pkmn-trainer-barry-spear-pillar-tag' }],
     battles: [
         {

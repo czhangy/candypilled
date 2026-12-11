@@ -1,5 +1,5 @@
 import { route211East, route211West } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_211: Location = {
@@ -9,6 +9,16 @@ const ROUTE_211: Location = {
             name: 'West',
             map: route211West,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'great-ball',
+                    x: 10.94,
+                    y: 29.69,
+                },
+                { count: 1, hidden: false, slug: 'taunt', x: 51.56, y: 73.44 },
+            ],
             transitions: [
                 {
                     direction: 'left',
@@ -53,6 +63,40 @@ const ROUTE_211: Location = {
             name: 'East',
             map: route211East,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'psychic', x: 26.56, y: 7.81 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 60.94,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'aspear-berry',
+                    x: 64.06,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'iapapa-berry',
+                    x: 67.19,
+                    y: 39.06,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'grepa-berry',
+                    x: 70.31,
+                    y: 39.06,
+                },
+                { count: 1, hidden: false, slug: 'carbos', x: 54.69, y: 73.44 },
+                { count: 1, hidden: true, slug: 'calcium', x: 48.44, y: 7.81 },
+                { count: 1, npc: true, slug: 'psych-up', x: 45.41, y: 53.32 },
+            ],
             transitions: [
                 {
                     direction: 'right',
@@ -73,36 +117,6 @@ const ROUTE_211: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-211-east-towards-celestic-town',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aspear-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'iapapa-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'grepa-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Byron' },
                 { method: EncounterMethod.HoneyTree, split: 'Byron' },

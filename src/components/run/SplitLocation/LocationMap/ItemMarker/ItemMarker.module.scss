@@ -1,0 +1,39 @@
+@use '@/styles/constants' as *;
+@use '@/styles/mixins' as *;
+
+// Hover-only, so unlike the clickable markers it doesn't pulse, and it shows
+// the help cursor rather than the pointer.
+.item-marker {
+    background: $background;
+    border: 2px solid var(--accent-color);
+    border-radius: 50%;
+    box-shadow: $marker-ring;
+    cursor: help;
+    height: 24px;
+    left: var(--x);
+    position: absolute;
+    top: var(--y);
+    transform: translate(-50%, -50%);
+    width: 24px;
+
+    .item-marker__sprite {
+        display: block;
+        height: 100%;
+        pointer-events: none;
+        width: 100%;
+    }
+
+    .item-marker__tooltip {
+        @include marker-tooltip;
+    }
+
+    // Dashed and dimmer, for an item that isn't visible in the overworld.
+    &--hidden {
+        border-style: dashed;
+        opacity: 0.85;
+
+        .item-marker__sprite {
+            opacity: 0.75;
+        }
+    }
+}

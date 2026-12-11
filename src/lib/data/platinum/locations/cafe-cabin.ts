@@ -6,6 +6,13 @@ const CAFE_CABIN: Location = {
     name: 'Café Cabin',
     map: cafeCabin,
     mapAnchor: MapAnchor.Center,
+    shops: [
+        {
+            currency: 'money',
+            items: [{ cost: 500, slug: 'moomoo-milk' }],
+            name: 'Café Counter',
+        },
+    ],
     battles: [
         {
             battleKey: 'waitress-kati',

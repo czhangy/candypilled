@@ -69,3 +69,14 @@ export const GEN_3_TRUE_DOUBLE_WIDTH = 38;
 // Marker height for a Gen 3 true-double or tag battle whose trainer-name
 // label wraps to two lines.
 export const GEN_3_TRUE_DOUBLE_HEIGHT = 42;
+
+// The box drawn over a trainer or NPC sprite, per generation since sprite art
+// scale differs. Gen 5 has no games onboarded yet, so it uses Gen 4's size.
+export const SPRITE_MARKER_SIZE_BY_GENERATION: Record<
+    number,
+    { width: number; height: number }
+> = {
+    3: { width: 19, height: 25 },
+    4: { width: 19, height: 28 },
+    5: { width: 19, height: 28 },
+};

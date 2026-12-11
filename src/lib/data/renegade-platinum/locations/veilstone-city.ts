@@ -2,7 +2,7 @@ import {
     veilstoneCity,
     veilstoneCityPokemonCenter,
 } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const VEILSTONE_CITY: Location = {
@@ -37,29 +37,6 @@ const VEILSTONE_CITY: Location = {
                         { cost: 2000, slug: 'deep-sea-scale' },
                     ],
                     name: 'Prize Exchange',
-                },
-            ],
-            items: [
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from NPC',
-                    slug: 'coin-case',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from NPC',
-                    slug: 'embargo',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Ground',
-                    slug: 'dark-pulse',
                 },
             ],
             tagPartner: [

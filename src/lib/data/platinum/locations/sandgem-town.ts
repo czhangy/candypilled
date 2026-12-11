@@ -6,6 +6,7 @@ const SANDGEM_TOWN: Location = {
     name: 'Sandgem Town',
     map: sandgemTown,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, npc: true, slug: 'return', x: 26.66, y: 34.57 }],
     shops: [
         {
             currency: 'money',

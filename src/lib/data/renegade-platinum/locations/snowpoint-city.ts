@@ -1,6 +1,6 @@
 import { snowpointCity } from '@/lib/data/renegade-platinum/maps';
 import { GEN_4_TRUE_DOUBLE_WIDTH } from '@/lib/static/constants';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SNOWPOINT_CITY: Location = {
@@ -50,29 +50,6 @@ const SNOWPOINT_CITY: Location = {
                 { cost: 10000, slug: 'up-grade' },
             ],
             name: 'Evolution Item Seller',
-        },
-    ],
-    items: [
-        {
-            category: ItemCategory.KeyItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from NPC',
-            slug: 'super-rod',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Candice',
-            slug: 'avalanche',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Candice',
-            slug: 'rock-climb',
         },
     ],
     battles: [

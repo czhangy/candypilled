@@ -1,6 +1,7 @@
 import { ITEMS } from '@/lib/data/items';
 import { MOVES } from '@/lib/data/moves';
 import { POKEMON } from '@/lib/data/pokemon';
+import { ITEMS as RENEGADE_PLATINUM_ITEMS } from '@/lib/data/renegade-platinum/items';
 import {
     MOVE_OVERRIDES,
     MOVES as RENEGADE_PLATINUM_MOVES,
@@ -19,14 +20,11 @@ export const VANILLA_DATA_SOURCE: GameDataSource = {
     usesGen6TypeChart: false,
 };
 
-// Items are unchanged from vanilla Platinum (confirmed — no override table
-// needed), so this data source reuses vanilla ITEMS directly rather than
-// carrying its own copy.
-/** Renegade Platinum's Pokémon/move dataset: vanilla Platinum patched by this hack's own sparse diffs. */
+/** Renegade Platinum's Pokémon/move/item dataset: vanilla Platinum patched by this hack's own sparse diffs. */
 export const RENEGADE_PLATINUM_DATA_SOURCE: GameDataSource = {
     pokemon: RENEGADE_PLATINUM_POKEMON,
     moves: RENEGADE_PLATINUM_MOVES,
-    items: ITEMS,
+    items: RENEGADE_PLATINUM_ITEMS,
     usesGen6TypeChart: true,
     overrides: {
         pokemon: POKEMON_OVERRIDES,

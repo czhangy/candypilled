@@ -30,7 +30,6 @@ import RunHelpers from '@/lib/utils/RunHelpers';
 import SettingsHelpers from '@/lib/utils/SettingsHelpers';
 import SplitHelpers from '@/lib/utils/SplitHelpers';
 import EncounterTable from './EncounterTable/EncounterTable';
-import ItemTable from './ItemTable/ItemTable';
 import LocationMap from './LocationMap/LocationMap';
 import PokedexTile from './PokedexTile/PokedexTile';
 import ShopTable from './ShopTable/ShopTable';
@@ -113,6 +112,13 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
         }
         return map as StaticImageData;
     };
+
+    const filterItems = (items: LocationItem[]): LocationItem[] =>
+        items.filter(
+            (item) =>
+                (!('gender' in item) || item.gender === run.gender) &&
+                (!('game' in item) || item.game === game.name)
+        );
 
     const getDefaultSelectedBattle = (
         subareaIndex: number
@@ -412,7 +418,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
             encounters: subarea.encountersKey
                 ? game.encounters[subarea.encountersKey]
                 : undefined,
-            items: subarea.items ?? [],
+            items: filterItems(subarea.items ?? []),
             methodSplits: subarea.methodSplits ?? [],
             shops: subarea.shops ?? [],
             transitions: BattleHelpers.filterByGame(
@@ -439,7 +445,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
             encounters: location.encountersKey
                 ? game.encounters[location.encountersKey]
                 : undefined,
-            items: location.items ?? [],
+            items: filterItems(location.items ?? []),
             methodSplits: location.methodSplits ?? [],
             shops: location.shops ?? [],
             transitions: BattleHelpers.filterByGame(
@@ -516,10 +522,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
     const visibleEncounters = allEncountersHidden
         ? undefined
         : section.encounters;
-    const hasLeftColumn =
-        !!visibleEncounters ||
-        section.items.length > 0 ||
-        section.tutorMoves.length > 0;
+    const hasLeftColumn = !!visibleEncounters || section.tutorMoves.length > 0;
     const displayedSpecies = speciesOverride ?? selectedEncounter?.species;
     const hasRightColumn = !!displayedSpecies || section.shops.length > 0;
     const hasLowerSection = hasLeftColumn || hasRightColumn;
@@ -608,6 +611,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                                             : undefined
                                     }
                                     isTagPartnerSelected={isTagPartnerSelected}
+                                    items={section.items}
                                     map={section.map}
                                     mapAnchor={
                                         section.mapAnchor ?? MapAnchor.Center
@@ -693,16 +697,6 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
                                                         selectedEncounter?.species
                                                     }
                                                 />
-                                            )}
-                                            {section.items.length > 0 && (
-                                                <div className={styles.items}>
-                                                    <ItemTable
-                                                        dataSource={
-                                                            game.dataSource
-                                                        }
-                                                        items={section.items}
-                                                    />
-                                                </div>
                                             )}
                                             {section.tutorMoves.length > 0 && (
                                                 <div className={styles.tutors}>

@@ -3,12 +3,7 @@ import {
     GEN_4_TRUE_DOUBLE_HEIGHT,
     GEN_4_TRUE_DOUBLE_WIDTH,
 } from '@/lib/static/constants';
-import {
-    EncounterMethod,
-    FieldCondition,
-    ItemCategory,
-    MapAnchor,
-} from '@/lib/static/enums';
+import { EncounterMethod, FieldCondition, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_210: Location = {
@@ -18,6 +13,59 @@ const ROUTE_210: Location = {
             name: 'South',
             map: route210South,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-repel',
+                    x: 7.81,
+                    y: 3.91,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-repel',
+                    x: 32.81,
+                    y: 35.16,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'aspear-berry',
+                    x: 82.81,
+                    y: 80.47,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'aspear-berry',
+                    x: 85.94,
+                    y: 80.47,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'razz-berry',
+                    x: 89.06,
+                    y: 80.47,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pinap-berry',
+                    x: 92.19,
+                    y: 80.47,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 67.19,
+                    y: 49.22,
+                },
+                { count: 1, npc: true, slug: 'roost', x: 70.41, y: 56.35 },
+                { count: 1, npc: true, slug: 'old-charm', x: 54.79, y: 20.41 },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -53,29 +101,6 @@ const ROUTE_210: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-210-south-towards-solaceon-town',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aspear-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'razz-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pinap-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Maylene' },
                 { method: EncounterMethod.HoneyTree, split: 'Maylene' },
@@ -119,6 +144,121 @@ const ROUTE_210: Location = {
             name: 'North',
             map: route210North,
             mapAnchor: MapAnchor.BottomRight,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'nest-ball',
+                    x: 99.48,
+                    y: 53.91,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'hyper-potion',
+                    x: 85.94,
+                    y: 83.59,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-heal',
+                    x: 72.4,
+                    y: 96.09,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 78.65,
+                    y: 78.91,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'hyper-potion',
+                    x: 90.1,
+                    y: 92.97,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 97.4,
+                    y: 77.34,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'smoke-ball',
+                    x: 49.48,
+                    y: 36.72,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wave-incense',
+                    x: 18.23,
+                    y: 33.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shadow-ball',
+                    x: 14.06,
+                    y: 44.53,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sitrus-berry',
+                    x: 13.02,
+                    y: 13.28,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'chesto-berry',
+                    x: 14.06,
+                    y: 13.28,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wiki-berry',
+                    x: 15.1,
+                    y: 13.28,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'aguav-berry',
+                    x: 16.15,
+                    y: 13.28,
+                },
+                { count: 1, hidden: false, slug: 'zinc', x: 85.94, y: 22.66 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'red-shard',
+                    x: 74.48,
+                    y: 38.28,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'shiny-stone',
+                    x: 70.31,
+                    y: 21.09,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'meadow-plate',
+                    x: 48.44,
+                    y: 11.72,
+                },
+            ],
             tutorMoves: [
                 {
                     shards: { blue: 0, green: 0, red: 0, yellow: 0 },
@@ -146,36 +286,6 @@ const ROUTE_210: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-210-west-towards-celestic-town',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'sitrus-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'chesto-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'wiki-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aguav-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
                 { method: EncounterMethod.Grass, split: 'Byron' },

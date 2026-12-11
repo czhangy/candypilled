@@ -6,6 +6,11 @@ const ROUTE_128: Location = {
     name: 'Route 128',
     map: route128,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: true, slug: 'heart-scale', x: 41.25, y: 23.75 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 47.92, y: 53.75 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 26.25, y: 83.75 },
+    ],
     encountersKey: 'hoenn-route-128',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

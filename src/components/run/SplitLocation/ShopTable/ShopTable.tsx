@@ -1,9 +1,9 @@
 import { Fragment, useState } from 'react';
 import Image from 'next/image';
-import PanelGroupRow from '@/components/run/SplitLocation/PanelGroupRow/PanelGroupRow';
 import PanelTable from '@/components/run/SplitLocation/PanelTable/PanelTable';
 import { GameDataSource, Shop, ShopCurrency } from '@/lib/static/types';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
+import PanelGroupRow from './PanelGroupRow/PanelGroupRow';
 import styles from './ShopTable.module.scss';
 
 type ShopTableProps = {
@@ -25,6 +25,12 @@ const ShopTable: React.FC<ShopTableProps> = ({ dataSource, shops }) => {
 
     const ITEM_ICON_SIZE = 24;
 
+    const CURRENCY_LABELS: Record<Exclude<ShopCurrency, 'money'>, string> = {
+        ash: 'Ash',
+        coins: 'Coins',
+        powder: 'Powder',
+    };
+
     // -------------------------------------------------------------------------
     // STATE
     // -------------------------------------------------------------------------
@@ -38,7 +44,7 @@ const ShopTable: React.FC<ShopTableProps> = ({ dataSource, shops }) => {
     const formatCost = (cost: number, currency: ShopCurrency): string =>
         currency === 'money'
             ? `₽${cost.toLocaleString('en-US')}`
-            : `${cost.toLocaleString('en-US')} Coins`;
+            : `${cost.toLocaleString('en-US')} ${CURRENCY_LABELS[currency]}`;
 
     const getRows = (shop: Shop): Row[] =>
         shop.items.flatMap((shopItem): Row[] => {

@@ -6,6 +6,10 @@ const SOOTOPOLIS_CITY: Location = {
     name: 'Sootopolis City',
     map: sootopolisCity,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 1, hidden: false, slug: 'brick-break', x: 15.83, y: 10.83 },
+        { count: 1, npc: true, slug: 'waterfall', x: 52.5, y: 30.57 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -31,6 +35,14 @@ const SOOTOPOLIS_CITY: Location = {
         { method: EncounterMethod.Surf, split: 'Juan' },
     ],
     transitions: [
+        {
+            height: 32,
+            location: 'Underwater',
+            subarea: 'Route 126',
+            width: 32,
+            x: 47.5,
+            y: 90,
+        },
         {
             height: 32,
             location: 'Cave of Origin',

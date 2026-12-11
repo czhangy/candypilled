@@ -83,6 +83,22 @@ const MIRAGE_TOWER: Location = {
             name: '4F',
             map: mirageTower4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'root-fossil',
+                    x: 42.31,
+                    y: 45,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'claw-fossil',
+                    x: 57.69,
+                    y: 45,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

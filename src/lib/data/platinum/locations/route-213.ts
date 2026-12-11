@@ -1,35 +1,38 @@
 import { route213 } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_213: Location = {
     name: 'Route 213',
     map: route213,
     mapAnchor: MapAnchor.Right,
-    encountersKey: 'sinnoh-route-213',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'aguav-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'rawst-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'iapapa-berry',
-        },
+        { count: 1, hidden: true, slug: 'max-revive', x: 54.69, y: 2.34 },
+        { count: 1, hidden: false, slug: 'aguav-berry', x: 17.19, y: 13.28 },
+        { count: 1, hidden: false, slug: 'rawst-berry', x: 18.23, y: 13.28 },
+        { count: 1, hidden: false, slug: 'rawst-berry', x: 19.27, y: 13.28 },
+        { count: 1, hidden: false, slug: 'iapapa-berry', x: 20.31, y: 13.28 },
+        { count: 1, hidden: false, slug: 'aerial-ace', x: 39.06, y: 49.22 },
+        { count: 1, hidden: false, slug: 'yellow-shard', x: 63.02, y: 28.91 },
+        { count: 1, hidden: false, slug: 'max-revive', x: 48.44, y: 80.47 },
+        { count: 1, hidden: false, slug: 'water-stone', x: 90.1, y: 58.59 },
+        { count: 1, hidden: false, slug: 'roar', x: 51.56, y: 41.41 },
+        { count: 1, hidden: false, slug: 'pp-up', x: 52.6, y: 17.97 },
+        { count: 1, hidden: false, slug: 'protein', x: 80.73, y: 21.09 },
+        { count: 1, hidden: true, slug: 'hp-up', x: 53.65, y: 30.47 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 85.94, y: 88.28 },
+        { count: 1, hidden: true, slug: 'pearl', x: 28.65, y: 64.84 },
+        { count: 1, hidden: true, slug: 'hyper-potion', x: 10.94, y: 39.84 },
+        { count: 1, hidden: true, slug: 'pearl', x: 40.1, y: 53.91 },
+        { count: 1, hidden: true, slug: 'pearl', x: 65.1, y: 47.66 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 77.6, y: 49.22 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 45.31, y: 88.28 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 22.4, y: 71.09 },
+        { count: 1, hidden: true, slug: 'suite-key', x: 68.23, y: 19.53 },
+        { count: 1, hidden: false, slug: 'trick-room', x: 64.06, y: 8.59 },
+        { count: 1, hidden: false, slug: 'max-revive', x: 75.52, y: 8.59 },
     ],
+    encountersKey: 'sinnoh-route-213',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },
         { method: EncounterMethod.OldRod, split: 'Wake' },

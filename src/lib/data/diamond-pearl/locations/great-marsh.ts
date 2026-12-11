@@ -29,6 +29,23 @@ const GREAT_MARSH: Location = {
             name: 'Area 1',
             map: greatMarshArea1,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-repel',
+                    x: 64.06,
+                    y: 1.56,
+                },
+                { count: 1, hidden: false, slug: 'potion', x: 70.31, y: 54.69 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 7.81,
+                    y: 20.31,
+                },
+            ],
             encountersKey: 'great-marsh-area-1',
             methodSplits: MARSH_WATER_MAYLENE,
             transitions: [
@@ -56,6 +73,22 @@ const GREAT_MARSH: Location = {
             name: 'Area 2',
             map: greatMarshArea2,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'great-ball',
+                    x: 39.06,
+                    y: 14.06,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'toxic-plate',
+                    x: 70.31,
+                    y: 10.94,
+                },
+            ],
             encountersKey: 'great-marsh-area-2',
             methodSplits: MARSH_WATER_MAYLENE,
             transitions: [
@@ -83,6 +116,16 @@ const GREAT_MARSH: Location = {
             name: 'Area 3',
             map: greatMarshArea3,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'honey', x: 10.94, y: 23.44 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 48.44,
+                    y: 48.44,
+                },
+            ],
             encountersKey: 'great-marsh-area-3',
             methodSplits: MARSH_WATER_MAYLENE,
             transitions: [
@@ -119,6 +162,23 @@ const GREAT_MARSH: Location = {
             name: 'Area 4',
             map: greatMarshArea4,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'poke-ball',
+                    x: 35.94,
+                    y: 23.44,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-potion',
+                    x: 82.81,
+                    y: 42.19,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 92.19, y: 48.44 },
+            ],
             encountersKey: 'great-marsh-area-4',
             methodSplits: MARSH_WATER_MAYLENE,
             transitions: [
@@ -155,6 +215,22 @@ const GREAT_MARSH: Location = {
             name: 'Area 5',
             map: greatMarshArea5,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'antidote',
+                    x: 51.56,
+                    y: 51.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-heal',
+                    x: 29.69,
+                    y: 39.06,
+                },
+            ],
             encountersKey: 'great-marsh-area-5',
             methodSplits: MARSH_LAND_MAYLENE,
             transitions: [
@@ -182,6 +258,23 @@ const GREAT_MARSH: Location = {
             name: 'Area 6',
             map: greatMarshArea6,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'paralyze-heal',
+                    x: 85.94,
+                    y: 29.69,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'hyper-potion',
+                    x: 85.94,
+                    y: 35.94,
+                },
+                { count: 1, npc: true, slug: 'defog', x: 32.91, y: 59.57 },
+            ],
             encountersKey: 'great-marsh-area-6',
             methodSplits: MARSH_WATER_MAYLENE,
             transitions: [

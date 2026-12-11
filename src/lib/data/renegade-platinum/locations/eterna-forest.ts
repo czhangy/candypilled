@@ -2,7 +2,7 @@ import {
     eternaForestExterior,
     eternaForestInterior,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ETERNA_FOREST: Location = {
@@ -13,29 +13,6 @@ const ETERNA_FOREST: Location = {
             map: eternaForestInterior,
             mapAnchor: MapAnchor.BottomLeft,
             encountersKey: 'eterna-forest',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Cheryl',
-                    slug: 'return',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'To the left of Bug Catchers',
-                    slug: 'net-ball',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'To the right of the Old Chateau',
-                    slug: 'shadow-claw',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },
@@ -123,50 +100,6 @@ const ETERNA_FOREST: Location = {
             map: eternaForestExterior,
             mapAnchor: MapAnchor.BottomLeft,
             encountersKey: 'eterna-forest',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In the rocky area, to the right',
-                    slug: 'sleep-talk',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'bluk-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'razz-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'cheri-berry',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'In the rocky area, to the left',
-                    slug: 'silver-powder',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },

@@ -18,6 +18,15 @@ const MAGMA_HIDEOUT: Location = {
             name: 'Entrance',
             map: magmaHideoutEntrance,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 9.46,
+                    y: 53.95,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-magma-hideout-2',
@@ -123,6 +132,22 @@ const MAGMA_HIDEOUT: Location = {
             name: 'B1F',
             map: magmaHideoutB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 43.88,
+                    y: 26.79,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 29.59,
+                    y: 23.21,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-magma-hideout-7',
@@ -168,6 +193,9 @@ const MAGMA_HIDEOUT: Location = {
             name: 'B2F',
             map: magmaHideoutB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'nugget', x: 33.93, y: 68.75 },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-magma-hideout-9',
@@ -211,6 +239,9 @@ const MAGMA_HIDEOUT: Location = {
             name: 'B3F',
             map: magmaHideoutB3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'pp-max', x: 22.92, y: 55.88 },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-magma-hideout-10',
@@ -233,6 +264,15 @@ const MAGMA_HIDEOUT: Location = {
             name: 'B4F',
             map: magmaHideoutB4f,
             mapAnchor: MapAnchor.Right,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-revive',
+                    x: 5.93,
+                    y: 26.79,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-magma-hideout-11',
@@ -283,6 +323,15 @@ const MAGMA_HIDEOUT: Location = {
             name: 'B5F',
             map: magmaHideoutB5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 28.79,
+                    y: 81.25,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

@@ -12,6 +12,9 @@ const SOOTOPOLIS_GYM: Location = {
             name: '1F',
             map: sootopolisGym1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { battleKey: 'leader-wallace', count: 1, slug: 'water-pulse' },
+            ],
             battles: [{ battleKey: 'leader-wallace', x: 50, y: 9.01 }],
             transitions: [
                 {

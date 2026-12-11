@@ -6,6 +6,7 @@ const SNOWPOINT_GYM: Location = {
     name: 'Snowpoint Gym',
     map: snowpointGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-candice', count: 1, slug: 'avalanche' }],
     battles: [
         {
             battleKey: 'ace-trainer-snow-f-brenna',

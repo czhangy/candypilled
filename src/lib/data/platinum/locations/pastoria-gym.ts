@@ -6,6 +6,7 @@ const PASTORIA_GYM: Location = {
     name: 'Pastoria Gym',
     map: pastoriaGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-wake', count: 1, slug: 'brine' }],
     battles: [
         {
             battleKey: 'tuber-m-jacky',

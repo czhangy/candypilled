@@ -2,7 +2,7 @@ import {
     route205North,
     route205South,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_205: Location = {
@@ -13,50 +13,6 @@ const ROUTE_205: Location = {
             map: route205South,
             mapAnchor: MapAnchor.Bottom,
             encountersKey: 'sinnoh-route-205-south',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'chesto-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Below Hiker Daniel',
-                    slug: 'bulk-up',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Under the bridge, to the right of the water',
-                    slug: 'destiny-knot',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.Surf, split: 'Byron' },
@@ -160,43 +116,6 @@ const ROUTE_205: Location = {
             map: route205North,
             mapAnchor: MapAnchor.Center,
             encountersKey: 'sinnoh-route-205-north',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'cheri-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-                {
-                    category: ItemCategory.EvolutionItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Below pond',
-                    slug: 'water-stone',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.Surf, split: 'Byron' },

@@ -7,8 +7,16 @@ const MOSSDEEP_GYM: Location = {
     name: 'Mossdeep Gym',
     map: mossdeepGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-tate-and-liza', count: 1, slug: 'calm-mind' }],
     transitions: [
-        { height: 32, location: 'Mossdeep City', width: 32, x: 50, y: 98.33 },
+        {
+            height: 32,
+            location: 'Mossdeep City',
+            subarea: 'City',
+            width: 32,
+            x: 50,
+            y: 98.33,
+        },
     ],
     battles: [
         { battleKey: 'psychic-m-preston', x: 12.5, y: 81.15 },

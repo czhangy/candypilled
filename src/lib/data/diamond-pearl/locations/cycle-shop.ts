@@ -6,6 +6,7 @@ const CYCLE_SHOP: Location = {
     name: 'Cycle Shop',
     map: cycleShop,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, npc: true, slug: 'bicycle', x: 16.98, y: 25.16 }],
     transitions: [
         { height: 32, location: 'Eterna City', width: 32, x: 42.92, y: 94.84 },
     ],

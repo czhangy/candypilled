@@ -13,6 +13,23 @@ const VICTORY_ROAD: Location = {
             name: '1F',
             map: victoryRoad1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 88.04,
+                    y: 58.89,
+                },
+                { count: 1, hidden: false, slug: 'pp-up', x: 81.52, y: 87.78 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 66.3,
+                    y: 87.78,
+                },
+            ],
             encountersKey: 'hoenn-victory-road-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Steven' }],
             battles: [
@@ -72,6 +89,22 @@ const VICTORY_ROAD: Location = {
             name: 'B1F',
             map: victoryRoadB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'psychic',
+                    x: 92.39,
+                    y: 27.42,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 70.65,
+                    y: 11.29,
+                },
+            ],
             encountersKey: 'hoenn-victory-road-b1f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Steven' },
@@ -145,6 +178,23 @@ const VICTORY_ROAD: Location = {
             name: 'B2F',
             map: victoryRoadB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-heal',
+                    x: 29.35,
+                    y: 27.42,
+                },
+                { count: 1, hidden: true, slug: 'elixir', x: 61.96, y: 17.74 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-repel',
+                    x: 81.52,
+                    y: 4.84,
+                },
+            ],
             encountersKey: 'hoenn-victory-road-b2f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Steven' },

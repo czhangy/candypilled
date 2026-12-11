@@ -21,6 +21,7 @@ import {
     BattleTrainer,
     Game,
     Location,
+    LocationItem,
     MapTransition,
     MethodSplit,
 } from '@/lib/static/types';
@@ -383,6 +384,46 @@ const getTransitionAreas = (game: Game): TransitionArea[] => {
     );
 };
 
+// An item needs a real slug. A field item must sit on its map; a battle
+// reward must point at a battle placed in the same location or subarea.
+const checkItems = (game: Game): string[] =>
+    game.locations.flatMap((location) =>
+        [location, ...(location.subareas ?? [])].flatMap((area) =>
+            (area.items ?? []).flatMap((item: LocationItem) => {
+                const label =
+                    area === location
+                        ? location.name
+                        : `${location.name} / ${area.name}`;
+                const prefix = `${label} item ${item.slug}`;
+                const violations: string[] = [];
+
+                if (!game.dataSource.items[item.slug]) {
+                    violations.push(`${prefix}: unknown item slug.`);
+                }
+                if ('battleKey' in item) {
+                    if (
+                        !(area.battles ?? []).some(
+                            (battle) => battle.battleKey === item.battleKey
+                        )
+                    ) {
+                        violations.push(
+                            `${prefix}: battle "${item.battleKey}" isn't placed in this area.`
+                        );
+                    }
+                } else if (
+                    item.x < 0 ||
+                    item.x > 100 ||
+                    item.y < 0 ||
+                    item.y > 100
+                ) {
+                    violations.push(`${prefix}: x/y is off the map.`);
+                }
+
+                return violations;
+            })
+        )
+    );
+
 const getTransitionLabel = (transition: MapTransition): string =>
     transition.subarea
         ? `${transition.location} / ${transition.subarea}`
@@ -538,6 +579,7 @@ const checkGame = (game: Game, games: Game[]): Report => {
             ...checkAiFlags(game),
             ...checkMoveAi(game),
             ...checkTransitions(game),
+            ...checkItems(game),
             ...(hasMetTable
                 ? checkMetLocations(game, config.unmappedLocations)
                 : []),

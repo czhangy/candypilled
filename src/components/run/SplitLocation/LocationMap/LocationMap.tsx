@@ -3,9 +3,19 @@
 import { useEffect, useRef, useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { MapAnchor } from '@/lib/static/enums';
-import { Battle, Game, MapTransition } from '@/lib/static/types';
+import {
+    Battle,
+    BattleRewardItem,
+    FieldItem,
+    Game,
+    LocationItem,
+    MapTransition,
+    NpcItem,
+} from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
+import ItemMarker from './ItemMarker/ItemMarker';
 import styles from './LocationMap.module.scss';
+import NpcItemMarker from './NpcItemMarker/NpcItemMarker';
 import TagPartnerButton from './TagPartnerButton/TagPartnerButton';
 import TrainerMarker from './TrainerMarker/TrainerMarker';
 import TransitionMarker from './TransitionMarker/TransitionMarker';
@@ -19,6 +29,7 @@ type LocationMapProps = {
     game: Game;
     id?: string;
     isTagPartnerSelected?: boolean;
+    items: LocationItem[];
     map: StaticImageData;
     mapAnchor: MapAnchor;
     onBattleClick: (battle: Battle) => void;
@@ -37,6 +48,7 @@ const LocationMap: React.FC<LocationMapProps> = ({
     game,
     id,
     isTagPartnerSelected,
+    items,
     map,
     mapAnchor,
     onBattleClick,
@@ -144,10 +156,26 @@ const LocationMap: React.FC<LocationMapProps> = ({
         }
     };
 
+    const isFieldItem = (item: LocationItem): item is FieldItem =>
+        'hidden' in item;
+
+    const isNpcItem = (item: LocationItem): item is NpcItem => 'npc' in item;
+
+    const isBattleRewardItem = (item: LocationItem): item is BattleRewardItem =>
+        'battleKey' in item;
+
     // -------------------------------------------------------------------------
     // RENDERING
     // -------------------------------------------------------------------------
 
+    const fieldItems = items.filter(isFieldItem);
+    // One NPC can hand over several items, so those sharing a spot share a box.
+    const npcItemsBySpot = new Map<string, NpcItem[]>();
+    items.filter(isNpcItem).forEach((item) => {
+        const spot = `${item.x}-${item.y}`;
+        npcItemsBySpot.set(spot, [...(npcItemsBySpot.get(spot) ?? []), item]);
+    });
+    const rewardItems = items.filter(isBattleRewardItem);
     const hasMeasuredViewport =
         viewportSize.width > 0 || viewportSize.height > 0;
     // Both axes reserve EDGE_BUFFER_PX on each end for marker bleed (see
@@ -312,6 +340,22 @@ const LocationMap: React.FC<LocationMapProps> = ({
                             transition={transition}
                         />
                     ))}
+                    {fieldItems.map((item) => (
+                        <ItemMarker
+                            game={game}
+                            item={item}
+                            key={`${item.slug}-${item.x}-${item.y}`}
+                        />
+                    ))}
+                    {Array.from(npcItemsBySpot, ([spot, spotItems]) => (
+                        <NpcItemMarker
+                            game={game}
+                            items={spotItems}
+                            key={spot}
+                            mapHeight={map.height}
+                            mapWidth={map.width}
+                        />
+                    ))}
                     {battles.map((battle) => (
                         <TrainerMarker
                             game={game}
@@ -320,6 +364,9 @@ const LocationMap: React.FC<LocationMapProps> = ({
                             mapHeight={map.height}
                             mapWidth={map.width}
                             onClick={onBattleClick}
+                            rewardItems={rewardItems.filter(
+                                (item) => item.battleKey === battle.battleKey
+                            )}
                             trainer={battle}
                         />
                     ))}

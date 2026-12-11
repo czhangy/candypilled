@@ -151,16 +151,12 @@
 
                     // Two columns only at the page's full width, where the
                     // evolution line fits; any narrower, stack to one column
-                    // with the Pokédex between encounters and items.
+                    // with the Pokédex between encounters and shops.
                     @media (width < $max-content-width) {
                         grid-template-columns: 1fr;
 
                         .left-column {
                             display: contents;
-
-                            .items {
-                                order: 2;
-                            }
 
                             .tutors {
                                 order: 4;

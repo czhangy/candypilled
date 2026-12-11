@@ -1,29 +1,20 @@
 import { floaromaMeadow } from '@/lib/data/renegade-platinum/maps';
 import { GEN_4_TRUE_DOUBLE_WIDTH } from '@/lib/static/constants';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const FLOAROMA_MEADOW: Location = {
     name: 'Floaroma Meadow',
     map: floaromaMeadow,
     mapAnchor: MapAnchor.BottomLeft,
-    encountersKey: 'floaroma-meadow',
-    items: [
+    shops: [
         {
-            category: ItemCategory.KeyItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Honey Man',
-            slug: 'works-key',
-        },
-        {
-            category: ItemCategory.Consumable,
-            count: 1,
-            hidden: false,
-            method: 'Buy from Honey Man',
-            slug: 'honey',
+            currency: 'money',
+            items: [{ cost: 100, slug: 'honey' }],
+            name: 'Honey Man',
         },
     ],
+    encountersKey: 'floaroma-meadow',
     methodSplits: [{ method: EncounterMethod.HoneyTree, split: 'Gardenia' }],
     battles: [
         {

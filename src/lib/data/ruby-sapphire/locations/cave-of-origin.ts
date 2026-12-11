@@ -116,6 +116,15 @@ const CAVE_OF_ORIGIN: Location = {
             name: 'B3F',
             map: caveOfOriginB3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'waterfall',
+                    x: 34.21,
+                    y: 26.19,
+                },
+            ],
             encountersKey: 'cave-of-origin-b3f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Wallace' }],
             transitions: [

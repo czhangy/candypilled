@@ -4,7 +4,7 @@ import {
     jubilifeTv3f,
     jubilifeTv4f,
 } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const JUBILIFE_TV: Location = {
@@ -14,15 +14,6 @@ const JUBILIFE_TV: Location = {
             name: '1F',
             map: jubilifeTv1f,
             mapAnchor: MapAnchor.Center,
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Idol',
-                    slug: 'facade',
-                },
-            ],
             transitions: [
                 {
                     height: 32,

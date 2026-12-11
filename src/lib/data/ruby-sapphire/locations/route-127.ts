@@ -6,6 +6,10 @@ const ROUTE_127: Location = {
     name: 'Route 127',
     map: route127,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'zinc', x: 13.12, y: 9.38 },
+        { count: 1, hidden: false, slug: 'carbos', x: 80.62, y: 49.38 },
+    ],
     encountersKey: 'hoenn-route-127',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },
@@ -27,6 +31,7 @@ const ROUTE_127: Location = {
             direction: 'up',
             height: 20,
             location: 'Mossdeep City',
+            subarea: 'City',
             width: 1280,
             x: 50,
             y: -0.78,

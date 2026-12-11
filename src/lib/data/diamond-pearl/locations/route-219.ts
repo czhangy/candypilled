@@ -6,6 +6,10 @@ const ROUTE_219: Location = {
     name: 'Route 219',
     map: route219,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'antidote', x: 29.69, y: 42.19 },
+        { count: 1, hidden: true, slug: 'super-potion', x: 48.44, y: 79.69 },
+    ],
     encountersKey: 'sinnoh-route-219',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },

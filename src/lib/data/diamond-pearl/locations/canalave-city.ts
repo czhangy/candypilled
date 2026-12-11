@@ -6,6 +6,11 @@ const CANALAVE_CITY: Location = {
     name: 'Canalave City',
     map: canalaveCity,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 1, hidden: false, slug: 'u-turn', x: 7.81, y: 91.41 },
+        { count: 1, hidden: true, slug: 'pearl', x: 29.69, y: 82.03 },
+        { count: 1, hidden: false, slug: 'skill-swap', x: 70.31, y: 69.53 },
+    ],
     shops: [
         {
             currency: 'money',

@@ -82,6 +82,9 @@ const SUNYSHORE_GYM: Location = {
             name: 'Room 3',
             map: sunyshoreGymRoom3,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { battleKey: 'leader-volkner', count: 1, slug: 'charge-beam' },
+            ],
             transitions: [
                 {
                     height: 32,
