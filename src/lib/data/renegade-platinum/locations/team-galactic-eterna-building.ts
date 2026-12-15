@@ -65,6 +65,15 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '2F',
             map: teamGalacticEternaBuilding2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'thunder-wave',
+                    x: 8.08,
+                    y: 96.15,
+                },
+            ],
             battles: [
                 {
                     battleKey:
@@ -118,6 +127,15 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '3F',
             map: teamGalacticEternaBuilding3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wise-glasses',
+                    x: 43.18,
+                    y: 34.46,
+                },
+            ],
             battles: [
                 {
                     battleKey:
@@ -170,6 +188,29 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '4F',
             map: teamGalacticEternaBuilding4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'reflect',
+                    x: 38.75,
+                    y: 37.35,
+                },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'light-screen',
+                    x: 34.19,
+                    y: 37.35,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'secret-key',
+                    x: 93.45,
+                    y: 27.71,
+                },
+            ],
             encountersKey: 'team-galactic-eterna-building-4f',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Fantina' }],
             battles: [

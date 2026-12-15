@@ -8,8 +8,8 @@ const TWINLEAF_TOWN: Location = {
     mapAnchor: MapAnchor.Center,
     items: [
         { count: 1, hidden: true, slug: 'odd-keystone', x: 35.94, y: 92.19 },
-        { count: 1, hidden: false, slug: 'journal', x: 61.72, y: 67.19 },
-        { count: 1, hidden: false, slug: 'parcel', x: 66.41, y: 67.19 },
+        { count: 1, hidden: false, slug: 'journal', x: 64.06, y: 67.19 },
+        { count: 1, hidden: false, slug: 'parcel', x: 64.06, y: 67.19 },
     ],
     encountersKey: 'twinleaf-town',
     methodSplits: [

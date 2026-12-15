@@ -13,7 +13,7 @@ import {
     NpcItem,
 } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
-import ItemMarker from './ItemMarker/ItemMarker';
+import ItemStackMarker from './ItemStackMarker/ItemStackMarker';
 import styles from './LocationMap.module.scss';
 import NpcItemMarker from './NpcItemMarker/NpcItemMarker';
 import TagPartnerButton from './TagPartnerButton/TagPartnerButton';
@@ -156,6 +156,17 @@ const LocationMap: React.FC<LocationMapProps> = ({
         }
     };
 
+    const groupBySpot = <Item extends FieldItem | NpcItem>(
+        spotted: Item[]
+    ): Map<string, Item[]> => {
+        const bySpot = new Map<string, Item[]>();
+        spotted.forEach((item: Item) => {
+            const spot = `${item.x}-${item.y}`;
+            bySpot.set(spot, [...(bySpot.get(spot) ?? []), item]);
+        });
+        return bySpot;
+    };
+
     const isFieldItem = (item: LocationItem): item is FieldItem =>
         'hidden' in item;
 
@@ -168,13 +179,10 @@ const LocationMap: React.FC<LocationMapProps> = ({
     // RENDERING
     // -------------------------------------------------------------------------
 
-    const fieldItems = items.filter(isFieldItem);
+    // Items behind one door share a spot, so they share a block.
+    const fieldItemsBySpot = groupBySpot(items.filter(isFieldItem));
     // One NPC can hand over several items, so those sharing a spot share a box.
-    const npcItemsBySpot = new Map<string, NpcItem[]>();
-    items.filter(isNpcItem).forEach((item) => {
-        const spot = `${item.x}-${item.y}`;
-        npcItemsBySpot.set(spot, [...(npcItemsBySpot.get(spot) ?? []), item]);
-    });
+    const npcItemsBySpot = groupBySpot(items.filter(isNpcItem));
     const rewardItems = items.filter(isBattleRewardItem);
     const hasMeasuredViewport =
         viewportSize.width > 0 || viewportSize.height > 0;
@@ -340,11 +348,11 @@ const LocationMap: React.FC<LocationMapProps> = ({
                             transition={transition}
                         />
                     ))}
-                    {fieldItems.map((item) => (
-                        <ItemMarker
+                    {Array.from(fieldItemsBySpot, ([spot, spotItems]) => (
+                        <ItemStackMarker
                             game={game}
-                            item={item}
-                            key={`${item.slug}-${item.x}-${item.y}`}
+                            items={spotItems}
+                            key={spot}
                         />
                     ))}
                     {Array.from(npcItemsBySpot, ([spot, spotItems]) => (

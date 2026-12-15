@@ -36,6 +36,15 @@ const LAKE_VERITY: Location = {
             name: 'Post-Byron',
             map: lakeVerityPostGalactic,
             mapAnchor: MapAnchor.BottomRight,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'fire-blast',
+                    x: 39.84,
+                    y: 85.16,
+                },
+            ],
             encountersKey: 'lake-verity',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Candice' },

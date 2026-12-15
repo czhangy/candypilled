@@ -46,12 +46,6 @@ const ItemMarker: React.FC<ItemMarkerProps> = ({ game, item }) => {
                 .filter(Boolean)
                 .join(' ')}
             role="img"
-            style={
-                {
-                    '--x': `${item.x}%`,
-                    '--y': `${item.y}%`,
-                } as React.CSSProperties
-            }
         >
             {sprite && (
                 <Image

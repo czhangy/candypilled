@@ -12,6 +12,10 @@ const SANDGEM_TOWN: Location = {
             name: 'Town',
             map: sandgemTownTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, npc: true, slug: 'poke-radar', x: 26.66, y: 34.57 },
+                { count: 10, npc: true, slug: 'repel', x: 26.66, y: 34.57 },
+            ],
             shops: [
                 {
                     currency: 'money',

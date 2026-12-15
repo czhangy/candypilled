@@ -9,6 +9,7 @@ import {
     mtCoronet6f,
     mtCoronetB1f,
     mtCoronetNorthExterior,
+    mtCoronetRuins,
     mtCoronetSouthExterior,
     mtCoronetTunnel,
 } from '@/lib/data/renegade-platinum/maps';
@@ -111,6 +112,39 @@ const MT_CORONET: Location = {
                     width: 32,
                     x: 47.04,
                     y: 77.04,
+                },
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: 'Ruins',
+                    width: 32,
+                    x: 81.25,
+                    y: 8.95,
+                },
+            ],
+        },
+        {
+            name: 'Ruins',
+            map: mtCoronetRuins,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'never-melt-ice',
+                    x: 41.67,
+                    y: 41.67,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 36.11, y: 30.56 },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Mt. Coronet',
+                    subarea: '1F (216)',
+                    width: 32,
+                    x: 41.67,
+                    y: 73.44,
                 },
             ],
         },

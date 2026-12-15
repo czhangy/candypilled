@@ -6,6 +6,16 @@ const ROUTE_203: Location = {
     name: 'Route 203',
     map: route203,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 1, hidden: false, slug: 'soothe-bell', x: 47.66, y: 29.69 },
+        { count: 1, hidden: false, slug: 'silk-scarf', x: 30.47, y: 45.31 },
+        { count: 99, hidden: false, slug: 'endure', x: 42.97, y: 42.19 },
+        {
+            battleKey: 'pkmn-trainer-barry-route-203',
+            count: 1,
+            slug: 'exp-share',
+        },
+    ],
     encountersKey: 'sinnoh-route-203',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },
@@ -18,8 +28,8 @@ const ROUTE_203: Location = {
     battles: [
         {
             battleKey: 'pkmn-trainer-barry-route-203',
-            x: 14.89,
-            y: 65.82,
+            x: 8.64,
+            y: 68.95,
         },
         {
             battleKey: 'youngster-dallas',

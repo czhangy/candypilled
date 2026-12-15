@@ -14,6 +14,7 @@ const JUBILIFE_TV: Location = {
             name: '1F',
             map: jubilifeTv1f,
             mapAnchor: MapAnchor.Center,
+            items: [{ count: 99, npc: true, slug: 'facade', x: 12.5, y: 74.4 }],
             transitions: [
                 {
                     height: 32,

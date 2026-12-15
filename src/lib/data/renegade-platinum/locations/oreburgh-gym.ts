@@ -6,6 +6,7 @@ const OREBURGH_GYM: Location = {
     name: 'Oreburgh Gym',
     map: oreburghGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-roark', count: 99, slug: 'stealth-rock' }],
     battles: [
         {
             battleKey: 'youngster-jonathon',

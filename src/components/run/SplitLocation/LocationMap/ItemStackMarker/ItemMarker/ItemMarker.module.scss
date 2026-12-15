@@ -1,20 +1,15 @@
 @use '@/styles/constants' as *;
 @use '@/styles/mixins' as *;
 
-// Hover-only, so unlike the clickable markers it doesn't pulse, and it shows
-// the help cursor rather than the pointer.
+// Hover-only, so unlike the clickable markers it doesn't pulse.
 .item-marker {
     background: $background;
     border: 2px solid var(--accent-color);
     border-radius: 50%;
     box-shadow: $marker-ring;
-    cursor: help;
-    height: 24px;
-    left: var(--x);
-    position: absolute;
-    top: var(--y);
-    transform: translate(-50%, -50%);
-    width: 24px;
+    height: $item-marker-size;
+    position: relative;
+    width: $item-marker-size;
 
     .item-marker__sprite {
         display: block;

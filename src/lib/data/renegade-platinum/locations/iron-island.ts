@@ -6,6 +6,7 @@ import {
     ironIslandB2fWest,
     ironIslandB3f,
     ironIslandExterior,
+    ironIslandRuins,
 } from '@/lib/data/renegade-platinum/maps';
 import { GEN_4_TRUE_DOUBLE_HEIGHT } from '@/lib/static/constants';
 import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
@@ -280,6 +281,39 @@ const IRON_ISLAND: Location = {
                     width: 32,
                     x: 81.97,
                     y: 76.95,
+                },
+                {
+                    height: 32,
+                    location: 'Iron Island',
+                    subarea: 'Ruins',
+                    width: 32,
+                    x: 76.07,
+                    y: 6.85,
+                },
+            ],
+        },
+        {
+            name: 'Ruins',
+            map: ironIslandRuins,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'metal-coat',
+                    x: 41.67,
+                    y: 41.67,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 19.44, y: 36.11 },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Iron Island',
+                    subarea: 'B3F',
+                    width: 32,
+                    x: 41.67,
+                    y: 73.44,
                 },
             ],
         },

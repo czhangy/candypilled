@@ -6,6 +6,7 @@ const FLOWER_SHOP: Location = {
     name: 'Flower Shop',
     map: flowerShop,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, npc: true, slug: 'sprayduck', x: 23.44, y: 45.51 }],
     transitions: [
         {
             height: 32,

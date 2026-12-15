@@ -36,6 +36,8 @@ Items live in `items: LocationItem[]` on a `Location` (when it has one map) or o
 
 Gifts are scripted, so search both each map's own scripts and the shared script files that several maps call.
 
+**Who hands a gift over.** Never pick the NPC from where the gift's bytes sit in the script file: an entry can jump into code stored elsewhere. Follow the jumps and calls from each object's script entry to find the entries that reach the gift, and read the dialogue those entries show to confirm the speaker. A gift reached only from a scene triggered by a map event belongs to the object the scene moves or addresses. A gift given right after a placed trainer's battle is a `BattleRewardItem`, not an `NpcItem`. When more than one NPC could be the giver, list the candidates and ask.
+
 **Leave out**, unless the user says otherwise:
 
 - Daily, random or repeatable free gifts, including NPCs who hand out a new plant item each day.
@@ -44,8 +46,9 @@ Gifts are scripted, so search both each map's own scripts and the shared script 
 - Decorations and cosmetics.
 - Anything bought with a currency. That is shop data (see below).
 - Fake pickups that are really Pokémon.
+- Items an NPC hands over only after you show or trade them a particular Pokémon.
 
-Ask about anything that fits neither list, and about an item that only appears after later progress in a spot that cannot show that condition. Tell the user what you skipped.
+Ask about anything that fits neither list, and about an item that only appears after later progress in a spot that cannot show that condition. Tell the user what you skipped. Typical skips to name: entries with a quantity of zero, gifts with no NPC or object in the data, items on unused maps, and items the user has said do not exist in this game.
 
 ## Shops and trades
 
@@ -60,9 +63,11 @@ What the player pays with decides where it goes.
 Positions come from the game's event data (the tile of the object, event or NPC), never from a guess on the image.
 
 - **Ground, hidden and plant items:** the center of the tile.
+- **The map image is the final check on a tile.** A capture can draw a scripted NPC away from its data tile. Calibrate the tile grid from fixed features in the image (mats, pots, doorways, other sprites that sit on their data tiles), take the NPC's tile from that grid, and then do the tile arithmetic. Do not trust either source alone, and do not measure a sprite when the grid gives the answer.
+- **A door marker sits on the door graphic the player sees,** not on the warp tile in the data, which can be off by a tile or more.
 - **NPC items:** positioned exactly like a battle marker (the formulas in the `battle-marker-placement` skill).
 - **Image origin and awkward maps** (cropped interiors, stitched rooms, tilted cameras, elevation): follow `battle-marker-placement`.
-- **An interior with no map** (a house, a shop): a `FieldItem` on that building's door, whatever kind it would otherwise be. Keep `hidden: true` for an item that is hidden in the game, since hidden items are never ordinary. Several items behind one door form a compact block, 24 px apart (two side by side, more wrapped into rows), with the whole block centered on the door both across and down.
+- **An interior with no map** (a house, a shop): a `FieldItem` on that building's door, whatever kind it would otherwise be. Keep `hidden: true` for an item that is hidden in the game, since hidden items are never ordinary. Give every item behind one door the same `x`/`y`, the door's center: the map lays them out as one block. Never offset them by hand. Only a door can be shared this way; two items never lie on the same ground, so ground items at one position mean the data is wrong.
 - **An unmapped part of a place that is already mapped** (a missing floor or room of a modeled building or cave): don't use a door. Ask the user for that map and add it as a subarea.
 - **An item goes on the area whose image shows its spot.** When one source map is cut into several subareas, check which image holds the tile. When one area has several images (before and after an event, high and low water, per version or gender), put the item on each state it can be collected in, and ask when that isn't clear.
 
@@ -76,7 +81,7 @@ Captures often lack a pickup already collected, a plant not yet grown or an NPC 
 - **Berry patches are expected to be empty on the map.** Every stocked patch still gets its marker on the soil plot, and a map showing bare soil or a pot is correct. Don't flag it for recapture or skip the patch for having no tree. Only a rendered tree (Mirage Island) is unusual.
 - List every undrawn NPC, pickup and plant for the user so they can recapture the map.
 - A recapture must come from the same game, not a sister version that draws the place differently.
-- When a recaptured image changes size or crop, every `x`/`y` on it is stale: recompute its items, battles and transitions, and check them on the image.
+- When a recaptured image changes size or crop, every `x`/`y` on it is stale: recompute its items, battles and transitions, and check them on the image. Re-render every marker over the new image, even when the size did not change.
 - Add new captures with the `wire-location` skill's stitch step.
 
 ## New items
@@ -96,12 +101,14 @@ Use the game's own data, never memory or another game.
 - **Decomp:** the map event files (objects and background events), map and shared scripts, the item pickup table and the new-game script that stocks plants.
 - **No decomp, or a hack:** the hack's own map data or documentation. The base game's items don't apply to a hack. Ask the user for whatever the source doesn't give, including positions and subareas.
 - **Variant group:** check every version's data before sharing a marker, and don't miss version-exclusive locations, which aren't in the shared `locations.ts`.
+- **Reusing another game's coordinates:** only when the images share size and origin. Back-solve the origin from that game's known markers and diff the images before copying any x/y.
+- **Placeholder values:** the data can hold values the game never uses (prices of items nobody sells, for example). Never take them as real. Ask the user for the true value.
 
 ## Workflow
 
 1. Work in `locations.ts` order, in batches of the size the user sets. Battles must already be placed, so rewards have a marker to attach to.
 2. Per location: list every item source from the game data, decide the kind or skip it, place it, and add any new item.
-3. After a batch: run `npx prettier --write` and `npx eslint` on the changed files, then `npm run check:data` and `npx tsc --noEmit`. Render the markers over each map and look at them.
+3. After a batch: run `npx prettier --write` and `npx eslint` on the changed files, then `npm run check:data` and `npx tsc --noEmit`. Render the markers over each map and look at them. When a marker kind has a display limit (many tags on one marker), look at the rendered result, not just the data.
 4. Report skips, undrawn sprites, missing maps and guesses plainly, then wait for the user to check the batch in the app. Never start a dev server.
 
 ## Completeness audit

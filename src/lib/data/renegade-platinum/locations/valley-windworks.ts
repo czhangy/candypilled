@@ -12,6 +12,30 @@ const VALLEY_WINDWORKS: Location = {
             name: 'Exterior',
             map: valleyWindworks,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'thunderbolt',
+                    x: 39.06,
+                    y: 35.94,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 39.06,
+                    y: 35.94,
+                },
+                { count: 1, hidden: false, slug: 'magnet', x: 70.31, y: 64.06 },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'shock-wave',
+                    x: 17.19,
+                    y: 42.19,
+                },
+            ],
             encountersKey: 'valley-windworks',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },

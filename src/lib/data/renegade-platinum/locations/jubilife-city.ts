@@ -13,6 +13,37 @@ const JUBILIFE_CITY: Location = {
             name: 'City',
             map: jubilifeCityCity,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                { count: 1, hidden: false, slug: 'potion', x: 22.66, y: 47.66 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 63.28,
+                    y: 92.97,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'quick-claw',
+                    x: 82.03,
+                    y: 30.47,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'vs-recorder',
+                    x: 72.71,
+                    y: 59.47,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'fashion-case',
+                    x: 72.71,
+                    y: 9.47,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -131,6 +162,23 @@ const JUBILIFE_CITY: Location = {
             name: 'Pokémon Center',
             map: jubilifeCityPokemonCenter,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 200, slug: 'metronome' },
+                        { cost: 100, slug: 'sharp-beak' },
+                        { cost: 100, slug: 'honey' },
+                        { cost: 100, slug: 'poison-barb' },
+                        { cost: 10, slug: 'bright-powder' },
+                        { cost: 100, slug: 'mystic-water' },
+                        { cost: 200, slug: 'everstone' },
+                        { cost: 200, slug: 'grip-claw' },
+                        { cost: 100, slug: 'black-belt' },
+                    ],
+                    name: 'Thief Shop',
+                },
+            ],
             encountersKey: 'jubilife-city',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Roark' }],
             battles: [

@@ -12,6 +12,29 @@ const FLOAROMA_TOWN: Location = {
             name: 'Town',
             map: floaromaTownTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'aerial-ace',
+                    x: 35.94,
+                    y: 45.31,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 57.81,
+                    y: 35.94,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'cheri-berry',
+                    x: 70.31,
+                    y: 35.94,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -85,6 +108,23 @@ const FLOAROMA_TOWN: Location = {
             name: 'Pokémon Center',
             map: floaromaTownPokemonCenter,
             mapAnchor: MapAnchor.Center,
+            shops: [
+                {
+                    currency: 'money',
+                    items: [
+                        { cost: 100, slug: 'metal-coat' },
+                        { cost: 2100, slug: 'electirizer' },
+                        { cost: 200, slug: 'deep-sea-scale' },
+                        { cost: 1400, slug: 'pearl' },
+                        { cost: 7500, slug: 'big-pearl' },
+                        { cost: 200, slug: 'leftovers' },
+                        { cost: 100, slug: 'miracle-seed' },
+                        { cost: 500, slug: 'tiny-mushroom' },
+                        { cost: 5000, slug: 'big-mushroom' },
+                    ],
+                    name: 'Thief Shop',
+                },
+            ],
             encountersKey: 'floaroma-town',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Gardenia' }],
             battles: [

@@ -14,14 +14,14 @@ const CELESTIC_TOWN: Location = {
                     count: 1,
                     hidden: false,
                     slug: 'choice-specs',
-                    x: 5.47,
+                    x: 7.81,
                     y: 8.59,
                 },
                 {
                     count: 1,
                     hidden: false,
                     slug: 'black-glasses',
-                    x: 10.16,
+                    x: 7.81,
                     y: 8.59,
                 },
                 {

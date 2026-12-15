@@ -20,9 +20,17 @@ const NpcItemMarker: React.FC<NpcItemMarkerProps> = ({
     mapWidth,
 }) => {
     // -------------------------------------------------------------------------
+    // CONSTANTS
+    // -------------------------------------------------------------------------
+
+    const MAX_TAGS_PER_COLUMN = 4;
+
+    // -------------------------------------------------------------------------
     // RENDERING
     // -------------------------------------------------------------------------
 
+    const columnCount = Math.ceil(items.length / MAX_TAGS_PER_COLUMN);
+    const rows = Math.ceil(items.length / columnCount);
     const size = SPRITE_MARKER_SIZE_BY_GENERATION[game.generation];
     const [{ x, y }] = items;
     const tags = items.map((item) => ({
@@ -61,7 +69,10 @@ const NpcItemMarker: React.FC<NpcItemMarkerProps> = ({
             >
                 {null}
             </Tooltip>
-            <span className={styles['npc-item-marker__tags']}>
+            <span
+                className={styles['npc-item-marker__tags']}
+                style={{ '--rows': rows } as React.CSSProperties}
+            >
                 {tags.map((tag) => (
                     <ItemTag
                         game={game}

@@ -102,7 +102,7 @@ const CELESTIC_TOWN: Location = {
                     subarea: 'Town',
                     width: 32,
                     x: 55.88,
-                    y: 92.1,
+                    y: 93.2,
                 },
             ],
         },

@@ -11,6 +11,9 @@ const OREBURGH_GATE: Location = {
         {
             name: '1F',
             map: oreburghGate1f,
+            items: [
+                { count: 1, npc: true, slug: 'rock-smash', x: 19.71, y: 66.74 },
+            ],
             mapAnchor: MapAnchor.Center,
             encountersKey: 'oreburgh-gate-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Roark' }],
@@ -56,6 +59,37 @@ const OREBURGH_GATE: Location = {
             name: 'B1F',
             map: oreburghGateB1f,
             mapAnchor: MapAnchor.Right,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'focus-punch',
+                    x: 11.72,
+                    y: 37.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'light-clay',
+                    x: 11.72,
+                    y: 67.63,
+                },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'brick-break',
+                    x: 36.72,
+                    y: 31.34,
+                },
+                { count: 99, hidden: false, slug: 'flash', x: 89.84, y: 37.94 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'big-pearl',
+                    x: 64.84,
+                    y: 34.64,
+                },
+            ],
             encountersKey: 'oreburgh-gate-b1f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Roark' },
