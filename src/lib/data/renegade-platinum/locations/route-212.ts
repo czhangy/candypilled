@@ -267,7 +267,7 @@ const ROUTE_212: Location = {
                 {
                     count: 99,
                     hidden: false,
-                    slug: 'silver-wind',
+                    slug: 'bug-buzz',
                     x: 46.48,
                     y: 45.31,
                 },

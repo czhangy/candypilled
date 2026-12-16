@@ -8,7 +8,7 @@ const GRAND_LAKE: Location = {
     mapAnchor: MapAnchor.Center,
     transitions: [
         { height: 32, location: 'Route 213', width: 32, x: 50, y: 94.19 },
-        { height: 32, location: 'Valor Lakefront', width: 32, x: 50, y: 3.87 },
+        { height: 32, location: 'Route 213', width: 32, x: 50, y: 3.87 },
     ],
 };
 

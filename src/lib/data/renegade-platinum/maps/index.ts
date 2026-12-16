@@ -35,6 +35,7 @@ export { default as galacticHq1f } from './galactic-hq-1f.png';
 export { default as galacticHq2f } from './galactic-hq-2f.png';
 export { default as galacticHq3f } from './galactic-hq-3f.png';
 export { default as galacticHq4f } from './galactic-hq-4f.png';
+export { default as galacticHqLab } from './galactic-hq-lab.png';
 export { default as galacticHqPixieRoom } from './galactic-hq-pixie-room.png';
 export { default as galacticHqWarehouse } from './galactic-hq-warehouse.png';
 export { default as gameCorner } from './game-corner.png';
@@ -189,6 +190,7 @@ export { default as valorCavernPreGiratina } from './valor-cavern-pre-giratina.p
 export { default as valorLakefront } from './valor-lakefront.png';
 export { default as veilstoneCity } from './veilstone-city.png';
 export { default as veilstoneCityPokemonCenter } from './veilstone-city-pokemon-center.png';
+export { default as veilstoneCityWarehouse } from './veilstone-city-warehouse.png';
 export { default as veilstoneGym } from './veilstone-gym.png';
 export { default as veilstoneStore1f } from './veilstone-store-1f.png';
 export { default as veilstoneStore2f } from './veilstone-store-2f.png';

@@ -12,6 +12,50 @@ const CELESTIC_TOWN: Location = {
             name: 'Town',
             map: celesticTownTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-fang',
+                    x: 67.19,
+                    y: 67.19,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'king-s-rock',
+                    x: 29.69,
+                    y: 35.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'great-ball',
+                    x: 77.15,
+                    y: 83.4,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'wise-glasses',
+                    x: 7.81,
+                    y: 10.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'choice-specs',
+                    x: 7.81,
+                    y: 10.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'black-glasses',
+                    x: 7.81,
+                    y: 10.94,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -88,6 +132,7 @@ const CELESTIC_TOWN: Location = {
             name: 'Ruins',
             map: celesticTownRuins,
             mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, npc: true, slug: 'surf', x: 56.07, y: 9.35 }],
             battles: [
                 {
                     battleKey: 'galactic-boss-cyrus-celestic-ruins',

@@ -13,7 +13,6 @@ const ROUTE_207: Location = {
         { count: 1, hidden: false, slug: 'super-potion', x: 61.72, y: 35.94 },
         { count: 1, hidden: false, slug: 'timer-ball', x: 94.53, y: 73.44 },
         { count: 1, hidden: true, slug: 'rare-candy', x: 39.84, y: 48.44 },
-        { count: 1, hidden: true, slug: 'red-shard', x: 96.09, y: 67.19 },
         { count: 1, hidden: true, slug: 'poke-ball', x: 17.97, y: 23.44 },
         { count: 1, hidden: true, slug: 'great-ball', x: 77.34, y: 26.56 },
         { count: 1, hidden: true, slug: 'revive', x: 78.91, y: 45.31 },

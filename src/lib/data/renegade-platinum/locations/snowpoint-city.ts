@@ -1,12 +1,17 @@
 import { snowpointCity } from '@/lib/data/renegade-platinum/maps';
 import { GEN_4_TRUE_DOUBLE_WIDTH } from '@/lib/static/constants';
-import { MapAnchor } from '@/lib/static/enums';
+import { FieldCondition, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SNOWPOINT_CITY: Location = {
     name: 'Snowpoint City',
     map: snowpointCity,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'ultra-ball', x: 64.06, y: 83.59 },
+        { count: 1, hidden: true, slug: 'rare-candy', x: 92.19, y: 44.53 },
+        { count: 1, hidden: false, slug: 'super-rod', x: 85.94, y: 25.78 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -57,6 +62,7 @@ const SNOWPOINT_CITY: Location = {
             battleKey:
                 'ace-trainer-snow-m-aran-and-ace-trainer-snow-f-nephenee',
             customWidth: GEN_4_TRUE_DOUBLE_WIDTH,
+            fieldCondition: FieldCondition.Hail,
             x: 46.97,
             y: 9.47,
         },

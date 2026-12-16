@@ -6,10 +6,14 @@ const GRAND_LAKE: Location = {
     name: 'Grand Lake',
     map: grandLake,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, npc: true, slug: 'electirizer', x: 16.88, y: 55.6 },
+        { count: 1, npc: true, slug: 'magmarizer', x: 30.21, y: 55.6 },
+    ],
     transitions: [
         {
             height: 32,
-            location: 'Valor Lakefront',
+            location: 'Route 213',
             width: 32,
             x: 50.4,
             y: 3.87,

@@ -16,6 +16,29 @@ const GREAT_MARSH: Location = {
             name: 'Area 1',
             map: greatMarshArea1,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'yellow-shard',
+                    x: 51.56,
+                    y: 20.31,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shed-shell',
+                    x: 54.69,
+                    y: 70.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 4.69,
+                    y: 17.19,
+                },
+            ],
             encountersKey: 'great-marsh-area-1-2',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },
@@ -49,6 +72,15 @@ const GREAT_MARSH: Location = {
             name: 'Area 2',
             map: greatMarshArea2,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'blue-shard',
+                    x: 39.06,
+                    y: 14.06,
+                },
+            ],
             encountersKey: 'great-marsh-area-1-2',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },
@@ -82,6 +114,22 @@ const GREAT_MARSH: Location = {
             name: 'Area 3',
             map: greatMarshArea3,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'black-sludge',
+                    x: 20.31,
+                    y: 48.44,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'leaf-stone',
+                    x: 54.69,
+                    y: 35.94,
+                },
+            ],
             encountersKey: 'great-marsh-area-3-4',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },
@@ -124,6 +172,29 @@ const GREAT_MARSH: Location = {
             name: 'Area 4',
             map: greatMarshArea4,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'green-shard',
+                    x: 51.56,
+                    y: 45.31,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'poke-ball',
+                    x: 60.94,
+                    y: 70.31,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'hyper-potion',
+                    x: 32.81,
+                    y: 39.06,
+                },
+            ],
             encountersKey: 'great-marsh-area-3-4',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },
@@ -166,6 +237,22 @@ const GREAT_MARSH: Location = {
             name: 'Area 5',
             map: greatMarshArea5,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'sludge-bomb',
+                    x: 48.44,
+                    y: 51.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'big-mushroom',
+                    x: 48.44,
+                    y: 76.56,
+                },
+            ],
             encountersKey: 'great-marsh-area-5-6',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },
@@ -199,6 +286,22 @@ const GREAT_MARSH: Location = {
             name: 'Area 6',
             map: greatMarshArea6,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'red-shard',
+                    x: 85.94,
+                    y: 29.69,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-repel',
+                    x: 85.94,
+                    y: 54.69,
+                },
+            ],
             encountersKey: 'great-marsh-area-5-6',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Wake' },

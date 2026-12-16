@@ -34,6 +34,7 @@ export { default as galacticHq1f } from './galactic-hq-1f.png';
 export { default as galacticHq2f } from './galactic-hq-2f.png';
 export { default as galacticHq3f } from './galactic-hq-3f.png';
 export { default as galacticHq4f } from './galactic-hq-4f.png';
+export { default as galacticHqLab } from './galactic-hq-lab.png';
 export { default as galacticHqPixieRoom } from './galactic-hq-pixie-room.png';
 export { default as galacticHqWarehouse } from './galactic-hq-warehouse.png';
 export { default as gameCorner } from './game-corner.png';

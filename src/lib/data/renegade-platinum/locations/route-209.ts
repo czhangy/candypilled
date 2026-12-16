@@ -20,6 +20,94 @@ const ROUTE_209: Location = {
             name: 'Main',
             map: route209Main,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'twisted-spoon',
+                    x: 24.22,
+                    y: 57.03,
+                },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'giga-drain',
+                    x: 71.09,
+                    y: 75.78,
+                },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'steel-wing',
+                    x: 94.53,
+                    y: 32.03,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 57.03,
+                    y: 5.47,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'hyper-potion',
+                    x: 88.28,
+                    y: 85.16,
+                },
+                { count: 1, hidden: false, slug: 'ether', x: 69.53, y: 49.22 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 83.59,
+                    y: 35.16,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'great-ball',
+                    x: 16.41,
+                    y: 66.41,
+                },
+                { count: 1, hidden: true, slug: 'revive', x: 60.16, y: 60.16 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'super-repel',
+                    x: 42.97,
+                    y: 78.91,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'leppa-berry',
+                    x: 28.91,
+                    y: 63.28,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'chesto-berry',
+                    x: 30.47,
+                    y: 63.28,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'razz-berry',
+                    x: 85.16,
+                    y: 39.84,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'razz-berry',
+                    x: 86.72,
+                    y: 39.84,
+                },
+            ],
             encountersKey: 'sinnoh-route-209',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Maylene' },
@@ -106,6 +194,15 @@ const ROUTE_209: Location = {
             name: 'Tower 1F',
             map: route209Tower1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'reaper-cloth',
+                    x: 81.01,
+                    y: 5.78,
+                },
+            ],
             encountersKey: 'sinnoh-route-209-tower',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -133,6 +230,16 @@ const ROUTE_209: Location = {
             name: 'Tower 2F',
             map: route209Tower2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'oval-stone',
+                    x: 44.28,
+                    y: 37.5,
+                },
+                { count: 3, hidden: true, slug: 'honey', x: 56.09, y: 83.65 },
+            ],
             encountersKey: 'sinnoh-route-209-tower',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -167,6 +274,9 @@ const ROUTE_209: Location = {
             name: 'Tower 3F',
             map: route209Tower3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 2.95, y: 83.65 },
+            ],
             encountersKey: 'sinnoh-route-209-tower',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -206,6 +316,22 @@ const ROUTE_209: Location = {
             name: 'Tower 4F',
             map: route209Tower4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'will-o-wisp',
+                    x: 32.47,
+                    y: 75.96,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'great-ball',
+                    x: 8.86,
+                    y: 68.27,
+                },
+            ],
             encountersKey: 'sinnoh-route-209-tower',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },
@@ -252,6 +378,15 @@ const ROUTE_209: Location = {
             name: 'Tower 5F',
             map: route209Tower5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'cleanse-tag',
+                    x: 57.93,
+                    y: 52.02,
+                },
+            ],
             encountersKey: 'sinnoh-route-209-tower',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Maylene' },

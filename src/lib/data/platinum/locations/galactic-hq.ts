@@ -3,6 +3,7 @@ import {
     galacticHq2f,
     galacticHq3f,
     galacticHq4f,
+    galacticHqLab,
     galacticHqPixieRoom,
     galacticHqWarehouse,
 } from '@/lib/data/platinum/maps';
@@ -22,16 +23,16 @@ const GALACTIC_HQ: Location = {
                     hidden: false,
                     slug: 'sludge-bomb',
                     x: 34.34,
-                    y: 48.92,
+                    y: 50.9,
                 },
                 {
                     count: 1,
                     hidden: false,
                     slug: 'galactic-key',
                     x: 23.49,
-                    y: 14.39,
+                    y: 16.37,
                 },
-                { count: 1, hidden: false, slug: 'zinc', x: 74.1, y: 2.88 },
+                { count: 1, hidden: false, slug: 'zinc', x: 74.1, y: 4.86 },
             ],
             transitions: [
                 {
@@ -77,15 +78,15 @@ const GALACTIC_HQ: Location = {
             map: galacticHq1f,
             mapAnchor: MapAnchor.Center,
             items: [
-                { count: 1, hidden: false, slug: 'snatch', x: 99.16, y: 55.76 },
+                { count: 1, hidden: false, slug: 'snatch', x: 99.16, y: 57.43 },
                 {
                     count: 1,
                     hidden: false,
                     slug: 'dubious-disc',
                     x: 29.84,
-                    y: 16.97,
+                    y: 18.64,
                 },
-                { count: 1, hidden: true, slug: 'pp-up', x: 85.68, y: 89.7 },
+                { count: 1, hidden: true, slug: 'pp-up', x: 85.68, y: 91.37 },
             ],
             transitions: [
                 {
@@ -176,28 +177,28 @@ const GALACTIC_HQ: Location = {
                     hidden: false,
                     slug: 'max-revive',
                     x: 91.35,
-                    y: 90.8,
+                    y: 92.49,
                 },
                 {
                     count: 1,
                     hidden: false,
                     slug: 'green-shard',
                     x: 4.81,
-                    y: 41.72,
+                    y: 43.41,
                 },
                 {
                     count: 1,
                     hidden: true,
                     slug: 'poke-doll',
                     x: 83.65,
-                    y: 12.27,
+                    y: 13.96,
                 },
                 {
                     count: 1,
                     hidden: true,
                     slug: 'max-potion',
                     x: 0.96,
-                    y: 46.63,
+                    y: 48.32,
                 },
             ],
             transitions: [
@@ -275,25 +276,31 @@ const GALACTIC_HQ: Location = {
                     hidden: false,
                     slug: 'frustration',
                     x: 68.27,
-                    y: 50.91,
+                    y: 48.94,
                 },
                 {
                     count: 1,
                     hidden: false,
                     slug: 'max-elixir',
                     x: 95.19,
-                    y: 94.55,
+                    y: 92.58,
                 },
-                { count: 1, hidden: false, slug: 'protein', x: 72.12, y: 89.7 },
-                { count: 1, hidden: true, slug: 'elixir', x: 74.04, y: 94.55 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'protein',
+                    x: 72.12,
+                    y: 87.73,
+                },
+                { count: 1, hidden: true, slug: 'elixir', x: 74.04, y: 92.58 },
                 {
                     count: 1,
                     hidden: true,
                     slug: 'rare-candy',
                     x: 2.88,
-                    y: 80.0,
+                    y: 78.03,
                 },
-                { count: 1, hidden: true, slug: 'nugget', x: 39.42, y: 60.61 },
+                { count: 1, hidden: true, slug: 'nugget', x: 39.42, y: 58.64 },
             ],
             transitions: [
                 {
@@ -354,7 +361,12 @@ const GALACTIC_HQ: Location = {
                     hidden: true,
                     slug: 'razor-claw',
                     x: 88.64,
-                    y: 27.07,
+                    y: 30.83,
+                },
+                {
+                    battleKey: 'galactic-boss-cyrus-galactic-hq',
+                    count: 1,
+                    slug: 'master-ball',
                 },
             ],
             transitions: [
@@ -369,7 +381,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Galactic HQ',
-                    subarea: 'Pixie Room',
+                    subarea: 'Lab',
                     width: 32,
                     x: 97.73,
                     y: 6.87,
@@ -392,6 +404,38 @@ const GALACTIC_HQ: Location = {
             ],
         },
         {
+            name: 'Lab',
+            map: galacticHqLab,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 14.08,
+                    y: 46.77,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Galactic HQ',
+                    subarea: '4F',
+                    width: 32,
+                    x: 1.28,
+                    y: 71.14,
+                },
+                {
+                    height: 32,
+                    location: 'Galactic HQ',
+                    subarea: 'Pixie Room',
+                    width: 32,
+                    x: 91.2,
+                    y: 5.97,
+                },
+            ],
+        },
+        {
             name: 'Pixie Room',
             map: galacticHqPixieRoom,
             mapAnchor: MapAnchor.Center,
@@ -399,7 +443,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Galactic HQ',
-                    subarea: '4F',
+                    subarea: 'Lab',
                     width: 32,
                     x: 49.79,
                     y: 95.7,

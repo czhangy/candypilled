@@ -3034,6 +3034,7 @@ export type ItemSlug =
     | 'pokeblock-case'
     | 'attract'
     | 'earthquake'
+    | 'explosion'
     | 'letter'
     | 'elixir'
     | 'devon-scope'

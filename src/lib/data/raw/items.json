@@ -8909,6 +8909,21 @@
             }
         ]
     },
+    "explosion": {
+        "slug": "explosion",
+        "name": "Explosion",
+        "category": "all-machines",
+        "effect": "Teaches Explosion to a compatible Pokémon.",
+        "introducedInGeneration": 4,
+        "isDangerous": false,
+        "sprite": "/items/tm-normal.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 4,
+                "description": "Teaches Explosion to a compatible Pokémon."
+            }
+        ]
+    },
     "devon-goods": {
         "slug": "devon-goods",
         "name": "Devon Goods",

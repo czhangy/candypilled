@@ -75,7 +75,7 @@ const POKEMON_MANSION: Location = {
                     x: 22.39,
                     y: 21.2,
                 },
-                { count: 1, hidden: false, slug: 'protein', x: 36.59, y: 21.2 },
+                { count: 1, hidden: true, slug: 'protein', x: 36.59, y: 21.2 },
                 {
                     count: 1,
                     hidden: false,

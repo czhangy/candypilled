@@ -6,6 +6,7 @@ const LAKE_ACUITY: Location = {
     name: 'Lake Acuity',
     map: lakeAcuity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [{ count: 99, hidden: false, slug: 'blizzard', x: 60.16, y: 13.28 }],
     encountersKey: 'lake-acuity',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Volkner' },

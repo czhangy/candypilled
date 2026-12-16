@@ -398,8 +398,8 @@ const MT_CORONET: Location = {
                     count: 1,
                     npc: true,
                     slug: 'black-flute',
-                    x: 32.91,
-                    y: 40.72,
+                    x: 38.96,
+                    y: 39.36,
                 },
             ],
             transitions: [

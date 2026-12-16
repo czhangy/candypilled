@@ -6,6 +6,7 @@ const PAL_PARK: Location = {
     name: 'Pal Park',
     map: palPark,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'castle-valet-darach', count: 1, slug: 'tea' }],
     battles: [
         {
             battleKey: 'castle-valet-darach',

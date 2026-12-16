@@ -6,6 +6,9 @@ const MANIAC_TUNNEL: Location = {
     name: 'Maniac Tunnel',
     map: maniacTunnel,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 99, hidden: false, slug: 'dragon-pulse', x: 94.27, y: 23.33 },
+    ],
     encountersKey: 'maniac-tunnel',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Wake' }],
     transitions: [

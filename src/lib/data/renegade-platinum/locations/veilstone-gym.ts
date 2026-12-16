@@ -6,6 +6,7 @@ const VEILSTONE_GYM: Location = {
     name: 'Veilstone Gym',
     map: veilstoneGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-maylene', count: 99, slug: 'drain-punch' }],
     battles: [
         {
             battleKey: 'black-belt-colby',

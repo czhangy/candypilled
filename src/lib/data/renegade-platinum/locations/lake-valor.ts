@@ -12,6 +12,9 @@ const LAKE_VALOR: Location = {
             name: 'Pre-Giratina',
             map: lakeValorPreGiratina,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                { count: 1, hidden: true, slug: 'hp-up', x: 19.53, y: 24.22 },
+            ],
             encountersKey: 'lake-valor',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Candice' },
@@ -61,6 +64,15 @@ const LAKE_VALOR: Location = {
             name: 'Post-Giratina',
             map: lakeValorPostGiratina,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'thunder',
+                    x: 83.59,
+                    y: 72.66,
+                },
+            ],
             encountersKey: 'lake-valor',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Volkner' },

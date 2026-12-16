@@ -9,7 +9,7 @@ const GRAND_LAKE: Location = {
     transitions: [
         {
             height: 32,
-            location: 'Valor Lakefront',
+            location: 'Route 213',
             width: 32,
             x: 50.4,
             y: 3.87,

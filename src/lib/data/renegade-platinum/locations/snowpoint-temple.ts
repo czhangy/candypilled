@@ -42,6 +42,15 @@ const SNOWPOINT_TEMPLE: Location = {
             name: 'B1F',
             map: snowpointTempleB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'calcium',
+                    x: 73.53,
+                    y: 84.38,
+                },
+            ],
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
@@ -96,6 +105,15 @@ const SNOWPOINT_TEMPLE: Location = {
             name: 'B3F',
             map: snowpointTempleB3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 58.33,
+                    y: 50.0,
+                },
+            ],
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
@@ -123,6 +141,15 @@ const SNOWPOINT_TEMPLE: Location = {
             name: 'B4F',
             map: snowpointTempleB4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ice-stone',
+                    x: 63.89,
+                    y: 84.09,
+                },
+            ],
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
@@ -150,6 +177,9 @@ const SNOWPOINT_TEMPLE: Location = {
             name: 'B5F',
             map: snowpointTempleB5f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, npc: true, slug: 'rock-climb', x: 59.52, y: 56.79 },
+            ],
             encountersKey: 'snowpoint-temple',
             methodSplits: [
                 { method: EncounterMethod.Walking, split: 'Candice' },
