@@ -9,7 +9,8 @@
                 "pp": 20,
                 "effect": "Raises the user’s Attack by two stages.",
                 "effectChance": null,
-                "description": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat."
+                "description": "A frenetic dance to uplift the fighting spirit. This sharply raises the user’s Attack stat.",
+                "makesContact": false
             }
         ]
     },
@@ -23,7 +24,8 @@
                 "pp": 20,
                 "effect": "Immediately ends wild battles.  Forces trainers to switch Pokémon.",
                 "effectChance": null,
-                "description": "The target is blown away, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon."
+                "description": "The target is blown away, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon.",
+                "makesContact": false
             }
         ]
     },
@@ -37,7 +39,8 @@
                 "pp": 15,
                 "effect": "User flies high into the air, dodging all attacks, and hits next turn.",
                 "effectChance": null,
-                "description": "The user soars and then strikes its target on the next turn."
+                "description": "The user soars and then strikes its target on the next turn.",
+                "makesContact": true
             }
         ]
     },
@@ -51,7 +54,8 @@
                 "pp": 20,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns."
+                "description": "Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns.",
+                "makesContact": true
             }
         ]
     },
@@ -65,7 +69,8 @@
                 "pp": 25,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The target is struck with slender, whiplike vines to inflict damage."
+                "description": "The target is struck with slender, whiplike vines to inflict damage.",
+                "makesContact": true
             }
         ]
     },
@@ -79,7 +84,8 @@
                 "pp": 10,
                 "effect": "If the user misses, it takes half the damage it would have inflicted in recoil.",
                 "effectChance": null,
-                "description": "The user jumps up high, then strikes with a kick. If the kick misses, the user hurts itself."
+                "description": "The user jumps up high, then strikes with a kick. If the kick misses, the user hurts itself.",
+                "makesContact": true
             }
         ]
     },
@@ -93,7 +99,8 @@
                 "pp": 35,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "A physical attack in which the user charges and slams into the target with its whole body."
+                "description": "A physical attack in which the user charges and slams into the target with its whole body.",
+                "makesContact": true
             }
         ]
     },
@@ -107,7 +114,8 @@
                 "pp": 20,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "A long body, vines, or the like are used to wrap and squeeze the target for four to five turns."
+                "description": "A long body, vines, or the like are used to wrap and squeeze the target for four to five turns.",
+                "makesContact": true
             }
         ]
     },
@@ -121,7 +129,8 @@
                 "pp": 10,
                 "effect": "Hits every turn for 2-3 turns, then confuses the user.",
                 "effectChance": null,
-                "description": "The user rampages and attacks for two to three turns. The user then becomes confused."
+                "description": "The user rampages and attacks for two to three turns. The user then becomes confused.",
+                "makesContact": true
             }
         ]
     },
@@ -135,7 +144,8 @@
                 "pp": 20,
                 "effect": "Hits 2-5 times in one turn.",
                 "effectChance": null,
-                "description": "Sharp spikes are shot at the target in rapid succession. They hit two to five times in a row."
+                "description": "Sharp spikes are shot at the target in rapid succession. They hit two to five times in a row.",
+                "makesContact": false
             }
         ]
     },
@@ -149,7 +159,8 @@
                 "pp": 20,
                 "effect": "Immediately ends wild battles.  Forces trainers to switch Pokémon.",
                 "effectChance": null,
-                "description": "The target is scared off, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon."
+                "description": "The target is scared off, and a different Pokémon is dragged out. In the wild, this ends a battle against a single Pokémon.",
+                "makesContact": false
             }
         ]
     },
@@ -163,7 +174,8 @@
                 "pp": 20,
                 "effect": "Disables the target’s last used move for 1-8 turns.",
                 "effectChance": null,
-                "description": "For four turns, this move prevents the target from using the move it last used."
+                "description": "For four turns, this move prevents the target from using the move it last used.",
+                "makesContact": false
             }
         ]
     },
@@ -177,7 +189,8 @@
                 "pp": 15,
                 "effect": "Has a chance to burn the target.",
                 "effectChance": 10,
-                "description": "The target is scorched with an intense blast of fire. This may also leave the target with a burn."
+                "description": "The target is scorched with an intense blast of fire. This may also leave the target with a burn.",
+                "makesContact": false
             }
         ]
     },
@@ -191,7 +204,8 @@
                 "pp": 5,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The target is blasted by a huge volume of water launched under great pressure."
+                "description": "The target is blasted by a huge volume of water launched under great pressure.",
+                "makesContact": false
             }
         ]
     },
@@ -205,7 +219,8 @@
                 "pp": 15,
                 "effect": "Inflicts regular damage and can hit Dive users.",
                 "effectChance": null,
-                "description": "The user attacks everything around it by swamping its surroundings with a giant wave."
+                "description": "The user attacks everything around it by swamping its surroundings with a giant wave.",
+                "makesContact": false
             }
         ]
     },
@@ -219,7 +234,8 @@
                 "pp": 10,
                 "effect": "Has a chance to freeze the target.",
                 "effectChance": 10,
-                "description": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen."
+                "description": "The target is struck with an icy-cold beam of energy. This may also leave the target frozen.",
+                "makesContact": false
             }
         ]
     },
@@ -233,7 +249,8 @@
                 "pp": 5,
                 "effect": "Has a chance to freeze the target.",
                 "effectChance": 10,
-                "description": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen."
+                "description": "A howling blizzard is summoned to strike opposing Pokémon. This may also leave the opposing Pokémon frozen.",
+                "makesContact": false
             }
         ]
     },
@@ -247,7 +264,8 @@
                 "pp": 20,
                 "effect": "User receives 1/4 the damage it inflicts in recoil.",
                 "effectChance": null,
-                "description": "The user grabs the target and recklessly dives for the ground. This also damages the user a little."
+                "description": "The user grabs the target and recklessly dives for the ground. This also damages the user a little.",
+                "makesContact": true
             }
         ]
     },
@@ -261,7 +279,8 @@
                 "pp": 25,
                 "effect": "Drains half the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
+                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
+                "makesContact": false
             }
         ]
     },
@@ -275,7 +294,8 @@
                 "pp": 15,
                 "effect": "Drains half the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
+                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
+                "makesContact": false
             }
         ]
     },
@@ -289,7 +309,8 @@
                 "pp": 10,
                 "effect": "Hits every turn for 2-3 turns, then confuses the user.",
                 "effectChance": null,
-                "description": "The user attacks the target by scattering petals for two to three turns. The user then becomes confused."
+                "description": "The user attacks the target by scattering petals for two to three turns. The user then becomes confused.",
+                "makesContact": true
             }
         ]
     },
@@ -303,7 +324,8 @@
                 "pp": 15,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "The target becomes trapped within a fierce vortex of fire that rages for four to five turns."
+                "description": "The target becomes trapped within a fierce vortex of fire that rages for four to five turns.",
+                "makesContact": false
             }
         ]
     },
@@ -317,7 +339,8 @@
                 "pp": 15,
                 "effect": "Has a chance to paralyze the target.",
                 "effectChance": 10,
-                "description": "A strong electric blast crashes down on the target. This may also leave the target with paralysis."
+                "description": "A strong electric blast crashes down on the target. This may also leave the target with paralysis.",
+                "makesContact": false
             }
         ]
     },
@@ -331,7 +354,8 @@
                 "pp": 10,
                 "effect": "Has a chance to paralyze the target.",
                 "effectChance": 30,
-                "description": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis."
+                "description": "A wicked thunderbolt is dropped on the target to inflict damage. This may also leave the target with paralysis.",
+                "makesContact": false
             }
         ]
     },
@@ -345,7 +369,8 @@
                 "pp": 10,
                 "effect": "User digs underground, dodging all attacks, and hits next turn.",
                 "effectChance": null,
-                "description": "The user burrows, then attacks on the next turn."
+                "description": "The user burrows, then attacks on the next turn.",
+                "makesContact": true
             }
         ]
     },
@@ -359,7 +384,8 @@
                 "pp": 10,
                 "effect": "Badly poisons the target, inflicting more damage every turn.",
                 "effectChance": null,
-                "description": "A move that leaves the target badly poisoned. Its poison damage worsens every turn."
+                "description": "A move that leaves the target badly poisoned. Its poison damage worsens every turn.",
+                "makesContact": false
             }
         ]
     },
@@ -373,7 +399,8 @@
                 "pp": 5,
                 "effect": "Heals the user by half its max HP.",
                 "effectChance": null,
-                "description": "Restoring its own cells, the user restores its own HP by half of its max HP."
+                "description": "Restoring its own cells, the user restores its own HP by half of its max HP.",
+                "makesContact": false
             }
         ]
     },
@@ -387,7 +414,8 @@
                 "pp": 10,
                 "effect": "Raises the user’s evasion by two stages.",
                 "effectChance": null,
-                "description": "The user compresses its body to make itself look smaller, which sharply raises its evasiveness."
+                "description": "The user compresses its body to make itself look smaller, which sharply raises its evasiveness.",
+                "makesContact": false
             }
         ]
     },
@@ -401,7 +429,8 @@
                 "pp": 20,
                 "effect": "Raises the user’s Defense by two stages.",
                 "effectChance": null,
-                "description": "The user throws up a sturdy wall that sharply raises its Defense stat."
+                "description": "The user throws up a sturdy wall that sharply raises its Defense stat.",
+                "makesContact": false
             }
         ]
     },
@@ -415,7 +444,8 @@
                 "pp": 30,
                 "effect": "Has a chance to paralyze the target.",
                 "effectChance": 30,
-                "description": "The target is licked with a long tongue, causing damage. This may also leave the target with paralysis."
+                "description": "The target is licked with a long tongue, causing damage. This may also leave the target with paralysis.",
+                "makesContact": true
             }
         ]
     },
@@ -429,7 +459,8 @@
                 "pp": 20,
                 "effect": "Has a chance to poison the target.",
                 "effectChance": 40,
-                "description": "The target is attacked with a discharge of filthy gases. This may also poison the target."
+                "description": "The target is attacked with a discharge of filthy gases. This may also poison the target.",
+                "makesContact": false
             }
         ]
     },
@@ -443,7 +474,8 @@
                 "pp": 5,
                 "effect": "Has a chance to burn the target.",
                 "effectChance": 10,
-                "description": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn."
+                "description": "The target is attacked with an intense blast of all-consuming fire. This may also leave the target with a burn.",
+                "makesContact": false
             }
         ]
     },
@@ -457,7 +489,8 @@
                 "pp": 15,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "The target is clamped and squeezed by the user’s very thick and sturdy shell for four to five turns."
+                "description": "The target is clamped and squeezed by the user’s very thick and sturdy shell for four to five turns.",
+                "makesContact": true
             }
         ]
     },
@@ -471,7 +504,8 @@
                 "pp": 10,
                 "effect": "Raises the user’s Defense by one stage.  User charges for one turn before attacking.",
                 "effectChance": 100,
-                "description": "The user tucks in its head to raise its Defense stat on the first turn, then rams the target on the next turn."
+                "description": "The user tucks in its head to raise its Defense stat on the first turn, then rams the target on the next turn.",
+                "makesContact": true
             }
         ]
     },
@@ -485,7 +519,8 @@
                 "pp": 10,
                 "effect": "If the user misses, it takes half the damage it would have inflicted in recoil.",
                 "effectChance": null,
-                "description": "The target is attacked with a knee kick from a jump. If it misses, the user is hurt instead."
+                "description": "The target is attacked with a knee kick from a jump. If it misses, the user is hurt instead.",
+                "makesContact": true
             }
         ]
     },
@@ -499,7 +534,8 @@
                 "pp": 30,
                 "effect": "Paralyzes the target.",
                 "effectChance": null,
-                "description": "The user intimidates the target with the pattern on its belly to cause paralysis."
+                "description": "The user intimidates the target with the pattern on its belly to cause paralysis.",
+                "makesContact": false
             }
         ]
     },
@@ -513,7 +549,8 @@
                 "pp": 40,
                 "effect": "Poisons the target.",
                 "effectChance": null,
-                "description": "A cloud of poison gas is sprayed in the face of opposing Pokémon, poisoning those hit."
+                "description": "A cloud of poison gas is sprayed in the face of opposing Pokémon, poisoning those hit.",
+                "makesContact": false
             }
         ]
     },
@@ -527,7 +564,8 @@
                 "pp": 30,
                 "effect": "Has a chance to lower the target’s Speed by one stage.",
                 "effectChance": 10,
-                "description": "A spray of countless bubbles is jetted at the opposing Pokémon. This may also lower their Speed stat."
+                "description": "A spray of countless bubbles is jetted at the opposing Pokémon. This may also lower their Speed stat.",
+                "makesContact": false
             }
         ]
     },
@@ -541,7 +579,8 @@
                 "pp": 20,
                 "effect": "Lowers the target’s accuracy by one stage.",
                 "effectChance": null,
-                "description": "The user flashes a bright light that cuts the target’s accuracy."
+                "description": "The user flashes a bright light that cuts the target’s accuracy.",
+                "makesContact": false
             }
         ]
     },
@@ -555,7 +594,8 @@
                 "pp": 15,
                 "effect": "Inflicts damage between 50% and 150% of the user’s level.",
                 "effectChance": null,
-                "description": "The target is attacked with an odd psychic wave. The attack varies in intensity."
+                "description": "The target is attacked with an odd psychic wave. The attack varies in intensity.",
+                "makesContact": false
             }
         ]
     },
@@ -569,7 +609,8 @@
                 "pp": 20,
                 "effect": "Raises the user’s Defense by two stages.",
                 "effectChance": null,
-                "description": "The user alters its cellular structure to liquefy itself, sharply raising its Defense stat."
+                "description": "The user alters its cellular structure to liquefy itself, sharply raising its Defense stat.",
+                "makesContact": false
             }
         ]
     },
@@ -583,7 +624,8 @@
                 "pp": 10,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The target is hammered with a large pincer. Critical hits land more easily."
+                "description": "The target is hammered with a large pincer. Critical hits land more easily.",
+                "makesContact": true
             }
         ]
     },
@@ -597,7 +639,8 @@
                 "pp": 25,
                 "effect": "Takes the target’s item.",
                 "effectChance": null,
-                "description": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item."
+                "description": "The user attacks and steals the target’s held item simultaneously. The user can’t steal anything if it already holds an item.",
+                "makesContact": true
             }
         ]
     },
@@ -611,7 +654,8 @@
                 "pp": 5,
                 "effect": "Ensures that the user’s next move will hit the target.",
                 "effectChance": null,
-                "description": "The user senses the target’s movements with its mind to ensure its next attack does not miss the target."
+                "description": "The user senses the target’s movements with its mind to ensure its next attack does not miss the target.",
+                "makesContact": false
             }
         ]
     },
@@ -625,7 +669,8 @@
                 "pp": 15,
                 "effect": "Has a chance to make the target flinch.  Only works if the user is sleeping.",
                 "effectChance": 30,
-                "description": "This attack can be used only if the user is asleep. The harsh noise may also make the target flinch."
+                "description": "This attack can be used only if the user is asleep. The harsh noise may also make the target flinch.",
+                "makesContact": false
             }
         ]
     },
@@ -639,7 +684,8 @@
                 "pp": 10,
                 "effect": "Ghosts pay half their max HP to hurt the target every turn.  Others decrease Speed but raise Attack and Defense.",
                 "effectChance": null,
-                "description": "A move that works differently for the Ghost type than for all other types."
+                "description": "A move that works differently for the Ghost type than for all other types.",
+                "makesContact": false
             }
         ]
     },
@@ -653,7 +699,8 @@
                 "pp": 40,
                 "effect": "Lowers the target’s Speed by two stages.",
                 "effectChance": null,
-                "description": "The user releases cotton-like spores that cling to the opposing Pokémon, which harshly lowers their Speed stat."
+                "description": "The user releases cotton-like spores that cling to the opposing Pokémon, which harshly lowers their Speed stat.",
+                "makesContact": false
             }
         ]
     },
@@ -667,7 +714,8 @@
                 "pp": 10,
                 "effect": "Lowers the target’s Speed by two stages.",
                 "effectChance": null,
-                "description": "The user frightens the target with a scary face to harshly lower its Speed stat."
+                "description": "The user frightens the target with a scary face to harshly lower its Speed stat.",
+                "makesContact": false
             }
         ]
     },
@@ -681,7 +729,8 @@
                 "pp": 10,
                 "effect": "Confuses the target.",
                 "effectChance": null,
-                "description": "The user kisses the target with a sweet, angelic cuteness that causes confusion."
+                "description": "The user kisses the target with a sweet, angelic cuteness that causes confusion.",
+                "makesContact": false
             }
         ]
     },
@@ -695,7 +744,8 @@
                 "pp": 5,
                 "effect": "Has a chance to paralyze the target.",
                 "effectChance": 100,
-                "description": "The user fires an electric blast like a cannon to inflict damage and cause paralysis."
+                "description": "The user fires an electric blast like a cannon to inflict damage and cause paralysis.",
+                "makesContact": false
             }
         ]
     },
@@ -709,7 +759,8 @@
                 "pp": 5,
                 "effect": "User and target both faint after three turns.",
                 "effectChance": null,
-                "description": "Any Pokémon that hears this song faints in three turns, unless it switches out of battle."
+                "description": "Any Pokémon that hears this song faints in three turns, unless it switches out of battle.",
+                "makesContact": false
             }
         ]
     },
@@ -723,7 +774,8 @@
                 "pp": 10,
                 "effect": "Hits 2-5 times in one turn.",
                 "effectChance": null,
-                "description": "The user strikes the target with a hard bone two to five times in a row."
+                "description": "The user strikes the target with a hard bone two to five times in a row.",
+                "makesContact": false
             }
         ]
     },
@@ -737,7 +789,8 @@
                 "pp": 10,
                 "effect": "Hits every turn for 2-3 turns, then confuses the user.",
                 "effectChance": null,
-                "description": "The user rampages and attacks for two to three turns. The user then becomes confused."
+                "description": "The user rampages and attacks for two to three turns. The user then becomes confused.",
+                "makesContact": true
             }
         ]
     },
@@ -751,7 +804,8 @@
                 "pp": 10,
                 "effect": "Drains half the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target."
+                "description": "A nutrient-draining attack. The user’s HP is restored by half the damage taken by the target.",
+                "makesContact": false
             }
         ]
     },
@@ -765,7 +819,8 @@
                 "pp": 20,
                 "effect": "Lowers the target’s Attack by two stages.",
                 "effectChance": null,
-                "description": "The user gazes at the target rather charmingly, making it less wary. This harshly lowers its Attack stat."
+                "description": "The user gazes at the target rather charmingly, making it less wary. This harshly lowers its Attack stat.",
+                "makesContact": false
             }
         ]
     },
@@ -779,7 +834,8 @@
                 "pp": 20,
                 "effect": "Power doubles every turn this move is used in succession after the first, maxing out after five turns.",
                 "effectChance": null,
-                "description": "The target is slashed with scythes or claws. This attack becomes more powerful if it hits in succession."
+                "description": "The target is slashed with scythes or claws. This attack becomes more powerful if it hits in succession.",
+                "makesContact": true
             }
         ]
     },
@@ -793,7 +849,8 @@
                 "pp": 5,
                 "effect": "Cures the entire party of major status effects.",
                 "effectChance": null,
-                "description": "The user makes a soothing bell chime to heal the status conditions of all the party Pokémon."
+                "description": "The user makes a soothing bell chime to heal the status conditions of all the party Pokémon.",
+                "makesContact": false
             }
         ]
     },
@@ -807,7 +864,8 @@
                 "pp": 5,
                 "effect": "Heals the user by half its max HP.  Affected by weather.",
                 "effectChance": null,
-                "description": "The user restores its own HP. The amount of HP regained varies with the weather."
+                "description": "The user restores its own HP. The amount of HP regained varies with the weather.",
+                "makesContact": false
             }
         ]
     },
@@ -821,7 +879,8 @@
                 "pp": 15,
                 "effect": "Power and type depend upon user’s IVs.  Power can range from 30 to 70.",
                 "effectChance": null,
-                "description": "A unique attack that varies in type depending on the Pokémon using it."
+                "description": "A unique attack that varies in type depending on the Pokémon using it.",
+                "makesContact": false
             }
         ]
     },
@@ -835,7 +894,8 @@
                 "pp": 10,
                 "effect": "Hits the target two turns later.",
                 "effectChance": null,
-                "description": "Two turns after this move is used, a hunk of psychic energy attacks the target."
+                "description": "Two turns after this move is used, a hunk of psychic energy attacks the target.",
+                "makesContact": false
             }
         ]
     },
@@ -849,7 +909,8 @@
                 "pp": 15,
                 "effect": "Has a chance to lower the target’s Defense by one stage.",
                 "effectChance": 50,
-                "description": "The user attacks with a punch. This may also lower the target’s Defense stat."
+                "description": "The user attacks with a punch. This may also lower the target’s Defense stat.",
+                "makesContact": true
             }
         ]
     },
@@ -863,7 +924,8 @@
                 "pp": 15,
                 "effect": "Prevents the target from leaving battle and inflicts 1/16 its max HP in damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "The user traps the target in a violent swirling whirlpool for four to five turns."
+                "description": "The user traps the target in a violent swirling whirlpool for four to five turns.",
+                "makesContact": false
             }
         ]
     },
@@ -877,7 +939,8 @@
                 "pp": 10,
                 "effect": "Hits once for every conscious Pokémon the trainer has.",
                 "effectChance": null,
-                "description": "The user gets all party Pokémon to attack the target. The more party Pokémon, the greater the number of attacks."
+                "description": "The user gets all party Pokémon to attack the target. The more party Pokémon, the greater the number of attacks.",
+                "makesContact": false
             }
         ]
     },
@@ -891,7 +954,8 @@
                 "pp": 10,
                 "effect": "Forced to use this move for several turns.  Pokémon cannot fall asleep in that time.",
                 "effectChance": null,
-                "description": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep."
+                "description": "The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.",
+                "makesContact": false
             }
         ]
     },
@@ -905,7 +969,8 @@
                 "pp": 20,
                 "effect": "Stores energy up to three times for use with Spit Up and Swallow.",
                 "effectChance": null,
-                "description": "The user charges up power and raises both its Defense and Sp. Def stats. The move can be used three times."
+                "description": "The user charges up power and raises both its Defense and Sp. Def stats. The move can be used three times.",
+                "makesContact": false
             }
         ]
     },
@@ -919,7 +984,8 @@
                 "pp": 10,
                 "effect": "Has a chance to burn the target.",
                 "effectChance": 10,
-                "description": "The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn."
+                "description": "The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.",
+                "makesContact": false
             }
         ]
     },
@@ -933,7 +999,8 @@
                 "pp": 15,
                 "effect": "Burns the target.",
                 "effectChance": null,
-                "description": "The user shoots a sinister, bluish-white flame at the target to inflict a burn."
+                "description": "The user shoots a sinister, bluish-white flame at the target to inflict a burn.",
+                "makesContact": false
             }
         ]
     },
@@ -947,7 +1014,8 @@
                 "pp": 10,
                 "effect": "If the target is paralyzed, inflicts double damage and cures the paralysis.",
                 "effectChance": null,
-                "description": "This attack’s power is doubled when used on a target with paralysis. This also cures the target’s paralysis, however."
+                "description": "This attack’s power is doubled when used on a target with paralysis. This also cures the target’s paralysis, however.",
+                "makesContact": true
             }
         ]
     },
@@ -961,7 +1029,8 @@
                 "pp": 20,
                 "effect": "Redirects the target’s single-target effects to the user for this turn.",
                 "effectChance": null,
-                "description": "The user draws attention to itself, making all targets take aim only at the user."
+                "description": "The user draws attention to itself, making all targets take aim only at the user.",
+                "makesContact": false
             }
         ]
     },
@@ -975,7 +1044,8 @@
                 "pp": 20,
                 "effect": "Uses a move which depends upon the terrain.",
                 "effectChance": null,
-                "description": "This attack makes use of nature’s power. Its effects vary depending on the user’s environment."
+                "description": "This attack makes use of nature’s power. Its effects vary depending on the user’s environment.",
+                "makesContact": false
             }
         ]
     },
@@ -989,7 +1059,8 @@
                 "pp": 20,
                 "effect": "Target drops its held item.",
                 "effectChance": null,
-                "description": "The user slaps down the target’s held item, and that item can’t be used in that battle. The move does more damage if the target has a held item."
+                "description": "The user slaps down the target’s held item, and that item can’t be used in that battle. The move does more damage if the target has a held item.",
+                "makesContact": true
             }
         ]
     },
@@ -1003,7 +1074,8 @@
                 "pp": 10,
                 "effect": "User dives underwater, dodging all attacks, and hits next turn.",
                 "effectChance": null,
-                "description": "Diving on the first turn, the user floats up and attacks on the next turn."
+                "description": "Diving on the first turn, the user floats up and attacks on the next turn.",
+                "makesContact": true
             }
         ]
     },
@@ -1017,7 +1089,8 @@
                 "pp": 10,
                 "effect": "Has a chance to raise the user’s Attack by one stage.",
                 "effectChance": 20,
-                "description": "The target is hit with a hard punch fired like a meteor. This may also raise the user’s Attack stat."
+                "description": "The target is hit with a hard punch fired like a meteor. This may also raise the user’s Attack stat.",
+                "makesContact": true
             }
         ]
     },
@@ -1031,7 +1104,8 @@
                 "pp": 5,
                 "effect": "Cures the entire party of major status effects.",
                 "effectChance": null,
-                "description": "The user releases a soothing scent that heals all status conditions affecting the user’s party."
+                "description": "The user releases a soothing scent that heals all status conditions affecting the user’s party.",
+                "makesContact": false
             }
         ]
     },
@@ -1045,7 +1119,8 @@
                 "pp": 25,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The user launches razor-like wind to slash the opposing Pokémon. Critical hits land more easily."
+                "description": "The user launches razor-like wind to slash the opposing Pokémon. Critical hits land more easily.",
+                "makesContact": false
             }
         ]
     },
@@ -1059,7 +1134,8 @@
                 "pp": 5,
                 "effect": "Lowers the user’s Special Attack by two stages after inflicting damage.",
                 "effectChance": 100,
-                "description": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+                "description": "The user attacks the target at full power. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1073,7 +1149,8 @@
                 "pp": 15,
                 "effect": "Has a chance to lower the target’s Speed by one stage.",
                 "effectChance": 100,
-                "description": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement."
+                "description": "Boulders are hurled at the target. This also lowers the target’s Speed stat by preventing its movement.",
+                "makesContact": false
             }
         ]
     },
@@ -1087,7 +1164,8 @@
                 "pp": 20,
                 "effect": "Has a chance to make the target flinch.",
                 "effectChance": 10,
-                "description": "The user attacks with an odd, unseeable power. This may also make the target flinch."
+                "description": "The user attacks with an odd, unseeable power. This may also make the target flinch.",
+                "makesContact": false
             }
         ]
     },
@@ -1101,7 +1179,8 @@
                 "pp": 15,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "The user traps the target inside a harshly raging sandstorm for four to five turns."
+                "description": "The user traps the target inside a harshly raging sandstorm for four to five turns.",
+                "makesContact": false
             }
         ]
     },
@@ -1115,7 +1194,8 @@
                 "pp": 10,
                 "effect": "Has a chance to lower the target’s accuracy by one stage.",
                 "effectChance": 30,
-                "description": "The user attacks by shooting muddy water at the opposing Pokémon. This may also lower their accuracy."
+                "description": "The user attacks by shooting muddy water at the opposing Pokémon. This may also lower their accuracy.",
+                "makesContact": false
             }
         ]
     },
@@ -1129,7 +1209,8 @@
                 "pp": 30,
                 "effect": "Hits 2-5 times in one turn.",
                 "effectChance": null,
-                "description": "The user forcefully shoots seeds at the target two to five times in a row."
+                "description": "The user forcefully shoots seeds at the target two to five times in a row.",
+                "makesContact": false
             }
         ]
     },
@@ -1143,7 +1224,8 @@
                 "pp": 30,
                 "effect": "Hits 2-5 times in one turn.",
                 "effectChance": null,
-                "description": "The user launches sharp icicles at the target two to five times in a row."
+                "description": "The user launches sharp icicles at the target two to five times in a row.",
+                "makesContact": false
             }
         ]
     },
@@ -1157,7 +1239,8 @@
                 "pp": 25,
                 "effect": "Takes the target’s item.",
                 "effectChance": null,
-                "description": "The user endearingly approaches the target, then steals the target’s held item."
+                "description": "The user endearingly approaches the target, then steals the target’s held item.",
+                "makesContact": true
             }
         ]
     },
@@ -1171,7 +1254,8 @@
                 "pp": 15,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The user handles a sharp leaf like a sword and attacks by cutting its target. Critical hits land more easily."
+                "description": "The user handles a sharp leaf like a sword and attacks by cutting its target. Critical hits land more easily.",
+                "makesContact": true
             }
         ]
     },
@@ -1185,7 +1269,8 @@
                 "pp": 10,
                 "effect": "Hits 2-5 times in one turn.",
                 "effectChance": null,
-                "description": "The user hurls hard rocks at the target. Two to five rocks are launched in a row."
+                "description": "The user hurls hard rocks at the target. Two to five rocks are launched in a row.",
+                "makesContact": false
             }
         ]
     },
@@ -1199,7 +1284,8 @@
                 "pp": 5,
                 "effect": "Hits the target two turns later.",
                 "effectChance": null,
-                "description": "Two turns after this move is used, a concentrated bundle of light blasts the target. "
+                "description": "Two turns after this move is used, a concentrated bundle of light blasts the target. ",
+                "makesContact": false
             }
         ]
     },
@@ -1213,7 +1299,8 @@
                 "pp": 10,
                 "effect": "If the target is asleep, has double power and wakes it up.",
                 "effectChance": null,
-                "description": "This attack inflicts big damage on a sleeping target. This also wakes the target up, however."
+                "description": "This attack inflicts big damage on a sleeping target. This also wakes the target up, however.",
+                "makesContact": true
             }
         ]
     },
@@ -1227,7 +1314,8 @@
                 "pp": 10,
                 "effect": "Hits through Protect and Detect.",
                 "effectChance": null,
-                "description": "This attack hits a target using a move such as Protect or Detect. This also lifts the effects of those moves."
+                "description": "This attack hits a target using a move such as Protect or Detect. This also lifts the effects of those moves.",
+                "makesContact": false
             }
         ]
     },
@@ -1241,7 +1329,8 @@
                 "pp": 15,
                 "effect": "For three turns, friendly Pokémon have doubled Speed.",
                 "effectChance": null,
-                "description": "The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns."
+                "description": "The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns.",
+                "makesContact": false
             }
         ]
     },
@@ -1255,7 +1344,8 @@
                 "pp": 10,
                 "effect": "Power is doubled if the target has already received damage this turn.",
                 "effectChance": null,
-                "description": "If the target has already taken some damage in the same turn, this attack’s power is doubled."
+                "description": "If the target has already taken some damage in the same turn, this attack’s power is doubled.",
+                "makesContact": true
             }
         ]
     },
@@ -1269,7 +1359,8 @@
                 "pp": 10,
                 "effect": "Transfers the user’s major status effect to the target.",
                 "effectChance": null,
-                "description": "Using its psychic power of suggestion, the user transfers its status conditions to the target."
+                "description": "Using its psychic power of suggestion, the user transfers its status conditions to the target.",
+                "makesContact": false
             }
         ]
     },
@@ -1283,7 +1374,8 @@
                 "pp": 20,
                 "effect": "Uses the target’s move against it before it attacks, with power increased by half.",
                 "effectChance": null,
-                "description": "The user cuts ahead of the target to copy and use the target’s intended move with greater power. This move fails if it isn’t used first."
+                "description": "The user cuts ahead of the target to copy and use the target’s intended move with greater power. This move fails if it isn’t used first.",
+                "makesContact": false
             }
         ]
     },
@@ -1297,7 +1389,8 @@
                 "pp": 5,
                 "effect": "Power increases against targets with more raised stats, up to a maximum of 200.",
                 "effectChance": null,
-                "description": "The more the target has powered up with stat changes, the greater the move’s power."
+                "description": "The more the target has powered up with stat changes, the greater the move’s power.",
+                "makesContact": true
             }
         ]
     },
@@ -1311,7 +1404,8 @@
                 "pp": 5,
                 "effect": "Can only be used after all of the user’s other moves have been used.",
                 "effectChance": null,
-                "description": "This move can be used only after the user has used all the other moves it knows in the battle."
+                "description": "This move can be used only after the user has used all the other moves it knows in the battle.",
+                "makesContact": true
             }
         ]
     },
@@ -1325,7 +1419,8 @@
                 "pp": 20,
                 "effect": "Never misses.",
                 "effectChance": null,
-                "description": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses."
+                "description": "The user lets loose a blast of aura power from deep within its body at the target. This attack never misses.",
+                "makesContact": false
             }
         ]
     },
@@ -1339,7 +1434,8 @@
                 "pp": 15,
                 "effect": "Has a chance to make the target flinch.",
                 "effectChance": 30,
-                "description": "The user attacks with a blade of air that slices even the sky. This may also make the target flinch."
+                "description": "The user attacks with a blade of air that slices even the sky. This may also make the target flinch.",
+                "makesContact": false
             }
         ]
     },
@@ -1353,7 +1449,8 @@
                 "pp": 10,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The target is attacked with a shock wave generated by the user’s gaping mouth."
+                "description": "The target is attacked with a shock wave generated by the user’s gaping mouth.",
+                "makesContact": false
             }
         ]
     },
@@ -1367,7 +1464,8 @@
                 "pp": 20,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The user attacks with a ray of light that sparkles as if it were made of gemstones."
+                "description": "The user attacks with a ray of light that sparkles as if it were made of gemstones.",
+                "makesContact": false
             }
         ]
     },
@@ -1381,7 +1479,8 @@
                 "pp": 10,
                 "effect": "Drains half the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "An energy-draining punch. The user’s HP is restored by half the damage taken by the target."
+                "description": "An energy-draining punch. The user’s HP is restored by half the damage taken by the target.",
+                "makesContact": true
             }
         ]
     },
@@ -1395,7 +1494,8 @@
                 "pp": 10,
                 "effect": "Has a chance to lower the target’s Special Defense by one stage.",
                 "effectChance": 10,
-                "description": "The user draws power from nature and fires it at the target. This may also lower the target’s Sp. Def stat."
+                "description": "The user draws power from nature and fires it at the target. This may also lower the target’s Sp. Def stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1409,7 +1509,8 @@
                 "pp": 5,
                 "effect": "Lowers the user’s Special Attack by two stages after inflicting damage.",
                 "effectChance": 100,
-                "description": "Comets are summoned down from the sky onto the target. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+                "description": "Comets are summoned down from the sky onto the target. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1423,7 +1524,8 @@
                 "pp": 5,
                 "effect": "Lowers the user’s Special Attack by two stages after inflicting damage.",
                 "effectChance": 100,
-                "description": "The user whips up a storm of leaves around the target. The attack’s recoil harshly lowers the user’s Sp. Atk stat."
+                "description": "The user whips up a storm of leaves around the target. The attack’s recoil harshly lowers the user’s Sp. Atk stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1437,7 +1539,8 @@
                 "pp": 5,
                 "effect": "Has a chance to poison the target.",
                 "effectChance": 30,
-                "description": "The user shoots filthy garbage at the target to attack. This may also poison the target."
+                "description": "The user shoots filthy garbage at the target to attack. This may also poison the target.",
+                "makesContact": false
             }
         ]
     },
@@ -1451,7 +1554,8 @@
                 "pp": 15,
                 "effect": "Has a higher chance to confuse the target when the recorded sound is louder.",
                 "effectChance": 100,
-                "description": "The user attacks the target with sound waves of deafening chatter. This confuses the target."
+                "description": "The user attacks the target with sound waves of deafening chatter. This confuses the target.",
+                "makesContact": false
             }
         ]
     },
@@ -1465,7 +1569,8 @@
                 "pp": 5,
                 "effect": "Prevents the target from fleeing and inflicts damage for 2-5 turns.",
                 "effectChance": 100,
-                "description": "The target becomes trapped within a maelstrom of fire that rages for four to five turns."
+                "description": "The target becomes trapped within a maelstrom of fire that rages for four to five turns.",
+                "makesContact": false
             }
         ]
     },
@@ -1479,7 +1584,8 @@
                 "pp": 20,
                 "effect": "Redirects the target’s single-target effects to the user for this turn.",
                 "effectChance": null,
-                "description": "The user scatters a cloud of irritating powder to draw attention to itself. Opponents aim only at the user."
+                "description": "The user scatters a cloud of irritating powder to draw attention to itself. Opponents aim only at the user.",
+                "makesContact": false
             }
         ]
     },
@@ -1493,7 +1599,8 @@
                 "pp": 10,
                 "effect": "Always scores a critical hit.",
                 "effectChance": null,
-                "description": "The user strikes the target with a fierce blow. This attack always results in a critical hit."
+                "description": "The user strikes the target with a fierce blow. This attack always results in a critical hit.",
+                "makesContact": true
             }
         ]
     },
@@ -1507,7 +1614,8 @@
                 "pp": 10,
                 "effect": "Hits any Pokémon that shares a type with the user.",
                 "effectChance": null,
-                "description": "Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it."
+                "description": "Using an odd shock wave, the user inflicts damage on any Pokémon of the same type in the area around it.",
+                "makesContact": false
             }
         ]
     },
@@ -1521,7 +1629,8 @@
                 "pp": 20,
                 "effect": "Lowers the target’s Speed by one stage.",
                 "effectChance": 100,
-                "description": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat."
+                "description": "The user makes a swift attack on the target’s legs, which lowers the target’s Speed stat.",
+                "makesContact": true
             }
         ]
     },
@@ -1535,7 +1644,8 @@
                 "pp": 10,
                 "effect": "Has double power if the target has a major status ailment.",
                 "effectChance": null,
-                "description": "This relentless attack does massive damage to a target affected by status conditions."
+                "description": "This relentless attack does massive damage to a target affected by status conditions.",
+                "makesContact": false
             }
         ]
     },
@@ -1549,7 +1659,8 @@
                 "pp": 15,
                 "effect": "Destroys the target’s held berry.",
                 "effectChance": null,
-                "description": "The user attacks opposing Pokémon with fire. If a Pokémon is holding a certain item, such as a Berry, the item becomes burned up and unusable."
+                "description": "The user attacks opposing Pokémon with fire. If a Pokémon is holding a certain item, such as a Berry, the item becomes burned up and unusable.",
+                "makesContact": false
             }
         ]
     },
@@ -1563,7 +1674,8 @@
                 "pp": 10,
                 "effect": "With Grass Pledge, halves opposing Pokémon’s Speed for four turns.",
                 "effectChance": null,
-                "description": "A column of water strikes the target. When combined with its fire equivalent, its power increases and a rainbow appears."
+                "description": "A column of water strikes the target. When combined with its fire equivalent, its power increases and a rainbow appears.",
+                "makesContact": false
             }
         ]
     },
@@ -1577,7 +1689,8 @@
                 "pp": 10,
                 "effect": "With Water Pledge, doubles the effect chance of friendly Pokémon’s moves for four turns.",
                 "effectChance": null,
-                "description": "A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears."
+                "description": "A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.",
+                "makesContact": false
             }
         ]
     },
@@ -1591,7 +1704,8 @@
                 "pp": 10,
                 "effect": "With Fire Pledge, damages opposing Pokémon for 1/8 their max HP every turn for four turns.",
                 "effectChance": null,
-                "description": "A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears."
+                "description": "A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.",
+                "makesContact": false
             }
         ]
     },
@@ -1605,7 +1719,8 @@
                 "pp": 20,
                 "effect": "Has a chance to lower the target’s Special Attack by one stage.",
                 "effectChance": 100,
-                "description": "While resisting, the user attacks the opposing Pokémon. This lowers the Sp. Atk stat of those hit."
+                "description": "While resisting, the user attacks the opposing Pokémon. This lowers the Sp. Atk stat of those hit.",
+                "makesContact": false
             }
         ]
     },
@@ -1619,7 +1734,8 @@
                 "pp": 10,
                 "effect": "Always scores a critical hit.",
                 "effectChance": 100,
-                "description": "The user blows its cold breath on the target. This attack always results in a critical hit."
+                "description": "The user blows its cold breath on the target. This attack always results in a critical hit.",
+                "makesContact": false
             }
         ]
     },
@@ -1633,7 +1749,8 @@
                 "pp": 15,
                 "effect": "Ignores the target’s stat modifiers.",
                 "effectChance": null,
-                "description": "The user attacks by slicing with a long horn. The target’s stat changes don’t affect this attack’s damage."
+                "description": "The user attacks by slicing with a long horn. The target’s stat changes don’t affect this attack’s damage.",
+                "makesContact": true
             }
         ]
     },
@@ -1649,7 +1766,8 @@
                 "pp": 10,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The user attacks by wrapping its opponent in a fierce wind. This may also confuse the target."
+                "description": "The user attacks by wrapping its opponent in a fierce wind. This may also confuse the target.",
+                "makesContact": false
             }
         ]
     },
@@ -1663,7 +1781,8 @@
                 "pp": 5,
                 "effect": "If the user is holding a appropriate plate or drive, the damage inflicted will match it.",
                 "effectChance": null,
-                "description": "The user fires a beam of light at its target. The move’s type changes depending on the Drive the user holds."
+                "description": "The user fires a beam of light at its target. The move’s type changes depending on the Drive the user holds.",
+                "makesContact": false
             }
         ]
     },
@@ -1679,7 +1798,8 @@
                 "pp": 20,
                 "effect": "Has a chance to lower the target’s Speed by one stage.",
                 "effectChance": 100,
-                "description": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit."
+                "description": "The user strikes everything around it by stomping down on the ground. This lowers the Speed stats of those hit.",
+                "makesContact": false
             }
         ]
     },
@@ -1695,7 +1815,8 @@
                 "pp": 10,
                 "effect": "Inflicts regular damage with no additional effect.",
                 "effectChance": null,
-                "description": "The user damages opposing Pokémon by emitting a powerful flash."
+                "description": "The user damages opposing Pokémon by emitting a powerful flash.",
+                "makesContact": false
             }
         ]
     },
@@ -1711,7 +1832,8 @@
                 "pp": 15,
                 "effect": "Never misses.",
                 "effectChance": null,
-                "description": "Letting out a charming cry, the user does emotional damage to opposing Pokémon. This attack never misses."
+                "description": "Letting out a charming cry, the user does emotional damage to opposing Pokémon. This attack never misses.",
+                "makesContact": false
             }
         ]
     },
@@ -1727,7 +1849,8 @@
                 "pp": 10,
                 "effect": "Drains 50% of the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "The user steals the target's HP with a kiss. The user's HP is restored by over half the damage taken by the target."
+                "description": "The user steals the target's HP with a kiss. The user's HP is restored by over half the damage taken by the target.",
+                "makesContact": true
             }
         ]
     },
@@ -1743,7 +1866,8 @@
                 "pp": 10,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The user crashes into the target while rotating its body like a drill. This move has a heightened chance of landing a critical hit."
+                "description": "The user crashes into the target while rotating its body like a drill. This move has a heightened chance of landing a critical hit.",
+                "makesContact": true
             }
         ]
     },
@@ -1759,7 +1883,8 @@
                 "pp": 10,
                 "effect": "Has a chance to make the target flinch.",
                 "effectChance": 30,
-                "description": "The user attacks by crashing large icicles onto the target. This may also make the target flinch."
+                "description": "The user attacks by crashing large icicles onto the target. This may also make the target flinch.",
+                "makesContact": false
             }
         ]
     },
@@ -1775,7 +1900,8 @@
                 "pp": 15,
                 "effect": "Has a chance to lower the target’s Special Attack by one stage.",
                 "effectChance": 30,
-                "description": "Borrowing the power of the moon, the user attacks the target. This may also lower the target's Sp. Atk stat."
+                "description": "Borrowing the power of the moon, the user attacks the target. This may also lower the target's Sp. Atk stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1791,7 +1917,8 @@
                 "pp": 10,
                 "effect": "Has a chance to lower the target’s Attack by one stage.",
                 "effectChance": 10,
-                "description": "The user attacks by playing rough with the target. This may also lower the target's Attack stat."
+                "description": "The user attacks by playing rough with the target. This may also lower the target's Attack stat.",
+                "makesContact": true
             }
         ]
     },
@@ -1807,7 +1934,8 @@
                 "pp": 15,
                 "effect": "Has a chance to burn the target.",
                 "effectChance": 30,
-                "description": "The user attacks by shooting boiling hot water at the target. This may also leave the target with a burn."
+                "description": "The user attacks by shooting boiling hot water at the target. This may also leave the target with a burn.",
+                "makesContact": false
             }
         ]
     },
@@ -1823,7 +1951,8 @@
                 "pp": 15,
                 "effect": "User receives 1/4 the damage it inflicts in recoil.",
                 "effectChance": null,
-                "description": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little."
+                "description": "The user shrouds itself in electricity and smashes into its target. This also damages the user a little.",
+                "makesContact": true
             }
         ]
     },
@@ -1837,7 +1966,8 @@
                 "pp": 20,
                 "effect": "Always deals 102 power, regardless of happiness.",
                 "effectChance": null,
-                "description": "A full-power attack. In this hack it always hits its maximum power instead of scaling with the user's happiness."
+                "description": "A full-power attack. In this hack it always hits its maximum power instead of scaling with the user's happiness.",
+                "makesContact": true
             }
         ]
     },
@@ -1851,7 +1981,8 @@
                 "pp": 20,
                 "effect": "Always deals 102 power, regardless of happiness.",
                 "effectChance": null,
-                "description": "A full-power attack. In this hack it always hits its maximum power instead of scaling with the user's happiness."
+                "description": "A full-power attack. In this hack it always hits its maximum power instead of scaling with the user's happiness.",
+                "makesContact": true
             }
         ]
     },
@@ -1865,7 +1996,8 @@
                 "pp": 15,
                 "effect": "Has a chance to lower the target’s Attack by one stage.",
                 "effectChance": 10,
-                "description": "The foe is hit with a rainbow-colored beam. It may also lower the target’s Attack stat."
+                "description": "The foe is hit with a rainbow-colored beam. It may also lower the target’s Attack stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1879,7 +2011,8 @@
                 "pp": 10,
                 "effect": "Has an increased chance for a critical hit and a chance to burn the target.",
                 "effectChance": 10,
-                "description": "The user launches a kick with a high critical-hit ratio. It may also leave the target with a burn."
+                "description": "The user launches a kick with a high critical-hit ratio. It may also leave the target with a burn.",
+                "makesContact": true
             }
         ]
     },
@@ -1893,7 +2026,8 @@
                 "pp": 15,
                 "effect": "Has a chance to lower the target’s Speed by one stage.",
                 "effectChance": 10,
-                "description": "A spray of bubbles is forcefully ejected at the foe. It may also lower the target’s Speed stat."
+                "description": "A spray of bubbles is forcefully ejected at the foe. It may also lower the target’s Speed stat.",
+                "makesContact": false
             }
         ]
     },
@@ -1907,7 +2041,8 @@
                 "pp": 15,
                 "effect": "Has an increased chance for a critical hit and a chance to poison the target.",
                 "effectChance": 10,
-                "description": "A slashing attack that may also leave the target poisoned. It has a high critical-hit ratio."
+                "description": "A slashing attack that may also leave the target poisoned. It has a high critical-hit ratio.",
+                "makesContact": true
             }
         ]
     },
@@ -1921,7 +2056,8 @@
                 "pp": 15,
                 "effect": "Has a chance to burn the target.  Lets frozen Pokémon thaw themselves.",
                 "effectChance": 10,
-                "description": "The user cloaks itself in fire and charges at the foe. It may also leave the target with a burn."
+                "description": "The user cloaks itself in fire and charges at the foe. It may also leave the target with a burn.",
+                "makesContact": true
             }
         ]
     },
@@ -1935,7 +2071,8 @@
                 "pp": 15,
                 "effect": "Has a chance to make the target flinch.",
                 "effectChance": 30,
-                "description": "The user attacks by wildly swinging its thorny arms. It may also make the target flinch."
+                "description": "The user attacks by wildly swinging its thorny arms. It may also make the target flinch.",
+                "makesContact": true
             }
         ]
     },
@@ -1949,7 +2086,8 @@
                 "pp": 15,
                 "effect": "Has a chance to badly poison the target.",
                 "effectChance": 50,
-                "description": "The user bites the foe with toxic fangs. It may also leave the foe badly poisoned. "
+                "description": "The user bites the foe with toxic fangs. It may also leave the foe badly poisoned. ",
+                "makesContact": true
             }
         ]
     },
@@ -1963,7 +2101,8 @@
                 "pp": 15,
                 "effect": "Has an increased chance for a critical hit and a chance to poison the target.",
                 "effectChance": 10,
-                "description": "An attack with a high critical-hit ratio. This tail attack may also poison the foe."
+                "description": "An attack with a high critical-hit ratio. This tail attack may also poison the foe.",
+                "makesContact": true
             }
         ]
     },
@@ -1977,7 +2116,8 @@
                 "pp": 15,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The user slashes with a sharp claw made from shadows. It has a high critical-hit ratio."
+                "description": "The user slashes with a sharp claw made from shadows. It has a high critical-hit ratio.",
+                "makesContact": true
             }
         ]
     },
@@ -1991,7 +2131,8 @@
                 "pp": 15,
                 "effect": "Never misses.",
                 "effectChance": null,
-                "description": "The user throws a punch at the foe from the shadows. The punch lands without fail."
+                "description": "The user throws a punch at the foe from the shadows. The punch lands without fail.",
+                "makesContact": true
             }
         ]
     },
@@ -2005,7 +2146,8 @@
                 "pp": 15,
                 "effect": "Has a chance to poison the target.",
                 "effectChance": 30,
-                "description": "Unsanitary sludge is hurled at the foe. It may also poison the target. "
+                "description": "Unsanitary sludge is hurled at the foe. It may also poison the target. ",
+                "makesContact": false
             }
         ]
     },
@@ -2019,7 +2161,8 @@
                 "pp": 15,
                 "effect": "Has a chance to raise the user’s Attack by one stage.",
                 "effectChance": 10,
-                "description": "The foe is slugged with a punch thrown at maximum power. It can also be used to move boulders."
+                "description": "The foe is slugged with a punch thrown at maximum power. It can also be used to move boulders.",
+                "makesContact": true
             }
         ]
     },
@@ -2033,7 +2176,8 @@
                 "pp": 25,
                 "effect": "Has an increased chance for a critical hit.",
                 "effectChance": null,
-                "description": "The foe is cut with a scythe or a claw. It can also be used to cut down thin trees."
+                "description": "The foe is cut with a scythe or a claw. It can also be used to cut down thin trees.",
+                "makesContact": true
             }
         ]
     },
@@ -2047,7 +2191,8 @@
                 "pp": 10,
                 "effect": "Drains half the damage inflicted to heal the user.",
                 "effectChance": null,
-                "description": "A blood-draining attack. The user’s HP is restored by half the damage taken by the target."
+                "description": "A blood-draining attack. The user’s HP is restored by half the damage taken by the target.",
+                "makesContact": true
             }
         ]
     },
@@ -2061,7 +2206,8 @@
                 "pp": 10,
                 "effect": "Has a chance to confuse the target.",
                 "effectChance": 20,
-                "description": "A charging attack that may also leave the foe confused. It can also be used to scale rocky walls."
+                "description": "A charging attack that may also leave the foe confused. It can also be used to scale rocky walls.",
+                "makesContact": true
             }
         ]
     }
