@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { MapAnchor } from '@/lib/static/enums';
 import {
@@ -13,6 +13,7 @@ import {
     NpcItem,
 } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
+import SettingsHelpers from '@/lib/utils/SettingsHelpers';
 import ItemStackMarker from './ItemStackMarker/ItemStackMarker';
 import styles from './LocationMap.module.scss';
 import NpcItemMarker from './NpcItemMarker/NpcItemMarker';
@@ -89,6 +90,11 @@ const LocationMap: React.FC<LocationMapProps> = ({
     // HOOKS
     // -------------------------------------------------------------------------
 
+    const settings = useSyncExternalStore(
+        SettingsHelpers.subscribe,
+        SettingsHelpers.getSnapshot,
+        SettingsHelpers.getServerSnapshot
+    );
     const viewportRef = useRef<HTMLDivElement>(null);
     const dragOriginRef = useRef({ x: 0, y: 0, panX: 0, panY: 0 });
 
@@ -184,6 +190,31 @@ const LocationMap: React.FC<LocationMapProps> = ({
     // One NPC can hand over several items, so those sharing a spot share a box.
     const npcItemsBySpot = groupBySpot(items.filter(isNpcItem));
     const rewardItems = items.filter(isBattleRewardItem);
+    // One chip per marker kind present on this map. Each is backed by a
+    // "hide-*" setting, so its choice persists across every map.
+    const areBattlesShown = !settings['hide-battle-markers'];
+    const areItemsShown = !settings['hide-item-markers'];
+    const areWarpsShown = !settings['hide-warp-markers'];
+    const markerKinds = [
+        {
+            count: battles.length,
+            id: 'hide-battle-markers',
+            isShown: areBattlesShown,
+            label: 'Battles',
+        },
+        {
+            count: items.length,
+            id: 'hide-item-markers',
+            isShown: areItemsShown,
+            label: 'Items',
+        },
+        {
+            count: transitions.length,
+            id: 'hide-warp-markers',
+            isShown: areWarpsShown,
+            label: 'Warps',
+        },
+    ].filter((kind) => kind.count > 0);
     const hasMeasuredViewport =
         viewportSize.width > 0 || viewportSize.height > 0;
     // Both axes reserve EDGE_BUFFER_PX on each end for marker bleed (see
@@ -249,6 +280,13 @@ const LocationMap: React.FC<LocationMapProps> = ({
     // HANDLERS
     // -------------------------------------------------------------------------
 
+    const handleMarkerKindClick = async (
+        id: string,
+        isShown: boolean
+    ): Promise<void> => {
+        await SettingsHelpers.saveSetting(id, isShown);
+    };
+
     const handlePointerDown = (
         event: React.PointerEvent<HTMLDivElement>
     ): void => {
@@ -308,7 +346,29 @@ const LocationMap: React.FC<LocationMapProps> = ({
 
     return (
         <div className={styles['location-map']} id={id}>
-            <span className={styles.label}>Map</span>
+            <div className={styles.header}>
+                <span className={styles.label}>Map</span>
+                <div className={styles.filters}>
+                    {markerKinds.map((kind) => (
+                        <button
+                            aria-pressed={kind.isShown}
+                            className={[
+                                styles.filter,
+                                kind.isShown && styles['filter--active'],
+                            ]
+                                .filter(Boolean)
+                                .join(' ')}
+                            key={kind.id}
+                            onClick={() =>
+                                handleMarkerKindClick(kind.id, kind.isShown)
+                            }
+                            type="button"
+                        >
+                            {kind.label}
+                        </button>
+                    ))}
+                </div>
+            </div>
             <div
                 className={[
                     styles.viewport,
@@ -339,45 +399,55 @@ const LocationMap: React.FC<LocationMapProps> = ({
                         src={map}
                         unoptimized
                     />
-                    {transitions.map((transition) => (
-                        <TransitionMarker
-                            key={`${transition.location}-${transition.subarea ?? ''}-${transition.x}-${transition.y}`}
-                            mapHeight={map.height}
-                            mapWidth={map.width}
-                            onClick={onTransitionClick}
-                            transition={transition}
-                        />
-                    ))}
-                    {Array.from(fieldItemsBySpot, ([spot, spotItems]) => (
-                        <ItemStackMarker
-                            game={game}
-                            items={spotItems}
-                            key={spot}
-                        />
-                    ))}
-                    {Array.from(npcItemsBySpot, ([spot, spotItems]) => (
-                        <NpcItemMarker
-                            game={game}
-                            items={spotItems}
-                            key={spot}
-                            mapHeight={map.height}
-                            mapWidth={map.width}
-                        />
-                    ))}
-                    {battles.map((battle) => (
-                        <TrainerMarker
-                            game={game}
-                            isSelected={selectedBattle === battle}
-                            key={BattleHelpers.getBattleKey(battle)}
-                            mapHeight={map.height}
-                            mapWidth={map.width}
-                            onClick={onBattleClick}
-                            rewardItems={rewardItems.filter(
-                                (item) => item.battleKey === battle.battleKey
-                            )}
-                            trainer={battle}
-                        />
-                    ))}
+                    {areWarpsShown &&
+                        transitions.map((transition) => (
+                            <TransitionMarker
+                                key={`${transition.location}-${transition.subarea ?? ''}-${transition.x}-${transition.y}`}
+                                mapHeight={map.height}
+                                mapWidth={map.width}
+                                onClick={onTransitionClick}
+                                transition={transition}
+                            />
+                        ))}
+                    {areItemsShown &&
+                        Array.from(fieldItemsBySpot, ([spot, spotItems]) => (
+                            <ItemStackMarker
+                                game={game}
+                                items={spotItems}
+                                key={spot}
+                            />
+                        ))}
+                    {areItemsShown &&
+                        Array.from(npcItemsBySpot, ([spot, spotItems]) => (
+                            <NpcItemMarker
+                                game={game}
+                                items={spotItems}
+                                key={spot}
+                                mapHeight={map.height}
+                                mapWidth={map.width}
+                            />
+                        ))}
+                    {areBattlesShown &&
+                        battles.map((battle) => (
+                            <TrainerMarker
+                                game={game}
+                                isSelected={selectedBattle === battle}
+                                key={BattleHelpers.getBattleKey(battle)}
+                                mapHeight={map.height}
+                                mapWidth={map.width}
+                                onClick={onBattleClick}
+                                rewardItems={
+                                    areItemsShown
+                                        ? rewardItems.filter(
+                                              (item) =>
+                                                  item.battleKey ===
+                                                  battle.battleKey
+                                          )
+                                        : []
+                                }
+                                trainer={battle}
+                            />
+                        ))}
                 </div>
                 {tagPartnerBattleKey && (
                     <TagPartnerButton

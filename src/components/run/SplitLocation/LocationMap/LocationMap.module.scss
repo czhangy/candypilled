@@ -7,12 +7,56 @@
     overflow: hidden;
     width: 100%;
 
-    .label {
-        @include uppercase-label;
-
+    .header {
+        align-items: center;
         background: $background-light;
-        display: block;
+        display: flex;
+        gap: 0.75rem;
+        justify-content: space-between;
         padding: 0.4rem 0.75rem;
+
+        .label {
+            @include uppercase-label;
+        }
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+
+            .filter {
+                @include mono-label;
+
+                background: none;
+                border: 1px solid $border-subtle;
+                border-radius: 999px;
+                color: $text-dim;
+                cursor: pointer;
+                font-size: 0.65rem;
+                padding: 0.1rem 0.5rem;
+                text-decoration: line-through;
+                text-transform: uppercase;
+                transition:
+                    color 0.2s ease,
+                    border-color 0.2s ease;
+
+                @media (hover: hover) {
+                    &:not(.filter--active):hover {
+                        color: $foreground;
+                    }
+                }
+
+                &--active {
+                    border-color: var(--accent-color);
+                    color: var(--accent-color);
+                    text-decoration: none;
+                }
+
+                @media (prefers-reduced-motion: reduce) {
+                    transition: none;
+                }
+            }
+        }
     }
 
     .viewport {
