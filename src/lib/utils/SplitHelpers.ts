@@ -7,6 +7,15 @@ export default class SplitHelpers {
     // PUBLIC
     // -------------------------------------------------------------------------
 
+    /** Scrolls list's own scroll area (not the page) so link sits vertically centered. */
+    static centerLinkInList(list: HTMLElement, link: HTMLElement): void {
+        list.scrollTop =
+            link.offsetTop -
+            list.offsetTop -
+            list.clientHeight / 2 +
+            link.offsetHeight / 2;
+    }
+
     /** The highest level on split's last battle's team, or null if it has no battles, an empty team, or completedSplits marks the game as complete (no cap applies once the Hall of Fame is unlocked). */
     static getLevelCap(
         game: Game,

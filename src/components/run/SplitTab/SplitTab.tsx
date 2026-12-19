@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import Tooltip from '@/components/common/Tooltip/Tooltip';
 import SplitLocation from '@/components/run/SplitLocation/SplitLocation';
@@ -60,6 +60,8 @@ const SplitTab: React.FC<SplitTabProps> = ({
     // -------------------------------------------------------------------------
     // HOOKS
     // -------------------------------------------------------------------------
+
+    const tocListRef = useRef<HTMLUListElement>(null);
 
     const settings = useSyncExternalStore(
         SettingsHelpers.subscribe,
@@ -134,6 +136,16 @@ const SplitTab: React.FC<SplitTabProps> = ({
 
         return () => observer.disconnect();
     }, [currentSplit, stickyOffset]);
+
+    useEffect(() => {
+        const list = tocListRef.current;
+        const activeLink = list?.querySelector<HTMLElement>(
+            `a[href="#${activeLocationSlug}"]`
+        );
+        if (!list || !activeLink) return;
+
+        SplitHelpers.centerLinkInList(list, activeLink);
+    }, [activeLocationSlug]);
 
     useEffect(() => {
         if (!selectedBattleKey) return;
@@ -251,7 +263,7 @@ const SplitTab: React.FC<SplitTabProps> = ({
                             <Image alt="" fill sizes="8rem" src={badge} />
                         </div>
                         <span className={styles['toc-label']}>Locations</span>
-                        <ul className={styles['toc-list']}>
+                        <ul className={styles['toc-list']} ref={tocListRef}>
                             {currentSplit?.locations.map((location, index) => {
                                 const caughtPokemonName = getCaughtPokemonName(
                                     location.name

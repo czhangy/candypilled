@@ -1,6 +1,6 @@
 'use client';
 
-import { useSyncExternalStore } from 'react';
+import { useEffect, useRef, useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import Tooltip from '@/components/common/Tooltip/Tooltip';
 import SplitLocation from '@/components/run/SplitLocation/SplitLocation';
@@ -8,6 +8,7 @@ import { AreaRef, Encounter, Game, Location, Run } from '@/lib/static/types';
 import EncounterHelpers from '@/lib/utils/EncounterHelpers';
 import PokemonHelpers from '@/lib/utils/PokemonHelpers';
 import SettingsHelpers from '@/lib/utils/SettingsHelpers';
+import SplitHelpers from '@/lib/utils/SplitHelpers';
 import styles from './LocationsTab.module.scss';
 
 type LocationsTabProps = {
@@ -50,6 +51,8 @@ const LocationsTab: React.FC<LocationsTabProps> = ({
     // -------------------------------------------------------------------------
     // HOOKS
     // -------------------------------------------------------------------------
+
+    const tocListRef = useRef<HTMLUListElement>(null);
 
     const settings = useSyncExternalStore(
         SettingsHelpers.subscribe,
@@ -97,6 +100,20 @@ const LocationsTab: React.FC<LocationsTabProps> = ({
               ? battleLocationIndex
               : 0;
     const activeLocation = locations[activeIndex] as Location | undefined;
+
+    // -------------------------------------------------------------------------
+    // EFFECTS
+    // -------------------------------------------------------------------------
+
+    useEffect(() => {
+        const list = tocListRef.current;
+        const activeLink = list?.querySelector<HTMLElement>(
+            `.${styles['toc-link--active']}`
+        );
+        if (!list || !activeLink) return;
+
+        SplitHelpers.centerLinkInList(list, activeLink);
+    }, [activeIndex]);
 
     // -------------------------------------------------------------------------
     // COMPUTATIONS
@@ -175,7 +192,7 @@ const LocationsTab: React.FC<LocationsTabProps> = ({
             <div className={styles.body}>
                 <nav className={styles.toc}>
                     <div className={styles['toc-header']}>
-                        <ul className={styles['toc-list']}>
+                        <ul className={styles['toc-list']} ref={tocListRef}>
                             {locations.map((location, index) => {
                                 const caughtPokemonName = getCaughtPokemonName(
                                     location.name
