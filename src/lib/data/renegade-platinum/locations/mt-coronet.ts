@@ -504,13 +504,6 @@ const MT_CORONET: Location = {
                     count: 1,
                     hidden: true,
                     slug: 'star-piece',
-                    x: 69.17,
-                    y: 16.3,
-                },
-                {
-                    count: 1,
-                    hidden: true,
-                    slug: 'star-piece',
                     x: 74.17,
                     y: 22.83,
                 },
@@ -696,13 +689,6 @@ const MT_CORONET: Location = {
                     slug: 'star-piece',
                     x: 66.94,
                     y: 83.76,
-                },
-                {
-                    count: 1,
-                    hidden: true,
-                    slug: 'star-piece',
-                    x: 71.77,
-                    y: 89.41,
                 },
                 {
                     count: 1,

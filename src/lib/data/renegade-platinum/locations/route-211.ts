@@ -69,8 +69,8 @@ const ROUTE_211: Location = {
                     count: 1,
                     hidden: false,
                     slug: 'red-flute',
-                    x: 48.44,
-                    y: 7.81,
+                    x: 48.63,
+                    y: 7.03,
                 },
                 {
                     count: 1,
@@ -79,7 +79,7 @@ const ROUTE_211: Location = {
                     x: 54.69,
                     y: 73.44,
                 },
-                { count: 1, hidden: true, slug: 'calcium', x: 48.44, y: 7.81 },
+                { count: 1, hidden: true, slug: 'calcium', x: 48.63, y: 7.03 },
                 { count: 99, npc: true, slug: 'psych-up', x: 45.41, y: 53.32 },
                 {
                     count: 5,

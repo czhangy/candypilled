@@ -6,6 +6,12 @@ const RAVAGED_PATH: Location = {
     name: 'Ravaged Path',
     map: ravagedPath,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 99, hidden: false, slug: 'rock-tomb', x: 20.31, y: 66.31 },
+        { count: 1, hidden: false, slug: 'luck-incense', x: 54.69, y: 18.35 },
+        { count: 99, hidden: false, slug: 'stone-edge', x: 89.06, y: 6.83 },
+        { count: 1, hidden: false, slug: 'expert-belt', x: 35.94, y: 66.31 },
+    ],
     encountersKey: 'ravaged-path',
     methodSplits: [
         { method: EncounterMethod.Cave, split: 'Roark' },
