@@ -108,6 +108,14 @@ const MoveDetail: React.FC<MoveDetailProps> = ({
                                     {values.pp}
                                 </span>
                             </div>
+                            <div className={styles.stat}>
+                                <span className={styles['stat-label']}>
+                                    Contact
+                                </span>
+                                <span className={styles['stat-value']}>
+                                    {values.makesContact ? 'Yes' : 'No'}
+                                </span>
+                            </div>
                             {moveData.priority !== 0 && (
                                 <div className={styles.stat}>
                                     <span className={styles['stat-label']}>

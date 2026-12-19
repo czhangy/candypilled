@@ -29,7 +29,7 @@ Then create `src/lib/data/<slug>/ONBOARDING.md` and record every answer in it. L
 | Is there a trusted decomp of this exact game?                                                                         | Trainer data, badge bits and flags come from the decomp. Without one, they come from a tracker or a real save.                                       |
 | Does it change the trainer AI (scripts, flags or per-trainer flag assignments) from its base game?                    | Whether `battle-ai-flags` and `move-ai-rules` can reuse the base game's data, or need the hack's own `trdata` flags and AI script diff.              |
 | Is it one of a set of variants that differ only in wild encounters (like Diamond and Pearl)?                          | One shared data folder plus a subfolder per variant.                                                                                                 |
-| What generation and PokeAPI version-group slug does it use? (For a hack, that of the base game it patches.)           | `Game.generation`, `Game.version`, and the encounter scraper config.                                                                                 |
+| What generation and PokeAPI version-group slug does it use? (For a hack, that of the base game it patches.)           | `Game.generation`, `Game.version`, and the PokeAPI version slug used for encounters.                                                                 |
 | Which sprite and badge art does it use?                                                                               | Whether `badgeAssetFolder`, `trainerAssetFolder` and `pokemonAssetFolder` reuse an existing folder, or need new art.                                 |
 | What is its accent color?                                                                                             | `Game.accentColor`.                                                                                                                                  |
 | Does it need a text contrast color? (Optional.)                                                                       | `Game.textContrastColor`, omitted when not needed.                                                                                                   |
@@ -80,12 +80,9 @@ Then check `public/pokemon/` for the sprite folder (`Game.pokemonAssetFolder ?? 
 
 ## 5. Encounters
 
-- **Vanilla:**
-    1. Add `src/lib/scripts/pokeapi/game-versions/<slug>.ts` exporting a `GameVersion` (shape: an existing file) and register it in `GAME_VERSIONS` in that folder's `index.ts`. `version` is the exact PokeAPI version slug.
-    2. Run `npm run pokeapi:encounters <slug>`. It writes `src/lib/data/<slug>/encounters/encounters.json`, already shaped like `Record<string, Encounter[]>` with `method` as a raw string.
-    3. Convert it to `encounters.ts` with a throwaway script: replace each `method` with `EncounterMethod.<PascalCase>`, wrap it as `export const ENCOUNTERS: Record<string, Encounter[]> = ...`, then `prettier --write`. Never hand-transcribe. Delete the JSON and the script.
+- **Vanilla:** Source encounters from PokeAPI (`https://pokeapi.co/api/v2/`), filtering each location area's `pokemon_encounters` to the game's exact PokeAPI version slug (e.g. `diamond`). Write `encounters.ts` with a throwaway script that pulls and converts the data, mapping each method to `EncounterMethod.<PascalCase>`. Never hand-transcribe. Delete the script afterwards.
 - **A hack:** PokeAPI doesn't cover it. Ask the user for the encounter source, record it in `ONBOARDING.md`, and author `encounters.ts` from it.
-- **Variants:** do this once per variant, each with its own `GameVersion` id and PokeAPI version slug, writing to that variant's `encounters.ts`.
+- **Variants:** do this once per variant, each with its own PokeAPI version slug, writing to that variant's `encounters.ts`.
 
 Once `encounters.ts` is populated:
 
