@@ -63,11 +63,12 @@ What the player pays with decides where it goes.
 Positions come from the game's event data (the tile of the object, event or NPC), never from a guess on the image.
 
 - **Ground, hidden and plant items:** the center of the tile.
-- **The map image is the final check on a tile.** A capture can draw a scripted NPC away from its data tile. Calibrate the tile grid from fixed features in the image (mats, pots, doorways, other sprites that sit on their data tiles), take the NPC's tile from that grid, and then do the tile arithmetic. Do not trust either source alone, and do not measure a sprite when the grid gives the answer.
+- **The map image is the final check on a tile.** A capture can draw a scripted NPC away from its data tile, or not draw it at all (see below). Calibrate the tile grid from fixed features in the image (mats, pots, doorways, other sprites that sit on their data tiles), take the NPC's tile from that grid, and then do the tile arithmetic. Do not trust either source alone, and do not measure a sprite when the grid gives the answer.
 - **A door marker sits on the door graphic the player sees,** not on the warp tile in the data, which can be off by a tile or more.
 - **NPC items:** positioned exactly like a battle marker (the formulas in the `battle-marker-placement` skill).
 - **Image origin and awkward maps** (cropped interiors, stitched rooms, tilted cameras, elevation): follow `battle-marker-placement`.
-- **An interior with no map** (a house, a shop): a `FieldItem` on that building's door, whatever kind it would otherwise be. Keep `hidden: true` for an item that is hidden in the game, since hidden items are never ordinary. Give every item behind one door the same `x`/`y`, the door's center: the map lays them out as one block. Never offset them by hand. Only a door can be shared this way; two items never lie on the same ground, so ground items at one position mean the data is wrong.
+- **Images whose size isn't a multiple of the tile size** have a partial top row or left column, so the tile formula lands a few pixels off. Measure the item sprites on that image, take the offset from them, and check it on every item. Measure per game: never carry one game's offset to another.
+- **An interior with no map** (a house, a shop): a `FieldItem` on that building's door, whatever kind it would otherwise be. Keep `hidden: true` for an item that is hidden in the game, since hidden items are never ordinary. Space the items behind one door 24 px apart in a row centered on the door. Only a door holds several items. On the ground two items never share a spot, except a hidden item on the tile of a visible one; any other repeat means the data is wrong.
 - **An unmapped part of a place that is already mapped** (a missing floor or room of a modeled building or cave): don't use a door. Ask the user for that map and add it as a subarea.
 - **An item goes on the area whose image shows its spot.** When one source map is cut into several subareas, check which image holds the tile. When one area has several images (before and after an event, high and low water, per version or gender), put the item on each state it can be collected in, and ask when that isn't clear.
 
@@ -77,7 +78,7 @@ A script that finds the tile's surroundings in the app's image (render the game'
 
 Captures often lack a pickup already collected, a plant not yet grown or an NPC who has left.
 
-- Keep the correct kind and position anyway. Never turn an undrawn NPC into a ground chip.
+- Keep the correct kind and position anyway. Never turn an undrawn NPC into a ground chip. When the giver is spawned by a script and has no object in the map data, take the position from a recapture that draws them, or ask; never guess a tile.
 - **Berry patches are expected to be empty on the map.** Every stocked patch still gets its marker on the soil plot, and a map showing bare soil or a pot is correct. Don't flag it for recapture or skip the patch for having no tree. Only a rendered tree (Mirage Island) is unusual.
 - List every undrawn NPC, pickup and plant for the user so they can recapture the map.
 - A recapture must come from the same game, not a sister version that draws the place differently.
@@ -101,7 +102,7 @@ Use the game's own data, never memory or another game.
 - **Decomp:** the map event files (objects and background events), map and shared scripts, the item pickup table and the new-game script that stocks plants.
 - **No decomp, or a hack:** the hack's own map data or documentation. The base game's items don't apply to a hack. Ask the user for whatever the source doesn't give, including positions and subareas.
 - **Variant group:** check every version's data before sharing a marker, and don't miss version-exclusive locations, which aren't in the shared `locations.ts`.
-- **Reusing another game's coordinates:** only when the images share size and origin. Back-solve the origin from that game's known markers and diff the images before copying any x/y.
+- **Reusing another game's coordinates:** only when the images share size and origin. Back-solve the origin from that game's known markers and diff the images before copying any x/y. Similar maps often differ by a few sprites or a row, so re-measure each game's markers.
 - **Placeholder values:** the data can hold values the game never uses (prices of items nobody sells, for example). Never take them as real. Ask the user for the true value.
 
 ## Workflow
@@ -113,4 +114,4 @@ Use the game's own data, never memory or another game.
 
 ## Completeness audit
 
-Before calling a game finished, list every pickup, hidden item, stocked plant and gift script in the game's data, including every version of a variant group, and diff it against the app's items. Every gap must be a deliberate skip or a map the app doesn't have. Name both to the user.
+Before calling a game finished, list every pickup, hidden item, stocked plant and gift script in the game's data, including every version of a variant group, and diff it against the app's items. Every gap must be a deliberate skip or a map the app doesn't have. Name both to the user. Include gifts from unmapped interiors in the list: their door chips match no pickup, and are correct.
