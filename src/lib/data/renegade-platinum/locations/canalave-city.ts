@@ -1,11 +1,16 @@
 import { canalaveCity } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const CANALAVE_CITY: Location = {
     name: 'Canalave City',
     map: canalaveCity,
     mapAnchor: MapAnchor.Bottom,
+    items: [
+        { count: 99, hidden: false, slug: 'u-turn', x: 7.81, y: 91.41 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 14.06, y: 77.34 },
+        { count: 99, hidden: false, slug: 'skill-swap', x: 70.31, y: 69.53 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -36,22 +41,6 @@ const CANALAVE_CITY: Location = {
         },
     ],
     encountersKey: 'canalave-city',
-    items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from NPC',
-            slug: 'skill-swap',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'u-turn',
-        },
-    ],
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },
         { method: EncounterMethod.OldRod, split: 'Byron' },

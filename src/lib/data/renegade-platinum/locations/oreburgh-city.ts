@@ -2,7 +2,7 @@ import {
     oreburghCityCity,
     oreburghCityPokemonCenter,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const OREBURGH_CITY: Location = {
@@ -12,6 +12,52 @@ const OREBURGH_CITY: Location = {
             name: 'City',
             map: oreburghCityCity,
             mapAnchor: MapAnchor.TopLeft,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dire-hit',
+                    x: 61.72,
+                    y: 60.16,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'yellow-shard',
+                    x: 55.47,
+                    y: 58.59,
+                },
+                { count: 1, hidden: true, slug: 'pearl', x: 55.47, y: 57.03 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 60.16,
+                    y: 58.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dusk-ball',
+                    x: 24.22,
+                    y: 16.41,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'great-ball',
+                    x: 88.28,
+                    y: 44.53,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'super-potion',
+                    x: 88.33,
+                    y: 89.16,
+                },
+                { count: 1, npc: true, slug: 'oval-stone', x: 16.45, y: 25.1 },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -28,36 +74,6 @@ const OREBURGH_CITY: Location = {
                 },
             ],
             encountersKey: 'oreburgh-city-trade',
-            items: [
-                {
-                    category: ItemCategory.EvolutionItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from boy after tour',
-                    slug: 'oval-stone',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from girl in top-left building',
-                    slug: 'dusk-ball',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from boy in bottom-right building',
-                    slug: 'great-ball',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'Poké Mart',
-                    slug: 'poke-ball',
-                },
-            ],
             methodSplits: [{ method: EncounterMethod.Trade, split: 'Roark' }],
             transitions: [
                 {
@@ -94,7 +110,7 @@ const OREBURGH_CITY: Location = {
                     height: 32,
                     location: 'Oreburgh Mine',
                     subarea: 'B1F',
-                    width: 32,
+                    width: 80,
                     x: 72.75,
                     y: 92.19,
                 },
@@ -112,58 +128,22 @@ const OREBURGH_CITY: Location = {
             name: 'Pokémon Center',
             map: oreburghCityPokemonCenter,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'oreburgh-city',
-            items: [
+            shops: [
                 {
-                    category: ItemCategory.Consumable,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'power-herb',
-                },
-                {
-                    category: ItemCategory.Consumable,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'mental-herb',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'thick-club',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'twisted-spoon',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'soft-sand',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'focus-band',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'hard-stone',
+                    currency: 'money',
+                    items: [
+                        { cost: 100, slug: 'power-herb' },
+                        { cost: 100, slug: 'mental-herb' },
+                        { cost: 500, slug: 'thick-club' },
+                        { cost: 100, slug: 'twisted-spoon' },
+                        { cost: 100, slug: 'soft-sand' },
+                        { cost: 200, slug: 'focus-band' },
+                        { cost: 100, slug: 'hard-stone' },
+                    ],
+                    name: 'Thief Shop',
                 },
             ],
+            encountersKey: 'oreburgh-city',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Roark' }],
             battles: [
                 {

@@ -6,6 +6,7 @@ const DEWFORD_GYM: Location = {
     name: 'Dewford Gym',
     map: dewfordGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-brawly', count: 1, slug: 'bulk-up' }],
     battles: [
         {
             battleKey: 'battle-girl-laura',

@@ -6,6 +6,13 @@ const ROUTE_216: Location = {
     name: 'Route 216',
     map: route216,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 1, hidden: false, slug: 'ice-beam', x: 93.23, y: 26.56 },
+        { count: 1, hidden: false, slug: 'ice-heal', x: 56.77, y: 39.06 },
+        { count: 1, hidden: false, slug: 'mental-herb', x: 73.44, y: 17.19 },
+        { count: 1, hidden: false, slug: 'hp-up', x: 82.81, y: 7.81 },
+        { count: 1, hidden: true, slug: 'full-heal', x: 72.4, y: 79.69 },
+    ],
     encountersKey: 'sinnoh-route-216',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Candice' }],
     battles: [

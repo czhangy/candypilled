@@ -6,6 +6,7 @@ const CONTEST_HALL: Location = {
     name: 'Contest Hall',
     map: contestHall,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, npc: true, slug: 'shiny-stone', x: 55.2, y: 64.71 }],
     transitions: [
         {
             height: 32,

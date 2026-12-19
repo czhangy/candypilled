@@ -7,7 +7,14 @@ const GAME_CORNER: Location = {
     map: gameCorner,
     mapAnchor: MapAnchor.Center,
     transitions: [
-        { height: 32, location: 'Veilstone City', width: 32, x: 30, y: 94.34 },
+        {
+            height: 32,
+            location: 'Veilstone City',
+            subarea: 'City',
+            width: 32,
+            x: 30,
+            y: 94.34,
+        },
     ],
 };
 

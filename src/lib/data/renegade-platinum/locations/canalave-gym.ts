@@ -4,7 +4,7 @@ import {
     canalaveGym3f,
     canalaveGym4f,
 } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const CANALAVE_GYM: Location = {
@@ -172,13 +172,7 @@ const CANALAVE_GYM: Location = {
             map: canalaveGym4f,
             mapAnchor: MapAnchor.Center,
             items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Byron',
-                    slug: 'flash-cannon',
-                },
+                { battleKey: 'leader-byron', count: 99, slug: 'flash-cannon' },
             ],
             battles: [
                 {

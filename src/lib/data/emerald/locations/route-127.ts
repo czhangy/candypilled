@@ -6,6 +6,11 @@ const ROUTE_127: Location = {
     name: 'Route 127',
     map: route127,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'zinc', x: 18.12, y: 8.12 },
+        { count: 1, hidden: false, slug: 'carbos', x: 80.62, y: 49.38 },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 16.88, y: 25.62 },
+    ],
     encountersKey: 'hoenn-route-127',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

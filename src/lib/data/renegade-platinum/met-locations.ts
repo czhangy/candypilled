@@ -93,7 +93,7 @@ export const MET_LOCATIONS: Record<number, string> = {
     107: 'Footstep House',
     108: 'Café Cabin',
     109: 'Grand Lake',
-    110: 'Seven Stars Restaurant',
+    110: 'Restaurant',
     117: 'Distortion World',
     118: 'Global Terminal',
     121: "Rotom's Room",

@@ -58,6 +58,15 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '2F',
             map: teamGalacticEternaBuilding2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'x-speed',
+                    x: 12.32,
+                    y: 92.86,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -111,6 +120,15 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '3F',
             map: teamGalacticEternaBuilding3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'x-sp-atk',
+                    x: 43.26,
+                    y: 63.26,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -163,6 +181,23 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '4F',
             map: teamGalacticEternaBuilding4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'revive', x: 38.84, y: 48.24 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'blue-shard',
+                    x: 34.42,
+                    y: 48.24,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'up-grade',
+                    x: 91.88,
+                    y: 40.99,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

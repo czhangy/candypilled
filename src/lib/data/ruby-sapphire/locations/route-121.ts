@@ -7,6 +7,18 @@ const ROUTE_121: Location = {
     name: 'Route 121',
     map: route121,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 2, hidden: false, slug: 'persim-berry', x: 18.12, y: 12.5 },
+        { count: 2, hidden: false, slug: 'aspear-berry', x: 19.38, y: 12.5 },
+        { count: 2, hidden: false, slug: 'rawst-berry', x: 20.62, y: 12.5 },
+        { count: 2, hidden: false, slug: 'chesto-berry', x: 21.88, y: 12.5 },
+        { count: 3, hidden: false, slug: 'nanab-berry', x: 81.88, y: 72.5 },
+        { count: 3, hidden: false, slug: 'nanab-berry', x: 83.12, y: 72.5 },
+        { count: 1, hidden: false, slug: 'carbos', x: 69.38, y: 52.5 },
+        { count: 1, hidden: true, slug: 'hp-up', x: 29.38, y: 52.5 },
+        { count: 1, hidden: true, slug: 'nugget', x: 73.12, y: 17.5 },
+        { count: 1, hidden: true, slug: 'full-heal', x: 90.62, y: 27.5 },
+    ],
     encountersKey: 'hoenn-route-121',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Winona' },

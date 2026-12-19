@@ -1,21 +1,17 @@
 import { route202Dawn, route202Lucas } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_202: Location = {
     name: 'Route 202',
     map: { male: route202Dawn, female: route202Lucas },
     mapAnchor: MapAnchor.Center,
-    encountersKey: 'sinnoh-route-202',
     items: [
-        {
-            category: ItemCategory.PokeBall,
-            count: 30,
-            hidden: false,
-            method: 'Gift from Dawn/Lucas after battle',
-            slug: 'poke-ball',
-        },
+        { count: 1, hidden: false, slug: 'potion', x: 7.81, y: 20.31 },
+        { battleKey: 'pkmn-trainer-dawn', count: 30, slug: 'poke-ball' },
+        { battleKey: 'pkmn-trainer-lucas', count: 30, slug: 'poke-ball' },
     ],
+    encountersKey: 'sinnoh-route-202',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },
         { method: EncounterMethod.PokeRadar, split: 'Roark' },

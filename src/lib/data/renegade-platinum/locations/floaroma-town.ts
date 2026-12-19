@@ -2,7 +2,7 @@ import {
     floaromaTownPokemonCenter,
     floaromaTownTown,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const FLOAROMA_TOWN: Location = {
@@ -12,6 +12,29 @@ const FLOAROMA_TOWN: Location = {
             name: 'Town',
             map: floaromaTownTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'aerial-ace',
+                    x: 35.94,
+                    y: 45.31,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 57.81,
+                    y: 35.94,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'cheri-berry',
+                    x: 70.31,
+                    y: 35.94,
+                },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -34,36 +57,6 @@ const FLOAROMA_TOWN: Location = {
                 },
             ],
             encountersKey: 'floaroma-town-trade',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'cheri-berry',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from old man in centermost house',
-                    slug: 'aerial-ace',
-                },
-                {
-                    category: ItemCategory.PokeBall,
-                    count: 1,
-                    hidden: false,
-                    method: 'Poké Mart',
-                    slug: 'poke-ball',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Trade, split: 'Gardenia' },
             ],
@@ -115,44 +108,24 @@ const FLOAROMA_TOWN: Location = {
             name: 'Pokémon Center',
             map: floaromaTownPokemonCenter,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'floaroma-town',
-            items: [
+            shops: [
                 {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'metal-coat',
-                },
-                {
-                    category: ItemCategory.EvolutionItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'electirizer',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'leftovers',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'deep-sea-scale',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Thief shop',
-                    slug: 'miracle-seed',
+                    currency: 'money',
+                    items: [
+                        { cost: 100, slug: 'metal-coat' },
+                        { cost: 2100, slug: 'electirizer' },
+                        { cost: 200, slug: 'deep-sea-scale' },
+                        { cost: 1400, slug: 'pearl' },
+                        { cost: 7500, slug: 'big-pearl' },
+                        { cost: 200, slug: 'leftovers' },
+                        { cost: 100, slug: 'miracle-seed' },
+                        { cost: 500, slug: 'tiny-mushroom' },
+                        { cost: 5000, slug: 'big-mushroom' },
+                    ],
+                    name: 'Thief Shop',
                 },
             ],
+            encountersKey: 'floaroma-town',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Gardenia' }],
             battles: [
                 {

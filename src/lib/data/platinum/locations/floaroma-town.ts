@@ -1,11 +1,16 @@
 import { floaromaTown } from '@/lib/data/platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const FLOAROMA_TOWN: Location = {
     name: 'Floaroma Town',
     map: floaromaTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'pluck', x: 35.94, y: 45.31 },
+        { count: 1, hidden: false, slug: 'oran-berry', x: 57.81, y: 35.94 },
+        { count: 1, hidden: false, slug: 'cheri-berry', x: 70.31, y: 35.94 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -25,22 +30,6 @@ const FLOAROMA_TOWN: Location = {
                 { cost: 1000, slug: 'net-ball' },
             ],
             name: 'Poké Mart',
-        },
-    ],
-    items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'oran-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'cheri-berry',
         },
     ],
     transitions: [

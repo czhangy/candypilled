@@ -1,11 +1,36 @@
 import { pastoriaCity } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const PASTORIA_CITY: Location = {
     name: 'Pastoria City',
     map: pastoriaCity,
     mapAnchor: MapAnchor.TopRight,
+    items: [
+        { count: 1, hidden: false, slug: 'mystic-water', x: 80.47, y: 44.53 },
+        { count: 1, hidden: true, slug: 'zinc', x: 11.72, y: 89.84 },
+        { count: 5, hidden: false, slug: 'persim-berry', x: 50.78, y: 44.53 },
+        { count: 5, hidden: false, slug: 'nanab-berry', x: 52.34, y: 44.53 },
+        { count: 5, hidden: false, slug: 'nanab-berry', x: 53.91, y: 44.53 },
+        { count: 5, hidden: false, slug: 'persim-berry', x: 55.47, y: 44.53 },
+        { count: 99, hidden: false, slug: 'occa-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'passho-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'wacan-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'rindo-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'yache-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'chople-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'kebia-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'shuca-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'coba-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'payapa-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'tanga-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'charti-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'kasib-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'haban-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'colbur-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'babiri-berry', x: 21.09, y: 69.53 },
+        { count: 99, hidden: false, slug: 'chilan-berry', x: 21.09, y: 69.53 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -32,22 +57,6 @@ const PASTORIA_CITY: Location = {
         },
     ],
     encountersKey: 'pastoria-city',
-    items: [
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'persim-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'nanab-berry',
-        },
-    ],
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },
         { method: EncounterMethod.OldRod, split: 'Wake' },

@@ -6,6 +6,25 @@ const LITTLEROOT_TOWN: Location = {
     name: 'Littleroot Town',
     map: littlerootTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 5, hidden: false, slug: 'poke-ball', x: 37.5, y: 82.5 },
+        {
+            count: 1,
+            gender: 'male',
+            hidden: false,
+            slug: 'amulet-coin',
+            x: 27.5,
+            y: 42.5,
+        },
+        {
+            count: 1,
+            gender: 'female',
+            hidden: false,
+            slug: 'amulet-coin',
+            x: 72.5,
+            y: 42.5,
+        },
+    ],
     transitions: [
         {
             direction: 'up',

@@ -1,0 +1,48 @@
+@use '@/styles/constants' as *;
+@use '@/styles/mixins' as *;
+
+// A trainer marker's box, but display only: no pulse.
+.npc-item-marker {
+    background: color-mix(in srgb, var(--accent-color) 15%, transparent);
+    border: 2px solid var(--accent-color);
+    box-shadow: $marker-ring;
+    height: var(--height);
+    left: var(--x);
+    position: absolute;
+    top: var(--y);
+    transform: translate(-50%, -50%);
+    transition: background 0.15s ease;
+    width: var(--width);
+
+    @media (hover: hover) {
+        &:hover {
+            background: color-mix(
+                in srgb,
+                var(--accent-color) 30%,
+                transparent
+            );
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+    }
+
+    .npc-item-marker__tooltip {
+        @include marker-tooltip;
+    }
+
+    // The first column hangs off the box's top-left corner like a single tag
+    // does (half a 1.1rem tag past it); extra columns grow leftwards.
+    .npc-item-marker__tags {
+        direction: rtl;
+        display: grid;
+        gap: 2px;
+        grid-auto-flow: column;
+        grid-template-rows: repeat(var(--rows), auto);
+        position: absolute;
+        right: 100%;
+        top: 0;
+        transform: translate(0.55rem, -50%);
+    }
+}

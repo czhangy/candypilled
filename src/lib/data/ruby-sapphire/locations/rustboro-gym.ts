@@ -6,6 +6,7 @@ const RUSTBORO_GYM: Location = {
     name: 'Rustboro Gym',
     map: rustboroGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-roxanne', count: 1, slug: 'rock-tomb' }],
     transitions: [
         {
             height: 32,

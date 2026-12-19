@@ -1,20 +1,12 @@
 import { pastoriaGym } from '@/lib/data/renegade-platinum/maps';
-import { FieldCondition, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { FieldCondition, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const PASTORIA_GYM: Location = {
     name: 'Pastoria Gym',
     map: pastoriaGym,
     mapAnchor: MapAnchor.Bottom,
-    items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Wake',
-            slug: 'waterfall',
-        },
-    ],
+    items: [{ battleKey: 'leader-wake', count: 1, slug: 'waterfall' }],
     battles: [
         {
             battleKey: 'tuber-m-jacky',

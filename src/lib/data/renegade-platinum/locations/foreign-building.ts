@@ -6,6 +6,7 @@ const FOREIGN_BUILDING: Location = {
     name: 'Foreign Building',
     map: foreignBuilding,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 99, npc: true, slug: 'rest', x: 29.84, y: 55.66 }],
     transitions: [
         {
             height: 32,

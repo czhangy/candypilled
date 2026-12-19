@@ -15,6 +15,7 @@ const SOLACEON_RUINS: Location = {
             name: '1F',
             map: solaceonRuins1f,
             mapAnchor: MapAnchor.Center,
+            items: [{ count: 1, hidden: true, slug: 'repel', x: 13.22, y: 42 }],
             transitions: [
                 {
                     height: 32,
@@ -64,6 +65,15 @@ const SOLACEON_RUINS: Location = {
             name: 'B2F',
             map: solaceonRuinsB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'escape-rope',
+                    x: 18.54,
+                    y: 83.25,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -137,6 +147,37 @@ const SOLACEON_RUINS: Location = {
             name: 'B4F',
             map: solaceonRuinsB4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'mind-plate',
+                    x: 11.44,
+                    y: 76.85,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'odd-incense',
+                    x: 16.1,
+                    y: 76.85,
+                },
+                { count: 1, hidden: false, slug: 'nugget', x: 11.44, y: 65.02 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 16.1,
+                    y: 65.02,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'big-mushroom',
+                    x: 90.9,
+                    y: 83.74,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

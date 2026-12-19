@@ -1,11 +1,21 @@
 import { solaceonTown } from '@/lib/data/platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SOLACEON_TOWN: Location = {
     name: 'Solaceon Town',
     map: solaceonTown,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'persim-berry', x: 33.59, y: 73.44 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 35.16, y: 73.44 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 36.72, y: 73.44 },
+        { count: 1, hidden: false, slug: 'figy-berry', x: 38.28, y: 73.44 },
+        { count: 1, hidden: false, slug: 'pp-up', x: 63.28, y: 70.31 },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 78.91, y: 42.19 },
+        { count: 1, hidden: true, slug: 'big-mushroom', x: 78.91, y: 1.56 },
+        { count: 1, hidden: false, slug: 'seal-case', x: 58.59, y: 51.56 },
+    ],
     shops: [
         {
             currency: 'money',
@@ -29,29 +39,6 @@ const SOLACEON_TOWN: Location = {
                 { cost: 1000, slug: 'dusk-ball' },
             ],
             name: 'Poké Mart',
-        },
-    ],
-    items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'persim-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'nanab-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'figy-berry',
         },
     ],
     transitions: [

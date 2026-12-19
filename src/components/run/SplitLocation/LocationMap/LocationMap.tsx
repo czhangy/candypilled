@@ -3,9 +3,19 @@
 import { useEffect, useRef, useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { MapAnchor } from '@/lib/static/enums';
-import { Battle, Game, MapTransition } from '@/lib/static/types';
+import {
+    Battle,
+    BattleRewardItem,
+    FieldItem,
+    Game,
+    LocationItem,
+    MapTransition,
+    NpcItem,
+} from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
+import ItemStackMarker from './ItemStackMarker/ItemStackMarker';
 import styles from './LocationMap.module.scss';
+import NpcItemMarker from './NpcItemMarker/NpcItemMarker';
 import TagPartnerButton from './TagPartnerButton/TagPartnerButton';
 import TrainerMarker from './TrainerMarker/TrainerMarker';
 import TransitionMarker from './TransitionMarker/TransitionMarker';
@@ -19,6 +29,7 @@ type LocationMapProps = {
     game: Game;
     id?: string;
     isTagPartnerSelected?: boolean;
+    items: LocationItem[];
     map: StaticImageData;
     mapAnchor: MapAnchor;
     onBattleClick: (battle: Battle) => void;
@@ -37,6 +48,7 @@ const LocationMap: React.FC<LocationMapProps> = ({
     game,
     id,
     isTagPartnerSelected,
+    items,
     map,
     mapAnchor,
     onBattleClick,
@@ -144,10 +156,34 @@ const LocationMap: React.FC<LocationMapProps> = ({
         }
     };
 
+    const groupBySpot = <Item extends FieldItem | NpcItem>(
+        spotted: Item[]
+    ): Map<string, Item[]> => {
+        const bySpot = new Map<string, Item[]>();
+        spotted.forEach((item: Item) => {
+            const spot = `${item.x}-${item.y}`;
+            bySpot.set(spot, [...(bySpot.get(spot) ?? []), item]);
+        });
+        return bySpot;
+    };
+
+    const isFieldItem = (item: LocationItem): item is FieldItem =>
+        'hidden' in item;
+
+    const isNpcItem = (item: LocationItem): item is NpcItem => 'npc' in item;
+
+    const isBattleRewardItem = (item: LocationItem): item is BattleRewardItem =>
+        'battleKey' in item;
+
     // -------------------------------------------------------------------------
     // RENDERING
     // -------------------------------------------------------------------------
 
+    // Items behind one door share a spot, so they share a block.
+    const fieldItemsBySpot = groupBySpot(items.filter(isFieldItem));
+    // One NPC can hand over several items, so those sharing a spot share a box.
+    const npcItemsBySpot = groupBySpot(items.filter(isNpcItem));
+    const rewardItems = items.filter(isBattleRewardItem);
     const hasMeasuredViewport =
         viewportSize.width > 0 || viewportSize.height > 0;
     // Both axes reserve EDGE_BUFFER_PX on each end for marker bleed (see
@@ -312,6 +348,22 @@ const LocationMap: React.FC<LocationMapProps> = ({
                             transition={transition}
                         />
                     ))}
+                    {Array.from(fieldItemsBySpot, ([spot, spotItems]) => (
+                        <ItemStackMarker
+                            game={game}
+                            items={spotItems}
+                            key={spot}
+                        />
+                    ))}
+                    {Array.from(npcItemsBySpot, ([spot, spotItems]) => (
+                        <NpcItemMarker
+                            game={game}
+                            items={spotItems}
+                            key={spot}
+                            mapHeight={map.height}
+                            mapWidth={map.width}
+                        />
+                    ))}
                     {battles.map((battle) => (
                         <TrainerMarker
                             game={game}
@@ -320,6 +372,9 @@ const LocationMap: React.FC<LocationMapProps> = ({
                             mapHeight={map.height}
                             mapWidth={map.width}
                             onClick={onBattleClick}
+                            rewardItems={rewardItems.filter(
+                                (item) => item.battleKey === battle.battleKey
+                            )}
                             trainer={battle}
                         />
                     ))}

@@ -6,6 +6,9 @@ const SNOWPOINT_CITY: Location = {
     name: 'Snowpoint City',
     map: snowpointCity,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'hyper-potion', x: 92.19, y: 44.53 },
+    ],
     shops: [
         {
             currency: 'money',

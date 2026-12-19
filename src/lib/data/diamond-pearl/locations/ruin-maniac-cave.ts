@@ -6,6 +6,7 @@ const RUIN_MANIAC_CAVE: Location = {
     name: 'Ruin Maniac Cave',
     map: ruinManiacCave,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, hidden: false, slug: 'dig', x: 45.63, y: 23.33 }],
     encountersKey: 'ruin-maniac-cave',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
     transitions: [

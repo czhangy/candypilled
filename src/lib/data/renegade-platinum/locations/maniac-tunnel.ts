@@ -1,21 +1,15 @@
 import { maniacTunnel } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const MANIAC_TUNNEL: Location = {
     name: 'Maniac Tunnel',
     map: maniacTunnel,
     mapAnchor: MapAnchor.Right,
-    encountersKey: 'maniac-tunnel',
     items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'dragon-pulse',
-        },
+        { count: 99, hidden: false, slug: 'dragon-pulse', x: 94.27, y: 23.33 },
     ],
+    encountersKey: 'maniac-tunnel',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Wake' }],
     transitions: [
         { height: 32, location: 'Route 214', width: 32, x: 97.3, y: 49.7 },

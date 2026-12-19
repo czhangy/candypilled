@@ -6,6 +6,7 @@ const MAUVILLE_GYM: Location = {
     name: 'Mauville Gym',
     map: mauvilleGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-wattson', count: 1, slug: 'shock-wave' }],
     battles: [
         {
             battleKey: 'battle-girl-vivian',

@@ -6,6 +6,11 @@ const FLOAROMA_TOWN: Location = {
     name: 'Floaroma Town',
     map: floaromaTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'pluck', x: 35.94, y: 45.31 },
+        { count: 1, hidden: false, slug: 'oran-berry', x: 57.81, y: 35.94 },
+        { count: 1, hidden: false, slug: 'cheri-berry', x: 70.31, y: 35.94 },
+    ],
     shops: [
         {
             currency: 'money',

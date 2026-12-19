@@ -6,8 +6,16 @@ const GAME_CORNER: Location = {
     name: 'Game Corner',
     map: gameCorner,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 99, npc: true, slug: 'explosion', x: 10.21, y: 17.61 }],
     transitions: [
-        { height: 32, location: 'Veilstone City', width: 32, x: 30, y: 94.34 },
+        {
+            height: 32,
+            location: 'Veilstone City',
+            subarea: 'City',
+            width: 32,
+            x: 30,
+            y: 94.34,
+        },
     ],
 };
 

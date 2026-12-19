@@ -6,6 +6,10 @@ const TWINLEAF_TOWN: Location = {
     name: 'Twinleaf Town',
     map: twinleafTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'odd-keystone', x: 35.94, y: 92.19 },
+        { count: 1, hidden: false, slug: 'parcel', x: 64.06, y: 67.19 },
+    ],
     encountersKey: 'twinleaf-town',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },

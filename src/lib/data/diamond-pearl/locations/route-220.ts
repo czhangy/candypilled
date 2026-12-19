@@ -6,6 +6,12 @@ const ROUTE_220: Location = {
     name: 'Route 220',
     map: route220,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 1, hidden: false, slug: 'carbos', x: 61.78, y: 67.32 },
+        { count: 1, hidden: false, slug: 'splash-plate', x: 17.99, y: 70.45 },
+        { count: 1, hidden: false, slug: 'ether', x: 32.06, y: 45.4 },
+        { count: 1, hidden: true, slug: 'pearl', x: 33.63, y: 82.97 },
+    ],
     encountersKey: 'sinnoh-sea-route-220',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },

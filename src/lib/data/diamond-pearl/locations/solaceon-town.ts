@@ -6,6 +6,14 @@ const SOLACEON_TOWN: Location = {
     name: 'Solaceon Town',
     map: solaceonTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'honey', x: 78.91, y: 1.56 },
+        { count: 1, hidden: false, slug: 'persim-berry', x: 33.59, y: 73.44 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 35.16, y: 73.44 },
+        { count: 1, hidden: false, slug: 'nanab-berry', x: 36.72, y: 73.44 },
+        { count: 1, hidden: false, slug: 'figy-berry', x: 38.28, y: 73.44 },
+        { count: 1, hidden: false, slug: 'seal-case', x: 58.59, y: 51.56 },
+    ],
     shops: [
         {
             currency: 'money',

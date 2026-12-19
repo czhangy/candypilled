@@ -6,6 +6,7 @@ const HEARTHOME_GYM: Location = {
     name: 'Hearthome Gym',
     map: hearthomeGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-fantina', count: 1, slug: 'shadow-claw' }],
     battles: [
         {
             battleKey: 'lass-molly',

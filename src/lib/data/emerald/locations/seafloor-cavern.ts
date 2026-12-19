@@ -31,6 +31,14 @@ const SEAFLOOR_CAVERN: Location = {
             transitions: [
                 {
                     height: 32,
+                    location: 'Underwater',
+                    subarea: 'Route 128',
+                    width: 32,
+                    x: 50,
+                    y: 87.5,
+                },
+                {
+                    height: 32,
                     location: 'Seafloor Cavern',
                     subarea: 'Room 1',
                     width: 32,
@@ -343,6 +351,15 @@ const SEAFLOOR_CAVERN: Location = {
             name: 'Room 9',
             map: seafloorCavernRoom9,
             mapAnchor: MapAnchor.Top,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'earthquake',
+                    x: 53.7,
+                    y: 11.96,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'aqua-leader-archie-seafloor-cavern',

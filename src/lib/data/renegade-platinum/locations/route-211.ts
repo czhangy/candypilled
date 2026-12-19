@@ -1,5 +1,5 @@
 import { route211East, route211West } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_211: Location = {
@@ -9,23 +9,17 @@ const ROUTE_211: Location = {
             name: 'West',
             map: route211West,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'sinnoh-route-211-west',
             items: [
+                { count: 99, hidden: false, slug: 'taunt', x: 51.56, y: 73.44 },
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Below Bird Keeper Alexandra',
-                    slug: 'taunt',
-                },
-                {
-                    category: ItemCategory.PokeBall,
                     count: 1,
                     hidden: true,
-                    method: 'Empty spot at top of grass patch',
                     slug: 'great-ball',
+                    x: 10.94,
+                    y: 29.69,
                 },
             ],
+            encountersKey: 'sinnoh-route-211-west',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },
@@ -70,51 +64,53 @@ const ROUTE_211: Location = {
             name: 'East',
             map: route211East,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'sinnoh-route-211-east',
             items: [
                 {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'aspear-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'iapapa-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 5,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'grepa-berry',
-                },
-                {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Gift from man at bottom of upper platform',
-                    slug: 'psych-up',
+                    slug: 'red-flute',
+                    x: 48.63,
+                    y: 7.03,
                 },
                 {
-                    category: ItemCategory.EvolutionItem,
                     count: 1,
                     hidden: false,
-                    method: 'In the middle of the grass patch',
                     slug: 'fire-stone',
+                    x: 54.69,
+                    y: 73.44,
+                },
+                { count: 1, hidden: true, slug: 'calcium', x: 48.63, y: 7.03 },
+                { count: 99, npc: true, slug: 'psych-up', x: 45.41, y: 53.32 },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 60.94,
+                    y: 39.06,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'aspear-berry',
+                    x: 64.06,
+                    y: 39.06,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'iapapa-berry',
+                    x: 67.19,
+                    y: 39.06,
+                },
+                {
+                    count: 5,
+                    hidden: false,
+                    slug: 'grepa-berry',
+                    x: 70.31,
+                    y: 39.06,
                 },
             ],
+            encountersKey: 'sinnoh-route-211-east',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },

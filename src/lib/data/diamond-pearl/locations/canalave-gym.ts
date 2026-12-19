@@ -172,6 +172,9 @@ const CANALAVE_GYM: Location = {
             name: '4F',
             map: canalaveGym4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { battleKey: 'leader-byron', count: 1, slug: 'flash-cannon' },
+            ],
             battles: [
                 {
                     battleKey: 'leader-byron',

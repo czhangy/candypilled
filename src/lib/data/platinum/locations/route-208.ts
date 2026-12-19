@@ -1,42 +1,24 @@
 import { route208 } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_208: Location = {
     name: 'Route 208',
     map: route208,
     mapAnchor: MapAnchor.Center,
-    encountersKey: 'sinnoh-route-208',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'nanab-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'razz-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'bluk-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'pinap-berry',
-        },
+        { count: 2, hidden: false, slug: 'nanab-berry', x: 80.47, y: 32.81 },
+        { count: 2, hidden: false, slug: 'razz-berry', x: 82.03, y: 32.81 },
+        { count: 2, hidden: false, slug: 'bluk-berry', x: 83.59, y: 32.81 },
+        { count: 2, hidden: false, slug: 'pinap-berry', x: 85.16, y: 32.81 },
+        { count: 1, hidden: false, slug: 'ether', x: 50.78, y: 32.81 },
+        { count: 1, hidden: false, slug: 'carbos', x: 27.34, y: 4.69 },
+        { count: 1, hidden: false, slug: 'great-ball', x: 24.22, y: 51.56 },
+        { count: 1, hidden: true, slug: 'star-piece', x: 8.59, y: 42.19 },
+        { count: 1, hidden: true, slug: 'tiny-mushroom', x: 69.53, y: 85.94 },
+        { count: 1, npc: true, slug: 'odd-keystone', x: 83.64, y: 90.82 },
     ],
+    encountersKey: 'sinnoh-route-208',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Fantina' },
         { method: EncounterMethod.Surf, split: 'Byron' },

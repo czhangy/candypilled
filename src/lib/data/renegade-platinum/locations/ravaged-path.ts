@@ -1,35 +1,18 @@
 import { ravagedPath } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const RAVAGED_PATH: Location = {
     name: 'Ravaged Path',
     map: ravagedPath,
     mapAnchor: MapAnchor.Bottom,
-    encountersKey: 'ravaged-path',
     items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'rock-tomb',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'stone-edge',
-        },
-        {
-            category: ItemCategory.HeldItem,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'expert-belt',
-        },
+        { count: 99, hidden: false, slug: 'rock-tomb', x: 20.31, y: 66.31 },
+        { count: 1, hidden: false, slug: 'luck-incense', x: 54.69, y: 18.35 },
+        { count: 99, hidden: false, slug: 'stone-edge', x: 89.06, y: 6.83 },
+        { count: 1, hidden: false, slug: 'expert-belt', x: 35.94, y: 66.31 },
     ],
+    encountersKey: 'ravaged-path',
     methodSplits: [
         { method: EncounterMethod.Cave, split: 'Roark' },
         { method: EncounterMethod.Surf, split: 'Byron' },

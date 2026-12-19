@@ -6,6 +6,7 @@ const FORTREE_GYM: Location = {
     name: 'Fortree Gym',
     map: fortreeGym,
     mapAnchor: MapAnchor.Bottom,
+    items: [{ battleKey: 'leader-winona', count: 1, slug: 'aerial-ace' }],
     battles: [
         { battleKey: 'bird-keeper-jared', x: 62.5, y: 89.38 },
         { battleKey: 'picnicker-kylee', x: 92.5, y: 77.38 },

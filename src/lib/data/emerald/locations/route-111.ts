@@ -14,6 +14,15 @@ const ROUTE_111: Location = {
             name: 'South',
             map: route111South,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                { count: 1, hidden: false, slug: 'hp-up', x: 8.75, y: 63.57 },
+                { count: 1, hidden: false, slug: 'elixir', x: 48.75, y: 69.29 },
+                {
+                    battleKey: 'winstrate-family',
+                    count: 1,
+                    slug: 'macho-brace',
+                },
+            ],
             encountersKey: 'hoenn-route-111',
             methodSplits: [
                 { method: EncounterMethod.RockSmash, split: 'Flannery' },
@@ -98,6 +107,43 @@ const ROUTE_111: Location = {
             name: 'North',
             map: route111North,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 46.25,
+                    y: 12.79,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 48.75,
+                    y: 12.79,
+                },
+                {
+                    count: 3,
+                    hidden: false,
+                    slug: 'razz-berry',
+                    x: 56.25,
+                    y: 12.79,
+                },
+                {
+                    count: 3,
+                    hidden: false,
+                    slug: 'razz-berry',
+                    x: 58.75,
+                    y: 12.79,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'secret-power',
+                    x: 33.75,
+                    y: 47.31,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'cooltrainer-m-wilton',
@@ -148,6 +194,31 @@ const ROUTE_111: Location = {
             name: 'Desert',
             map: route111Desert,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sandstorm',
+                    x: 83.75,
+                    y: 92.86,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'stardust',
+                    x: 31.25,
+                    y: 27.92,
+                },
+                { count: 1, hidden: true, slug: 'stardust', x: 66.25, y: 48.7 },
+                { count: 1, hidden: true, slug: 'protein', x: 48.75, y: 29.22 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 88.75,
+                    y: 43.51,
+                },
+            ],
             encountersKey: 'hoenn-route-111-desert',
             methodSplits: [{ method: EncounterMethod.Sand, split: 'Norman' }],
             battles: [

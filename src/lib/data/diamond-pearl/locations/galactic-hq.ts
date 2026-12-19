@@ -16,6 +16,23 @@ const GALACTIC_HQ: Location = {
             name: 'Warehouse',
             map: galacticHqWarehouse,
             mapAnchor: MapAnchor.Left,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'galactic-key',
+                    x: 23.49,
+                    y: 17.27,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sludge-bomb',
+                    x: 34.34,
+                    y: 51.8,
+                },
+                { count: 1, hidden: false, slug: 'zinc', x: 74.1, y: 5.76 },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-galactic-hq-1',
@@ -32,6 +49,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
+                    subarea: 'Warehouse',
                     width: 32,
                     x: 1.36,
                     y: 81.12,
@@ -58,6 +76,10 @@ const GALACTIC_HQ: Location = {
             name: '1F',
             map: galacticHq1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'snatch', x: 99.04, y: 58.18 },
+                { count: 1, hidden: true, slug: 'pp-up', x: 68.27, y: 58.18 },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-f-galactic-hq-1',
@@ -74,6 +96,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
+                    subarea: 'City',
                     width: 32,
                     x: 14.42,
                     y: 97.27,
@@ -81,6 +104,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
+                    subarea: 'City',
                     width: 32,
                     x: 54.69,
                     y: 97.27,
@@ -88,6 +112,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
+                    subarea: 'City',
                     width: 32,
                     x: 79.81,
                     y: 97.27,
@@ -138,6 +163,29 @@ const GALACTIC_HQ: Location = {
             name: '2F',
             map: galacticHq2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-revive',
+                    x: 91.35,
+                    y: 93.25,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 68.27,
+                    y: 4.91,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-heal',
+                    x: 12.5,
+                    y: 44.17,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-galactic-hq-3',
@@ -207,6 +255,31 @@ const GALACTIC_HQ: Location = {
             name: '3F',
             map: galacticHq3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'frustration',
+                    x: 68.27,
+                    y: 48.48,
+                },
+                { count: 1, hidden: false, slug: 'elixir', x: 95.19, y: 92.12 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 74.04,
+                    y: 96.97,
+                },
+                { count: 1, hidden: true, slug: 'elixir', x: 0.96, y: 4.85 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 99.04,
+                    y: 4.85,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-galactic-hq-5',
@@ -260,6 +333,14 @@ const GALACTIC_HQ: Location = {
             name: '4F',
             map: galacticHq4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: true, slug: 'nugget', x: 2.27, y: 12.21 },
+                {
+                    battleKey: 'galactic-boss-cyrus-galactic-hq',
+                    count: 1,
+                    slug: 'master-ball',
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-boss-cyrus-galactic-hq',

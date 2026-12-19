@@ -57,6 +57,36 @@ const SHOAL_CAVE: Location = {
             name: 'Inner (High)',
             map: shoalCaveInnerRoomHigh,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-shell',
+                    x: 90.22,
+                    y: 53.95,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-shell',
+                    x: 90.22,
+                    y: 27.63,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-shell',
+                    x: 14.13,
+                    y: 25,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-shell',
+                    x: 35.87,
+                    y: 35.53,
+                },
+            ],
             encountersKey: 'shoal-cave-high-tide',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Winona' },
@@ -88,6 +118,10 @@ const SHOAL_CAVE: Location = {
             name: 'Entrance (Low)',
             map: shoalCaveEntranceRoomLow,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'big-pearl', x: 87.14, y: 10 },
+                { count: 1, npc: true, slug: 'shell-bell', x: 52.86, y: 43.84 },
+            ],
             encountersKey: 'shoal-cave-low-tide',
             methodSplits: CAVE_WINONA,
             transitions: [
@@ -128,6 +162,29 @@ const SHOAL_CAVE: Location = {
             name: 'Inner (Low)',
             map: shoalCaveInnerRoomLow,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 57.61,
+                    y: 38.16,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-salt',
+                    x: 68.48,
+                    y: 22.37,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-salt',
+                    x: 31.52,
+                    y: 69.74,
+                },
+            ],
             encountersKey: 'shoal-cave-low-tide',
             methodSplits: CAVE_WINONA,
             transitions: [
@@ -201,6 +258,22 @@ const SHOAL_CAVE: Location = {
             name: 'Stairs (Low)',
             map: shoalCaveStairsRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ice-heal',
+                    x: 64.29,
+                    y: 83.33,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-salt',
+                    x: 54.76,
+                    y: 76.67,
+                },
+            ],
             encountersKey: 'shoal-cave-b1f',
             methodSplits: CAVE_WINONA,
             transitions: [
@@ -226,6 +299,16 @@ const SHOAL_CAVE: Location = {
             name: 'Lower (Low)',
             map: shoalCaveLowerRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shoal-salt',
+                    x: 59.68,
+                    y: 17.86,
+                },
+                { count: 1, npc: true, slug: 'focus-band', x: 37.1, y: 31.03 },
+            ],
             encountersKey: 'shoal-cave-b2f',
             methodSplits: CAVE_WINONA,
             transitions: [
@@ -267,6 +350,16 @@ const SHOAL_CAVE: Location = {
             name: 'Ice (Low)',
             map: shoalCaveIceRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'hail', x: 62.5, y: 28.33 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'never-melt-ice',
+                    x: 62.5,
+                    y: 71.67,
+                },
+            ],
             encountersKey: 'shoal-cave-b3f',
             methodSplits: CAVE_WINONA,
             transitions: [

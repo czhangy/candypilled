@@ -1,21 +1,13 @@
 import { lakeAcuity } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const LAKE_ACUITY: Location = {
     name: 'Lake Acuity',
     map: lakeAcuity,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [{ count: 99, hidden: false, slug: 'blizzard', x: 60.16, y: 13.28 }],
     encountersKey: 'lake-acuity',
-    items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'blizzard',
-        },
-    ],
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Volkner' },
         { method: EncounterMethod.Surf, split: 'Volkner' },

@@ -1,63 +1,23 @@
 import { route218 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_218: Location = {
     name: 'Route 218',
     map: route218,
     mapAnchor: MapAnchor.Center,
-    encountersKey: 'sinnoh-route-218',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'rawst-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'persim-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'figy-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'pinap-berry',
-        },
-        {
-            category: ItemCategory.KeyItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from fisherman in gate',
-            slug: 'old-rod',
-        },
-        {
-            category: ItemCategory.PokeBall,
-            count: 10,
-            hidden: false,
-            method: 'Gift from fisherman in gate',
-            slug: 'dive-ball',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'water-pulse',
-        },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 83.59, y: 26.56 },
+        { count: 1, hidden: false, slug: 'hyper-potion', x: 46.09, y: 73.44 },
+        { count: 5, hidden: false, slug: 'rawst-berry', x: 36.72, y: 51.56 },
+        { count: 5, hidden: false, slug: 'persim-berry', x: 38.28, y: 51.56 },
+        { count: 5, hidden: false, slug: 'figy-berry', x: 39.84, y: 51.56 },
+        { count: 5, hidden: false, slug: 'pinap-berry', x: 41.41, y: 51.56 },
+        { count: 99, hidden: false, slug: 'water-pulse', x: 63.28, y: 39.06 },
+        { count: 1, hidden: false, slug: 'old-rod', x: 89.84, y: 71.88 },
+        { count: 10, hidden: false, slug: 'dive-ball', x: 89.84, y: 71.88 },
     ],
+    encountersKey: 'sinnoh-route-218',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Byron' },
         { method: EncounterMethod.Surf, split: 'Byron' },

@@ -6,6 +6,7 @@ const VERDANTURF_TOWN: Location = {
     name: 'Verdanturf Town',
     map: verdanturfTown,
     mapAnchor: MapAnchor.Center,
+    items: [{ count: 1, hidden: false, slug: 'attract', x: 17.5, y: 37.5 }],
     shops: [
         {
             currency: 'money',

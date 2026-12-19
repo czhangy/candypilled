@@ -1,20 +1,12 @@
 import { hearthomeGym } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const HEARTHOME_GYM: Location = {
     name: 'Hearthome Gym',
     map: hearthomeGym,
     mapAnchor: MapAnchor.Bottom,
-    items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Fantina',
-            slug: 'shadow-ball',
-        },
-    ],
+    items: [{ battleKey: 'leader-fantina', count: 99, slug: 'shadow-ball' }],
     battles: [
         {
             battleKey: 'lass-molly',

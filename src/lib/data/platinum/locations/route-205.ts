@@ -1,5 +1,5 @@
 import { route205North, route205South } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_205: Location = {
@@ -9,6 +9,65 @@ const ROUTE_205: Location = {
             name: 'South',
             map: route205South,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'heal-ball',
+                    x: 39.06,
+                    y: 44.27,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'x-sp-def',
+                    x: 67.19,
+                    y: 67.19,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-potion',
+                    x: 85.94,
+                    y: 33.85,
+                },
+                { count: 1, hidden: false, slug: 'repel', x: 35.94, y: 28.65 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'stardust',
+                    x: 64.06,
+                    y: 53.65,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'chesto-berry',
+                    x: 32.81,
+                    y: 85.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 35.94,
+                    y: 85.94,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 60.94,
+                    y: 40.1,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 64.06,
+                    y: 40.1,
+                },
+            ],
             transitions: [
                 {
                     direction: 'up',
@@ -55,36 +114,6 @@ const ROUTE_205: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-205-south-towards-floaroma-town',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'chesto-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
                 { method: EncounterMethod.OldRod, split: 'Gardenia' },
@@ -139,6 +168,50 @@ const ROUTE_205: Location = {
             name: 'North',
             map: route205North,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'guard-spec',
+                    x: 57.81,
+                    y: 92.19,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'super-potion',
+                    x: 92.19,
+                    y: 26.56,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'cheri-berry',
+                    x: 67.19,
+                    y: 23.44,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 70.31,
+                    y: 23.44,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 73.44,
+                    y: 23.44,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'oran-berry',
+                    x: 76.56,
+                    y: 23.44,
+                },
+            ],
             transitions: [
                 {
                     direction: 'right',
@@ -167,29 +240,6 @@ const ROUTE_205: Location = {
                 },
             ],
             encountersKey: 'sinnoh-route-205-east-towards-eterna-city',
-            items: [
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'cheri-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 1,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'pecha-berry',
-                },
-                {
-                    category: ItemCategory.Berry,
-                    count: 2,
-                    hidden: false,
-                    method: 'Berry tree',
-                    slug: 'oran-berry',
-                },
-            ],
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
                 { method: EncounterMethod.OldRod, split: 'Gardenia' },

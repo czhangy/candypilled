@@ -6,6 +6,10 @@ const FORTREE_CITY: Location = {
     name: 'Fortree City',
     map: fortreeCity,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 1, hidden: false, slug: 'hidden-power', x: 43.75, y: 17.5 },
+        { count: 1, hidden: false, slug: 'mental-herb', x: 81.25, y: 12.5 },
+    ],
     shops: [
         {
             currency: 'money',

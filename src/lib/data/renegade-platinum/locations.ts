@@ -53,6 +53,7 @@ import POKEMON_LEAGUE from '@/lib/data/renegade-platinum/locations/pokemon-leagu
 import POKEMON_MANSION from '@/lib/data/renegade-platinum/locations/pokemon-mansion';
 import POKETCH_CO from '@/lib/data/renegade-platinum/locations/poketch-co';
 import RAVAGED_PATH from '@/lib/data/renegade-platinum/locations/ravaged-path';
+import RESTAURANT from '@/lib/data/renegade-platinum/locations/restaurant';
 import ROTOMS_ROOM from '@/lib/data/renegade-platinum/locations/rotoms-room';
 import ROUTE_201 from '@/lib/data/renegade-platinum/locations/route-201';
 import ROUTE_202 from '@/lib/data/renegade-platinum/locations/route-202';
@@ -80,7 +81,6 @@ import ROUTE_223 from '@/lib/data/renegade-platinum/locations/route-223';
 import ROUTE_224 from '@/lib/data/renegade-platinum/locations/route-224';
 import SANDGEM_TOWN from '@/lib/data/renegade-platinum/locations/sandgem-town';
 import SENDOFF_SPRING from '@/lib/data/renegade-platinum/locations/sendoff-spring';
-import SEVEN_STARS_RESTAURANT from '@/lib/data/renegade-platinum/locations/seven-stars-restaurant';
 import SNOWPOINT_CITY from '@/lib/data/renegade-platinum/locations/snowpoint-city';
 import SNOWPOINT_GYM from '@/lib/data/renegade-platinum/locations/snowpoint-gym';
 import SNOWPOINT_TEMPLE from '@/lib/data/renegade-platinum/locations/snowpoint-temple';
@@ -192,7 +192,7 @@ export const LOCATIONS: Location[] = [
     ROUTE_224,
     SANDGEM_TOWN,
     SENDOFF_SPRING,
-    SEVEN_STARS_RESTAURANT,
+    RESTAURANT,
     SNOWPOINT_CITY,
     SNOWPOINT_GYM,
     SNOWPOINT_TEMPLE,

@@ -7,7 +7,7 @@ import {
     victoryRoadBack3,
 } from '@/lib/data/renegade-platinum/maps';
 import { GEN_4_TRUE_DOUBLE_HEIGHT } from '@/lib/static/constants';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const VICTORY_ROAD: Location = {
@@ -17,16 +17,53 @@ const VICTORY_ROAD: Location = {
             name: '1F',
             map: victoryRoad1f,
             mapAnchor: MapAnchor.Bottom,
-            encountersKey: 'victory-road-1f',
             items: [
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
-                    slug: 'giga-impact',
+                    slug: 'rare-candy',
+                    x: 79.81,
+                    y: 59.38,
                 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-repel',
+                    x: 52.88,
+                    y: 56.88,
+                },
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'giga-impact',
+                    x: 12.5,
+                    y: 75.62,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'razor-claw',
+                    x: 24.04,
+                    y: 46.88,
+                },
+                { count: 1, hidden: false, slug: 'zinc', x: 83.65, y: 44.38 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 68.27,
+                    y: 50.62,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-revive',
+                    x: 37.5,
+                    y: 39.38,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 18.27, y: 31.87 },
             ],
+            encountersKey: 'victory-road-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Cynthia' }],
             battles: [
                 {
@@ -110,20 +147,20 @@ const VICTORY_ROAD: Location = {
                     y: 59.38,
                 },
                 {
-                    height: 32,
+                    height: 55,
                     location: 'Pokémon League',
                     subarea: 'Exterior',
-                    width: 32,
-                    x: 62.86,
-                    y: 5.7,
+                    width: 27,
+                    x: 62.32,
+                    y: 5.66,
                 },
                 {
-                    height: 32,
+                    height: 26,
                     location: 'Pokémon League',
                     subarea: 'Exterior',
-                    width: 32,
-                    x: 27.88,
-                    y: 98.36,
+                    width: 55,
+                    x: 27.94,
+                    y: 98.28,
                 },
                 {
                     height: 32,
@@ -139,6 +176,43 @@ const VICTORY_ROAD: Location = {
             name: '2F',
             map: victoryRoad2f,
             mapAnchor: MapAnchor.TopLeft,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 5.93,
+                    y: 11.25,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 56.72,
+                    y: 53.75,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 71.96,
+                    y: 28.75,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 75.34,
+                    y: 83.75,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 17.78,
+                    y: 56.25,
+                },
+            ],
             encountersKey: 'victory-road-2f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Cynthia' },
@@ -198,6 +272,43 @@ const VICTORY_ROAD: Location = {
             name: 'B1F',
             map: victoryRoadB1f,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dragon-scale',
+                    x: 32.05,
+                    y: 35.71,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ultra-ball',
+                    x: 83.33,
+                    y: 31.63,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'calcium',
+                    x: 88.46,
+                    y: 78.57,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 60.26,
+                    y: 70.41,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 11.54,
+                    y: 47.96,
+                },
+            ],
             encountersKey: 'victory-road-b1f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Cynthia' },
@@ -291,6 +402,59 @@ const VICTORY_ROAD: Location = {
             name: 'Back 2',
             map: victoryRoadBack2,
             mapAnchor: MapAnchor.BottomLeft,
+            items: [
+                { count: 1, hidden: false, slug: 'nugget', x: 69.14, y: 13.91 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 21.66,
+                    y: 10.71,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'dusk-stone',
+                    x: 21.66,
+                    y: 5.91,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'leftovers',
+                    x: 42.24,
+                    y: 95.6,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'heart-scale',
+                    x: 34.32,
+                    y: 15.52,
+                },
+                { count: 1, hidden: true, slug: 'hp-up', x: 78.64, y: 23.52 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 46.98,
+                    y: 31.53,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 62.81,
+                    y: 65.17,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'ultra-ball',
+                    x: 37.49,
+                    y: 73.17,
+                },
+            ],
             encountersKey: 'victory-road-back',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Cynthia' },

@@ -20,6 +20,22 @@ const IRON_ISLAND: Location = {
             name: 'Exterior',
             map: ironIslandExterior,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-ether',
+                    x: 57.81,
+                    y: 76.56,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'metal-coat',
+                    x: 48.44,
+                    y: 60.94,
+                },
+            ],
             encountersKey: 'iron-island-area',
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
@@ -89,6 +105,15 @@ const IRON_ISLAND: Location = {
             name: 'B1F West',
             map: ironIslandB1fWest,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'iron-ball',
+                    x: 30.56,
+                    y: 36.11,
+                },
+            ],
             encountersKey: 'iron-island-b1f-left',
             methodSplits: CAVE_BYRON,
             transitions: [
@@ -113,6 +138,29 @@ const IRON_ISLAND: Location = {
             name: 'B1F East',
             map: ironIslandB1fEast,
             mapAnchor: MapAnchor.Top,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-repel',
+                    x: 92.97,
+                    y: 51.24,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 10.81,
+                    y: 57.85,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'tiny-mushroom',
+                    x: 84.32,
+                    y: 54.55,
+                },
+            ],
             encountersKey: 'iron-island-b1f-right',
             methodSplits: CAVE_BYRON,
             transitions: [
@@ -153,6 +201,23 @@ const IRON_ISLAND: Location = {
             name: 'B2F East',
             map: ironIslandB2fEast,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-ether',
+                    x: 82.5,
+                    y: 10.42,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'iron-tail',
+                    x: 37.5,
+                    y: 72.92,
+                },
+                { count: 1, hidden: true, slug: 'iron', x: 62.5, y: 72.92 },
+            ],
             encountersKey: 'iron-island-b2f-right',
             methodSplits: CAVE_BYRON,
             transitions: [
@@ -182,6 +247,39 @@ const IRON_ISLAND: Location = {
             name: 'B2F West',
             map: ironIslandB2fWest,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                { count: 1, hidden: false, slug: 'magnet', x: 94.05, y: 29.18 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'ultra-ball',
+                    x: 23.21,
+                    y: 6.59,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-potion',
+                    x: 13.44,
+                    y: 31.06,
+                },
+                { count: 1, hidden: false, slug: 'hp-up', x: 52.52, y: 72.47 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'iron-plate',
+                    x: 79.39,
+                    y: 76.24,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'full-restore',
+                    x: 47.63,
+                    y: 27.29,
+                },
+                { count: 1, hidden: true, slug: 'revive', x: 54.96, y: 59.29 },
+            ],
             encountersKey: 'iron-island-b2f-left',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Byron' },
@@ -259,6 +357,15 @@ const IRON_ISLAND: Location = {
             name: 'B3F',
             map: ironIslandB3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'shiny-stone',
+                    x: 76.07,
+                    y: 37.38,
+                },
+            ],
             encountersKey: 'iron-island-b3f',
             methodSplits: CAVE_BYRON,
             transitions: [

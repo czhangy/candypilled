@@ -4,7 +4,7 @@ import {
     teamGalacticEternaBuilding3f,
     teamGalacticEternaBuilding4f,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
@@ -67,11 +67,11 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             mapAnchor: MapAnchor.Center,
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'In left room',
                     slug: 'thunder-wave',
+                    x: 8.08,
+                    y: 96.15,
                 },
             ],
             battles: [
@@ -129,11 +129,11 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             mapAnchor: MapAnchor.Center,
             items: [
                 {
-                    category: ItemCategory.HeldItem,
                     count: 1,
                     hidden: false,
-                    method: 'In second room',
                     slug: 'wise-glasses',
+                    x: 43.18,
+                    y: 34.46,
                 },
             ],
             battles: [
@@ -188,30 +188,30 @@ const TEAM_GALACTIC_ETERNA_BUILDING: Location = {
             name: '4F',
             map: teamGalacticEternaBuilding4f,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'team-galactic-eterna-building-4f',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'In middle room',
-                    slug: 'light-screen',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'In middle room',
                     slug: 'reflect',
+                    x: 38.75,
+                    y: 37.35,
                 },
                 {
-                    category: ItemCategory.KeyItem,
+                    count: 99,
+                    hidden: false,
+                    slug: 'light-screen',
+                    x: 34.19,
+                    y: 37.35,
+                },
+                {
                     count: 1,
                     hidden: false,
-                    method: 'Right side of the room',
                     slug: 'secret-key',
+                    x: 93.45,
+                    y: 27.71,
                 },
             ],
+            encountersKey: 'team-galactic-eterna-building-4f',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Fantina' }],
             battles: [
                 {

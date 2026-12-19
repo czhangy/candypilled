@@ -6,6 +6,10 @@ const FALLARBOR_TOWN: Location = {
     name: 'Fallarbor Town',
     map: fallarborTown,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'nugget', x: 12.5, y: 77.5 },
+        { count: 1, hidden: false, slug: 'return', x: 32.5, y: 87.5 },
+    ],
     shops: [
         {
             currency: 'money',

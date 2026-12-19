@@ -1,28 +1,26 @@
 import { valorLakefront } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const VALOR_LAKEFRONT: Location = {
     name: 'Valor Lakefront',
     map: valorLakefront,
     mapAnchor: MapAnchor.TopRight,
-    encountersKey: 'sinnoh-valor-lakefront',
     items: [
+        { count: 1, hidden: false, slug: 'sharp-beak', x: 63.28, y: 74.22 },
+        { count: 99, hidden: false, slug: 'energy-ball', x: 71.09, y: 19.53 },
+        { count: 1, hidden: false, slug: 'iron', x: 63.28, y: 69.53 },
+        { count: 1, hidden: true, slug: 'sun-stone', x: 75.78, y: 91.41 },
+        { count: 1, hidden: true, slug: 'pp-up', x: 91.41, y: 58.59 },
+        { count: 1, hidden: true, slug: 'big-mushroom', x: 69.53, y: 14.84 },
+        { count: 1, hidden: false, slug: 'white-flute', x: 67.97, y: 71.09 },
         {
-            category: ItemCategory.KeyItem,
+            battleKey: 'galactic-grunt-m-valor-lakefront',
             count: 1,
-            hidden: false,
-            method: 'Gift from Cynthia',
             slug: 'secret-potion',
         },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'energy-ball',
-        },
     ],
+    encountersKey: 'sinnoh-valor-lakefront',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Wake' },
         { method: EncounterMethod.PokeRadar, split: 'Wake' },
@@ -70,7 +68,7 @@ const VALOR_LAKEFRONT: Location = {
         },
         {
             height: 32,
-            location: 'Seven Stars Restaurant',
+            location: 'Restaurant',
             width: 32,
             x: 54,
             y: 86.52,

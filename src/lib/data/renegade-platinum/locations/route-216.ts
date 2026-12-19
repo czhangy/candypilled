@@ -1,33 +1,21 @@
 import { route216 } from '@/lib/data/renegade-platinum/maps';
-import {
-    EncounterMethod,
-    FieldCondition,
-    ItemCategory,
-    MapAnchor,
-} from '@/lib/static/enums';
+import { EncounterMethod, FieldCondition, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_216: Location = {
     name: 'Route 216',
     map: route216,
     mapAnchor: MapAnchor.Right,
-    encountersKey: 'sinnoh-route-216',
     items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from NPC',
-            slug: 'ice-beam',
-        },
-        {
-            category: ItemCategory.EvolutionItem,
-            count: 1,
-            hidden: false,
-            method: 'Above the second bridge',
-            slug: 'ice-stone',
-        },
+        { count: 1, hidden: false, slug: 'blue-flute', x: 93.23, y: 26.56 },
+        { count: 1, hidden: false, slug: 'mental-herb', x: 73.44, y: 17.19 },
+        { count: 1, hidden: false, slug: 'hp-up', x: 82.81, y: 7.81 },
+        { count: 1, hidden: false, slug: 'max-potion', x: 84.9, y: 42.19 },
+        { count: 1, hidden: false, slug: 'revive', x: 45.31, y: 85.94 },
+        { count: 1, hidden: true, slug: 'pp-up', x: 72.4, y: 79.69 },
+        { count: 99, hidden: false, slug: 'ice-beam', x: 16.15, y: 45.31 },
     ],
+    encountersKey: 'sinnoh-route-216',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Gardenia' },
         { method: EncounterMethod.PokeRadar, split: 'Gardenia' },

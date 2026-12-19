@@ -13,7 +13,7 @@ If onboarding requires something no step covers, do it, then add it to the match
 
 - **Ask, never infer.** Wherever a step says to ask the user, never fill the value from source text, geography, split order or another game's data.
 - **No trusted source** (a hack, or a game without a decomp): ask the user for the data source or the values instead of reaching for another game's.
-- **Per-location steps** (8 and 11 to 14) run one location at a time, in alphabetical order, and finish each location before the next.
+- **Per-location steps** (8, 11, 12 and 14) run one location at a time, in alphabetical order, and finish each location before the next.
 
 ## 1. Game metadata
 
@@ -151,27 +151,17 @@ Create one `Location` per met-table name, following the `wire-location` skill an
 
 ## 13. Items
 
-Run after the location's method splits. Items are pickups the player collects; battle rewards and held items are not.
-
-1. Ask the user for the location's items, listed per subarea (or on the `Location` when it has none). Never fetch them from a source yourself.
-2. For each item the user gives, write a `LocationItem` into the `items` array of that `Location` or `Subarea`: `{ category, count, hidden, method, slug }`.
-    - `count` is the "×N" on the source's row for this game, else `1`. It is shown after the item's name.
-    - `category` is an `ItemCategory` (`Key Items`, `Held Items`, `Consumables`, `TMs/HMs` or `Berries`). Ask the user for it unless the slug is a berry.
-    - `method` is one of `'Berry tree'`, `'Ground'`, `'Shop'` or `` `Gift from ${string}` `` (for example `'Gift from Cynthia'`), enforced by the `LocationItemMethod` type. Ask the user which.
-    - `hidden` is `true` only when the user says the item is hidden (found with the Dowsing Machine), else `false`.
-    - `slug` must be an `ItemSlug`. Key items and TMs/HMs live in `items.json` like any other item and are hidden from the Data tab and item pickers by `ItemHelpers.HIDDEN_CATEGORIES`; add a new category there if one is missing.
-3. If a slug isn't in `ITEMS` (`src/lib/data/raw/items.json`), add it as data first, by hand: an entry in `src/lib/data/raw/items.json` (same shape as its neighbours, with `valuesByGeneration` from PokeAPI's flavor text up to generation 5), the slug in `ItemSlug` (`types.ts`), and its sprite at `public/items/<slug>.png`. There is no fetch script. Tell the user about any sprite you can't source and wait.
-4. Items carry no split. Never ask for one.
+Run as its own pass, once every location's maps and battles are in. Follow the `item-marker-placement` skill, which covers sources, marker kinds, placement, new items, batching and the final completeness audit. Ask the user for the batch size.
 
 ## 14. Shops and tutors
 
-Run after the location's items. Shops (`Location.shops` or `Subarea.shops`) list what can be bought; tutors (`tutorMoves`) list the moves a tutor teaches. Both render as panels in the location view.
+Run after the location's method splits. Shops (`Location.shops` or `Subarea.shops`) list what can be bought; tutors (`tutorMoves`) list the moves a tutor teaches. Both render as panels in the location view.
 
 1. **Source.** Read stock, prices and tutor costs from the game's own data (decomp tables and scripts, or the ROM for a hack). Copy another game's values only when the tables are verified identical. For a hack, diff its tables against its base game's and read its docs for changed or added sellers. Binary scripts hide stock and prices; fill those from Bulbapedia (Wayback), cross-checked against the item table. Never ask the user where a source is.
 2. **Which shops.** Include marts, specialty vendors (medicine, vitamins, TMs, held or evolution items, berries), coin or point prize exchanges that sell items or TMs, department store counters and vending machines. Skip decorations, seals and accessories, facility point shops, Pokémon prizes and cooked or crafted goods. Ask when a vendor type is unclear.
 3. **Stock rule.** List only items guaranteed in stock when the location is reached, and never render the gate. Find the gate (a badge count, a story flag) in the game's own shop code, then read it at the earliest split in `Game.splits` that lists the location. Splits earlier in the order are complete by then. Show the user a table of location, gate and resulting stock before writing, and correct it from their answer. A vendor with no gate lists its full stock.
 4. **Grouping.** A town's extra stock lists served by the same clerk merge into that town's one "Poké Mart" shop. A separate vendor (own building, counter or NPC) is its own shop, with the name the source gives it (Bulbapedia's table headings). Never invent a name; ask when the source has none. When one location holds several floors or counters, prefix the floor.
-5. **Items and prices.** `cost` comes from the game's item table, in `currency: 'money'` or `'coins'` (coin costs in coins). Every slug needs an `ItemSlug`, an `items.json` entry and a sprite, added by hand per step 13.3. TM slugs are the move's slug. Pick a hidden category so a shop-only item stays out of the Items tab.
+5. **Items and prices.** `cost` comes from the game's item table, in `currency: 'money'` or `'coins'` (coin costs in coins). Every slug needs an `ItemSlug`, an `items.json` entry and a sprite, added by hand per the "New items" section of `item-marker-placement`. TM slugs are the move's slug. Pick a hidden category so a shop-only item stays out of the Items tab.
 6. **Tutors.** Add `tutorMoves` only for tutors whose location exists in the data. `shards` holds the four shard-type costs. A free tutor is all zeros and shows no cost and no condition. Tutors paid in anything else (points, items, money) or limited to one use can't be modeled: tell the user which were skipped.
 7. **Placement.** An interior that is part of a location's data goes on that `Location`, or on the `Subarea` whose map holds the entrance. Ask when it's unclear which.
 8. **Variants.** For a variant group, verify each variant's tables before sharing data.

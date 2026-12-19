@@ -1,21 +1,20 @@
 import { route223 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_223: Location = {
     name: 'Route 223',
     map: route223,
     mapAnchor: MapAnchor.Bottom,
-    encountersKey: 'route-223',
     items: [
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'rain-dance',
-        },
+        { count: 99, hidden: false, slug: 'rain-dance', x: 26.56, y: 59.79 },
+        { count: 1, hidden: false, slug: 'ultra-ball', x: 57.81, y: 32.44 },
+        { count: 1, hidden: false, slug: 'dive-ball', x: 32.81, y: 22.28 },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 82.81, y: 17.59 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 54.69, y: 93.4 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 32.81, y: 37.91 },
     ],
+    encountersKey: 'route-223',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Volkner' },
         { method: EncounterMethod.OldRod, split: 'Volkner' },

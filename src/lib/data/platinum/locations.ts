@@ -51,6 +51,7 @@ import POKEMON_LEAGUE from '@/lib/data/platinum/locations/pokemon-league';
 import POKEMON_MANSION from '@/lib/data/platinum/locations/pokemon-mansion';
 import POKETCH_CO from '@/lib/data/platinum/locations/poketch-co';
 import RAVAGED_PATH from '@/lib/data/platinum/locations/ravaged-path';
+import RESTAURANT from '@/lib/data/platinum/locations/restaurant';
 import ROUTE_201 from '@/lib/data/platinum/locations/route-201';
 import ROUTE_202 from '@/lib/data/platinum/locations/route-202';
 import ROUTE_203 from '@/lib/data/platinum/locations/route-203';
@@ -77,7 +78,6 @@ import ROUTE_223 from '@/lib/data/platinum/locations/route-223';
 import RUIN_MANIAC_CAVE from '@/lib/data/platinum/locations/ruin-maniac-cave';
 import SANDGEM_TOWN from '@/lib/data/platinum/locations/sandgem-town';
 import SENDOFF_SPRING from '@/lib/data/platinum/locations/sendoff-spring';
-import SEVEN_STARS_RESTAURANT from '@/lib/data/platinum/locations/seven-stars-restaurant';
 import SNOWPOINT_CITY from '@/lib/data/platinum/locations/snowpoint-city';
 import SNOWPOINT_GYM from '@/lib/data/platinum/locations/snowpoint-gym';
 import SOLACEON_RUINS from '@/lib/data/platinum/locations/solaceon-ruins';
@@ -185,7 +185,7 @@ export const LOCATIONS: Location[] = [
     RUIN_MANIAC_CAVE,
     SANDGEM_TOWN,
     SENDOFF_SPRING,
-    SEVEN_STARS_RESTAURANT,
+    RESTAURANT,
     SNOWPOINT_CITY,
     SNOWPOINT_GYM,
     SOLACEON_RUINS,

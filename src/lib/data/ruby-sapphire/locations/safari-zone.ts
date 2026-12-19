@@ -56,6 +56,15 @@ const SAFARI_ZONE: Location = {
             name: 'Area 2',
             map: safariZoneSouthwest,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-revive',
+                    x: 1.25,
+                    y: 93.75,
+                },
+            ],
             encountersKey: 'hoenn-safari-zone-sw',
             methodSplits: RODS_AND_SURF_WINONA,
             transitions: [
@@ -83,6 +92,15 @@ const SAFARI_ZONE: Location = {
             name: 'Area 3',
             map: safariZoneNorthwest,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'solar-beam',
+                    x: 83.75,
+                    y: 18.75,
+                },
+            ],
             encountersKey: 'hoenn-safari-zone-nwmach-bike-area',
             methodSplits: RODS_AND_SURF_WINONA,
             transitions: [
@@ -101,6 +119,15 @@ const SAFARI_ZONE: Location = {
             name: 'Area 4',
             map: safariZoneNortheast,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'calcium',
+                    x: 18.75,
+                    y: 16.25,
+                },
+            ],
             encountersKey: 'hoenn-safari-zone-neacro-bike-area',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Winona' },

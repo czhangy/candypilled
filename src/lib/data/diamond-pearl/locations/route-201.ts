@@ -6,6 +6,7 @@ const ROUTE_201: Location = {
     name: 'Route 201',
     map: route201,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [{ count: 1, npc: true, slug: 'potion', x: 69.58, y: 31.45 }],
     encountersKey: 'sinnoh-route-201',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Roark' }],
     transitions: [

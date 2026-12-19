@@ -5,7 +5,7 @@ import {
     solaceonRuinsB3f,
     solaceonRuinsB4f,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SOLACEON_RUINS: Location = {
@@ -15,6 +15,15 @@ const SOLACEON_RUINS: Location = {
             name: '1F',
             map: solaceonRuins1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'fire-stone',
+                    x: 13.22,
+                    y: 42.0,
+                },
+            ],
             encountersKey: 'sinnoh-solaceon-ruins',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
             transitions: [
@@ -39,6 +48,15 @@ const SOLACEON_RUINS: Location = {
             name: 'B1F',
             map: solaceonRuinsB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'choice-scarf',
+                    x: 24.06,
+                    y: 51.85,
+                },
+            ],
             encountersKey: 'sinnoh-solaceon-ruins',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
             transitions: [
@@ -64,6 +82,15 @@ const SOLACEON_RUINS: Location = {
             name: 'B2F',
             map: solaceonRuinsB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'water-stone',
+                    x: 18.54,
+                    y: 83.25,
+                },
+            ],
             encountersKey: 'sinnoh-solaceon-ruins',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
             battles: [
@@ -137,23 +164,32 @@ const SOLACEON_RUINS: Location = {
             name: 'B4F',
             map: solaceonRuinsB4f,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'sinnoh-solaceon-ruins',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Ground',
                     slug: 'calm-mind',
+                    x: 11.44,
+                    y: 76.85,
                 },
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
-                    slug: 'defog',
+                    slug: 'odd-incense',
+                    x: 16.1,
+                    y: 76.85,
+                },
+                { count: 1, hidden: false, slug: 'nugget', x: 11.44, y: 65.02 },
+                { count: 1, hidden: false, slug: 'defog', x: 16.1, y: 65.02 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'thunder-stone',
+                    x: 90.9,
+                    y: 83.74,
                 },
             ],
+            encountersKey: 'sinnoh-solaceon-ruins',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Maylene' }],
             transitions: [
                 {

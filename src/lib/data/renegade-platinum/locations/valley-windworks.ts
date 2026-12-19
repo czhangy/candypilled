@@ -2,7 +2,7 @@ import {
     valleyWindworks,
     valleyWindworksInterior,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const VALLEY_WINDWORKS: Location = {
@@ -12,30 +12,31 @@ const VALLEY_WINDWORKS: Location = {
             name: 'Exterior',
             map: valleyWindworks,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'valley-windworks',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Above the fence, to the right of the windmill',
                     slug: 'thunderbolt',
+                    x: 39.06,
+                    y: 35.94,
                 },
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 39.06,
+                    y: 35.94,
+                },
+                { count: 1, hidden: false, slug: 'magnet', x: 70.31, y: 64.06 },
+                {
+                    count: 99,
                     hidden: false,
-                    method: 'In the top-left of the patch of grass',
                     slug: 'shock-wave',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'In the bottom-right, to the right of the windmill',
-                    slug: 'magnet',
+                    x: 17.19,
+                    y: 42.19,
                 },
             ],
+            encountersKey: 'valley-windworks',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.Surf, split: 'Byron' },

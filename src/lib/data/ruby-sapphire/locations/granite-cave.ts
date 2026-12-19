@@ -14,6 +14,16 @@ const GRANITE_CAVE: Location = {
             name: '1F',
             map: graniteCave1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 41.67,
+                    y: 50,
+                },
+                { count: 1, npc: true, slug: 'flash', x: 86.9, y: 62.29 },
+            ],
             encountersKey: 'granite-cave-1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Brawly' }],
             transitions: [
@@ -54,6 +64,15 @@ const GRANITE_CAVE: Location = {
             name: 'B1F',
             map: graniteCaveB1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'poke-ball',
+                    x: 48.44,
+                    y: 82.69,
+                },
+            ],
             encountersKey: 'granite-cave-b1f',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Brawly' }],
             transitions: [
@@ -119,6 +138,24 @@ const GRANITE_CAVE: Location = {
             name: 'B2F',
             map: graniteCaveB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, hidden: false, slug: 'repel', x: 14.06, y: 17.31 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'rare-candy',
+                    x: 92.19,
+                    y: 17.31,
+                },
+                { count: 1, hidden: true, slug: 'everstone', x: 89.06, y: 25 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'everstone',
+                    x: 48.44,
+                    y: 44.23,
+                },
+            ],
             encountersKey: 'granite-cave-b2f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Brawly' },
@@ -171,6 +208,9 @@ const GRANITE_CAVE: Location = {
             name: "Steven's Room",
             map: graniteCaveStevensRoom,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, npc: true, slug: 'steel-wing', x: 50, y: 59.6 },
+            ],
             encountersKey: 'granite-cave-1fsmall-room',
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Brawly' }],
             transitions: [

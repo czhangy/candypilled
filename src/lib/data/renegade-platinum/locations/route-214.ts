@@ -1,50 +1,35 @@
 import { route214 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_214: Location = {
     name: 'Route 214',
     map: route214,
     mapAnchor: MapAnchor.Top,
-    encountersKey: 'sinnoh-route-214',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'cheri-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'sitrus-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'chesto-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'pomeg-berry',
-        },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 85.94, y: 8.85 },
+        { count: 1, hidden: false, slug: 'max-repel', x: 67.19, y: 40.1 },
+        { count: 1, hidden: false, slug: 'red-shard', x: 57.81, y: 91.15 },
+        { count: 1, hidden: false, slug: 'big-root', x: 64.06, y: 64.06 },
+        { count: 1, hidden: false, slug: 'heat-rock', x: 23.44, y: 49.48 },
+        { count: 1, hidden: true, slug: 'carbos', x: 64.06, y: 57.81 },
+        { count: 1, hidden: true, slug: 'big-mushroom', x: 95.31, y: 43.23 },
+        { count: 1, hidden: true, slug: 'razor-fang', x: 57.81, y: 67.19 },
+        { count: 5, hidden: false, slug: 'cheri-berry', x: 76.56, y: 21.35 },
+        { count: 5, hidden: false, slug: 'sitrus-berry', x: 79.69, y: 21.35 },
+        { count: 5, hidden: false, slug: 'chesto-berry', x: 82.81, y: 21.35 },
+        { count: 5, hidden: false, slug: 'pomeg-berry', x: 85.94, y: 21.35 },
+        { count: 1, npc: true, slug: 'choice-band', x: 54.79, y: 32.36 },
     ],
+    encountersKey: 'sinnoh-route-214',
     methodSplits: [
-        { method: EncounterMethod.Grass, split: 'Wake' },
+        { method: EncounterMethod.Grass, split: 'Maylene' },
         { method: EncounterMethod.Surf, split: 'Byron' },
-        { method: EncounterMethod.OldRod, split: 'Wake' },
-        { method: EncounterMethod.GoodRod, split: 'Wake' },
+        { method: EncounterMethod.OldRod, split: 'Maylene' },
+        { method: EncounterMethod.GoodRod, split: 'Maylene' },
         { method: EncounterMethod.SuperRod, split: 'Candice' },
-        { method: EncounterMethod.PokeRadar, split: 'Wake' },
-        { method: EncounterMethod.HoneyTree, split: 'Wake' },
+        { method: EncounterMethod.PokeRadar, split: 'Maylene' },
+        { method: EncounterMethod.HoneyTree, split: 'Maylene' },
     ],
     battles: [
         {

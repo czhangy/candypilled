@@ -14,6 +14,15 @@ const OREBURGH_MINE: Location = {
             name: 'B1F',
             map: oreburghMineB1f,
             mapAnchor: MapAnchor.Top,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'x-defense',
+                    x: 77.42,
+                    y: 14.06,
+                },
+            ],
             transitions: [
                 {
                     height: 32,
@@ -38,6 +47,16 @@ const OREBURGH_MINE: Location = {
             name: 'B2F',
             map: oreburghMineB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'escape-rope',
+                    x: 14.06,
+                    y: 89.06,
+                },
+                { count: 1, hidden: false, slug: 'potion', x: 82.81, y: 76.56 },
+            ],
             transitions: [
                 {
                     height: 32,

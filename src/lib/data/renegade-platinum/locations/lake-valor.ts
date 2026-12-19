@@ -2,7 +2,7 @@ import {
     lakeValorPostGiratina,
     lakeValorPreGiratina,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const LAKE_VALOR: Location = {
@@ -12,6 +12,9 @@ const LAKE_VALOR: Location = {
             name: 'Pre-Giratina',
             map: lakeValorPreGiratina,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                { count: 1, hidden: true, slug: 'hp-up', x: 19.53, y: 24.22 },
+            ],
             encountersKey: 'lake-valor',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Candice' },
@@ -61,16 +64,16 @@ const LAKE_VALOR: Location = {
             name: 'Post-Giratina',
             map: lakeValorPostGiratina,
             mapAnchor: MapAnchor.TopRight,
-            encountersKey: 'lake-valor',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Ground',
                     slug: 'thunder',
+                    x: 83.59,
+                    y: 72.66,
                 },
             ],
+            encountersKey: 'lake-valor',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Volkner' },
                 { method: EncounterMethod.Surf, split: 'Volkner' },

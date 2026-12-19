@@ -3,7 +3,7 @@ import {
     sunyshoreGymRoom2,
     sunyshoreGymRoom3,
 } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const SUNYSHORE_GYM: Location = {
@@ -83,13 +83,7 @@ const SUNYSHORE_GYM: Location = {
             map: sunyshoreGymRoom3,
             mapAnchor: MapAnchor.Center,
             items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Volkner',
-                    slug: 'wild-charge',
-                },
+                { battleKey: 'leader-volkner', count: 99, slug: 'wild-charge' },
             ],
             battles: [
                 {

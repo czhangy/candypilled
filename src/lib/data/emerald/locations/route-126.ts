@@ -6,6 +6,9 @@ const ROUTE_126: Location = {
     name: 'Route 126',
     map: route126,
     mapAnchor: MapAnchor.TopRight,
+    items: [
+        { count: 1, hidden: false, slug: 'green-shard', x: 18.12, y: 1.88 },
+    ],
     encountersKey: 'hoenn-route-126-area',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

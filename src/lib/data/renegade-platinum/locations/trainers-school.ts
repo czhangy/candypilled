@@ -1,5 +1,5 @@
 import { trainersSchool } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const TRAINERS_SCHOOL: Location = {
@@ -7,40 +7,22 @@ const TRAINERS_SCHOOL: Location = {
     map: trainersSchool,
     mapAnchor: MapAnchor.Center,
     encountersKey: 'trainers-school',
-    items: [
-        {
-            category: ItemCategory.KeyItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Barry',
-            slug: 'town-map',
-        },
-        {
-            category: ItemCategory.HeldItem,
-            count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'scope-lens',
-        },
-        {
-            category: ItemCategory.TmHm,
-            count: 1,
-            hidden: false,
-            method: 'Gift from School Kid Harrison',
-            slug: 'hidden-power',
-        },
-    ],
     methodSplits: [{ method: EncounterMethod.Egg, split: 'Roark' }],
+    items: [
+        { count: 1, hidden: false, slug: 'scope-lens', x: 3.33, y: 22.08 },
+        { count: 1, npc: true, slug: 'town-map', x: 36.88, y: 6.68 },
+        { battleKey: 'school-kid-harrison', count: 99, slug: 'hidden-power' },
+    ],
     battles: [
         {
             battleKey: 'school-kid-harrison',
-            x: 76.88,
-            y: 15.19,
+            x: 76.77,
+            y: 16.46,
         },
         {
             battleKey: 'school-kid-christine',
-            x: 90.21,
-            y: 15.19,
+            x: 90.1,
+            y: 16.46,
         },
     ],
     transitions: [
@@ -50,7 +32,7 @@ const TRAINERS_SCHOOL: Location = {
             subarea: 'City',
             width: 32,
             x: 43.33,
-            y: 94.84,
+            y: 94.94,
         },
     ],
 };

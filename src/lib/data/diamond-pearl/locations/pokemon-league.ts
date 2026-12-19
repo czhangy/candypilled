@@ -12,6 +12,15 @@ const POKEMON_LEAGUE: Location = {
             name: 'Exterior',
             map: pokemonLeague,
             mapAnchor: MapAnchor.Bottom,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'sky-plate',
+                    x: 32.88,
+                    y: 57.09,
+                },
+            ],
             transitions: [
                 {
                     height: 32,

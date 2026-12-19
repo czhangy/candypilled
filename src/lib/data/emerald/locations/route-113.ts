@@ -7,6 +7,28 @@ const ROUTE_113: Location = {
     name: 'Route 113',
     map: route113,
     mapAnchor: MapAnchor.Right,
+    shops: [
+        {
+            currency: 'ash',
+            items: [
+                { cost: 250, slug: 'blue-flute' },
+                { cost: 500, slug: 'yellow-flute' },
+                { cost: 500, slug: 'red-flute' },
+                { cost: 1000, slug: 'white-flute' },
+                { cost: 1000, slug: 'black-flute' },
+            ],
+            name: 'Glass Workshop',
+        },
+    ],
+    items: [
+        { count: 1, hidden: false, slug: 'max-ether', x: 53.5, y: 37.5 },
+        { count: 1, hidden: false, slug: 'super-repel', x: 79.5, y: 27.5 },
+        { count: 1, hidden: false, slug: 'hyper-potion', x: 15.5, y: 77.5 },
+        { count: 1, hidden: true, slug: 'ether', x: 66.5, y: 17.5 },
+        { count: 1, hidden: true, slug: 'double-team', x: 22.5, y: 27.5 },
+        { count: 1, hidden: true, slug: 'nugget', x: 73.5, y: 17.5 },
+        { count: 1, hidden: false, slug: 'soot-sack', x: 33.5, y: 27.5 },
+    ],
     encountersKey: 'hoenn-route-113',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Flannery' }],
     battles: [

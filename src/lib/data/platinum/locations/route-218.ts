@@ -1,42 +1,22 @@
 import { route218 } from '@/lib/data/platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_218: Location = {
     name: 'Route 218',
     map: route218,
     mapAnchor: MapAnchor.Center,
-    encountersKey: 'sinnoh-route-218',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'rawst-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'persim-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'figy-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'pinap-berry',
-        },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 83.59, y: 26.56 },
+        { count: 1, hidden: false, slug: 'hyper-potion', x: 46.09, y: 73.44 },
+        { count: 1, hidden: false, slug: 'rawst-berry', x: 36.72, y: 51.56 },
+        { count: 1, hidden: false, slug: 'persim-berry', x: 38.28, y: 51.56 },
+        { count: 1, hidden: false, slug: 'figy-berry', x: 39.84, y: 51.56 },
+        { count: 2, hidden: false, slug: 'pinap-berry', x: 41.41, y: 51.56 },
+        { count: 1, hidden: false, slug: 'x-accuracy', x: 63.28, y: 39.06 },
+        { count: 1, hidden: false, slug: 'old-rod', x: 89.84, y: 71.88 },
     ],
+    encountersKey: 'sinnoh-route-218',
     methodSplits: [
         { method: EncounterMethod.Surf, split: 'Byron' },
         { method: EncounterMethod.Grass, split: 'Roark' },

@@ -7164,6 +7164,583 @@ export const BATTLES: Record<string, BattleData> = {
             },
         ],
     },
+    'artist-ismael': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'artist',
+        name: 'Ismael',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'mr-mime',
+                        ability: 'soundproof',
+                        gender: 'male',
+                        level: 23,
+                        moves: [
+                            'double-slap',
+                            'mimic',
+                            'light-screen',
+                            'reflect',
+                        ],
+                        nature: Nature.Brave,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'beauty',
+            name: 'Harley',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'psyduck',
+                            ability: 'damp',
+                            gender: 'female',
+                            level: 23,
+                            moves: [
+                                'water-gun',
+                                'disable',
+                                'confusion',
+                                'water-pulse',
+                            ],
+                            nature: Nature.Naughty,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'rich-boy-roman': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'rich-boy',
+        name: 'Roman',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'sudowoodo',
+                        ability: 'sturdy',
+                        gender: 'male',
+                        level: 23,
+                        moves: ['low-kick', 'rock-throw', 'mimic', 'block'],
+                        nature: Nature.Relaxed,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'lady',
+            name: 'Kylie',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'bonsly',
+                            ability: 'sturdy',
+                            gender: 'female',
+                            level: 21,
+                            moves: ['flail', 'low-kick', 'rock-throw', 'mimic'],
+                            nature: Nature.Sassy,
+                            ivs: 0,
+                        },
+                        {
+                            slug: 'pichu',
+                            ability: 'static',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'tail-whip',
+                                'thunder-wave',
+                                'sweet-kiss',
+                                'nasty-plot',
+                            ],
+                            nature: Nature.Naughty,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'gentleman-leonardo': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'gentleman',
+        name: 'Leonardo',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'starly',
+                        ability: 'keen-eye',
+                        gender: 'male',
+                        level: 21,
+                        moves: [
+                            'wing-attack',
+                            'double-team',
+                            'endeavor',
+                            'whirlwind',
+                        ],
+                        nature: Nature.Hardy,
+                        ivs: 0,
+                    },
+                    {
+                        slug: 'hoothoot',
+                        ability: 'insomnia',
+                        gender: 'male',
+                        level: 21,
+                        moves: ['hypnosis', 'peck', 'reflect', 'confusion'],
+                        nature: Nature.Calm,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'socialite',
+            name: 'Rebecca',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'lopunny',
+                            ability: 'cute-charm',
+                            gender: 'female',
+                            level: 22,
+                            moves: [
+                                'foresight',
+                                'endure',
+                                'return',
+                                'quick-attack',
+                            ],
+                            nature: Nature.Impish,
+                            ivs: 0,
+                        },
+                        {
+                            slug: 'glameow',
+                            ability: 'limber',
+                            gender: 'female',
+                            level: 20,
+                            moves: [
+                                'growl',
+                                'hypnosis',
+                                'feint-attack',
+                                'fury-swipes',
+                            ],
+                            nature: Nature.Hardy,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'collector-eugene': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'collector',
+        name: 'Eugene',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'clefairy',
+                        ability: 'cute-charm',
+                        gender: 'female',
+                        level: 20,
+                        moves: [
+                            'double-slap',
+                            'defense-curl',
+                            'follow-me',
+                            'minimize',
+                        ],
+                        nature: Nature.Quiet,
+                        ivs: 0,
+                    },
+                    {
+                        slug: 'clefairy',
+                        ability: 'cute-charm',
+                        gender: 'female',
+                        level: 20,
+                        moves: [
+                            'double-slap',
+                            'defense-curl',
+                            'follow-me',
+                            'minimize',
+                        ],
+                        nature: Nature.Quiet,
+                        ivs: 0,
+                    },
+                    {
+                        slug: 'clefairy',
+                        ability: 'cute-charm',
+                        gender: 'female',
+                        level: 20,
+                        moves: [
+                            'double-slap',
+                            'defense-curl',
+                            'follow-me',
+                            'minimize',
+                        ],
+                        nature: Nature.Quiet,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'aroma-lady',
+            name: 'Alison',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'roselia',
+                            ability: 'natural-cure',
+                            gender: 'female',
+                            level: 23,
+                            moves: [
+                                'mega-drain',
+                                'leech-seed',
+                                'magical-leaf',
+                                'grass-whistle',
+                            ],
+                            nature: Nature.Modest,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'school-kid-m-esteban': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'school-kid-m',
+        name: 'Esteban',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'wooper',
+                        ability: 'damp',
+                        gender: 'male',
+                        level: 23,
+                        moves: ['mud-bomb', 'slam', 'water-gun', 'amnesia'],
+                        nature: Nature.Bashful,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'pokefan-f',
+            name: 'Meredith',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'marill',
+                            ability: 'thick-fat',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'tail-whip',
+                                'water-gun',
+                                'rollout',
+                                'bubble-beam',
+                            ],
+                            nature: Nature.Sassy,
+                            ivs: 0,
+                        },
+                        {
+                            slug: 'aipom',
+                            ability: 'run-away',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'astonish',
+                                'baton-pass',
+                                'tickle',
+                                'fury-swipes',
+                            ],
+                            nature: Nature.Impish,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'veteran-emanuel': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'veteran',
+        name: 'Emanuel',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'machop',
+                        ability: 'guts',
+                        gender: 'male',
+                        level: 23,
+                        moves: ['seismic-toss', 'low-kick', 'foresight'],
+                        nature: Nature.Bashful,
+                        ivs: 12,
+                    },
+                    {
+                        slug: 'bronzor',
+                        ability: 'levitate',
+                        gender: 'genderless',
+                        level: 23,
+                        moves: ['extrasensory', 'tackle', 'confuse-ray'],
+                        nature: Nature.Lax,
+                        ivs: 12,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'lass',
+            name: 'Blythe',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'bidoof',
+                            ability: 'simple',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'defense-curl',
+                                'rollout',
+                                'headbutt',
+                                'hyper-fang',
+                            ],
+                            nature: Nature.Adamant,
+                            ivs: 0,
+                        },
+                        {
+                            slug: 'bidoof',
+                            ability: 'simple',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'defense-curl',
+                                'rollout',
+                                'headbutt',
+                                'hyper-fang',
+                            ],
+                            nature: Nature.Adamant,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'cameraman-darryl': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'cameraman',
+        name: 'Darryl',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'luxio',
+                        ability: 'rivalry',
+                        gender: 'male',
+                        level: 21,
+                        moves: ['leer', 'charge', 'bite', 'spark'],
+                        nature: Nature.Gentle,
+                        ivs: 0,
+                    },
+                    {
+                        slug: 'pikachu',
+                        ability: 'static',
+                        gender: 'male',
+                        level: 21,
+                        moves: [
+                            'thunder-wave',
+                            'quick-attack',
+                            'double-team',
+                            'slam',
+                        ],
+                        nature: Nature.Timid,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'reporter',
+            name: 'Valerie',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'murkrow',
+                            ability: 'insomnia',
+                            gender: 'female',
+                            level: 23,
+                            moves: [
+                                'pursuit',
+                                'haze',
+                                'wing-attack',
+                                'night-shade',
+                            ],
+                            nature: Nature.Adamant,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'pi-kendrick': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'pi',
+        name: 'Kendrick',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'goldeen',
+                        ability: 'swift-swim',
+                        gender: 'male',
+                        level: 22,
+                        moves: ['horn-drill', 'flail'],
+                        nature: Nature.Gentle,
+                        ivs: 3,
+                    },
+                    {
+                        slug: 'goldeen',
+                        ability: 'swift-swim',
+                        gender: 'male',
+                        level: 22,
+                        moves: ['horn-drill', 'flail'],
+                        nature: Nature.Bold,
+                        ivs: 6,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'beauty',
+            name: 'Gabriella',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'finneon',
+                            ability: 'swift-swim',
+                            gender: 'female',
+                            level: 23,
+                            moves: [
+                                'attract',
+                                'rain-dance',
+                                'gust',
+                                'water-pulse',
+                            ],
+                            nature: Nature.Adamant,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
+    'scientist-emilio': {
+        metadata: [BattleMetadata.Optional, BattleMetadata.Double],
+        split: 'Maylene',
+        trainerClass: 'scientist',
+        name: 'Emilio',
+        teams: [
+            {
+                aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                team: [
+                    {
+                        slug: 'kadabra',
+                        ability: 'synchronize',
+                        gender: 'male',
+                        level: 23,
+                        moves: [
+                            'kinesis',
+                            'confusion',
+                            'disable',
+                            'miracle-eye',
+                        ],
+                        nature: Nature.Jolly,
+                        ivs: 0,
+                    },
+                ],
+            },
+        ],
+        secondTrainer: {
+            trainerClass: 'pkmn-breeder-f',
+            name: 'Kaylee',
+            teams: [
+                {
+                    aiFlags: [Gen4AiFlag.Basic, Gen4AiFlag.TagStrategy],
+                    team: [
+                        {
+                            slug: 'stunky',
+                            ability: 'stench',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'screech',
+                                'fury-swipes',
+                                'smokescreen',
+                                'toxic',
+                            ],
+                            nature: Nature.Lonely,
+                            ivs: 0,
+                        },
+                        {
+                            slug: 'buizel',
+                            ability: 'swift-swim',
+                            gender: 'female',
+                            level: 21,
+                            moves: [
+                                'water-gun',
+                                'pursuit',
+                                'swift',
+                                'aqua-jet',
+                            ],
+                            nature: Nature.Calm,
+                            ivs: 0,
+                        },
+                    ],
+                },
+            ],
+        },
+    },
     'tuber-f-chelsea': {
         metadata: [BattleMetadata.Optional],
         split: 'Maylene',

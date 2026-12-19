@@ -6,6 +6,15 @@ const OREBURGH_CITY: Location = {
     name: 'Oreburgh City',
     map: oreburghCity,
     mapAnchor: MapAnchor.TopLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'dire-hit', x: 61.72, y: 60.16 },
+        { count: 1, hidden: false, slug: 'yellow-shard', x: 55.47, y: 58.59 },
+        { count: 1, hidden: true, slug: 'pearl', x: 55.47, y: 57.03 },
+        { count: 1, hidden: false, slug: 'dusk-ball', x: 24.22, y: 16.41 },
+        { count: 1, hidden: false, slug: 'heal-ball', x: 35.16, y: 16.41 },
+        { count: 1, hidden: false, slug: 'great-ball', x: 88.28, y: 44.53 },
+        { count: 1, npc: true, slug: 'super-potion', x: 88.33, y: 89.16 },
+    ],
     shops: [
         {
             currency: 'money',

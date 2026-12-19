@@ -6,6 +6,10 @@ const ACUITY_LAKEFRONT: Location = {
     name: 'Acuity Lakefront',
     map: acuityLakefront,
     mapAnchor: MapAnchor.BottomLeft,
+    items: [
+        { count: 1, hidden: false, slug: 'ultra-ball', x: 82.03, y: 20.31 },
+        { count: 1, hidden: false, slug: 'reaper-cloth', x: 55.47, y: 35.94 },
+    ],
     encountersKey: 'acuity-lakefront',
     methodSplits: [{ method: EncounterMethod.Grass, split: 'Candice' }],
     transitions: [

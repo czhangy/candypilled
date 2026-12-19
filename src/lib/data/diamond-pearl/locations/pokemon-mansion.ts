@@ -6,6 +6,12 @@ const POKEMON_MANSION: Location = {
     name: 'Pokémon Mansion',
     map: pokemonMansion,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'great-ball', x: 7.98, y: 23.93 },
+        { count: 1, hidden: false, slug: 'soothe-bell', x: 22.17, y: 23.93 },
+        { count: 1, hidden: true, slug: 'burn-heal', x: 36.36, y: 23.93 },
+        { count: 1, hidden: false, slug: 'swagger', x: 84.26, y: 23.93 },
+    ],
     transitions: [
         { height: 32, location: 'Trophy Garden', width: 32, x: 57.98, y: 5.13 },
         {

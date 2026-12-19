@@ -6,6 +6,9 @@ const ROUTE_130: Location = {
     name: 'Route 130',
     map: route130,
     mapAnchor: MapAnchor.Right,
+    items: [
+        { count: 1, hidden: false, slug: 'liechi-berry', x: 65.62, y: 23.75 },
+    ],
     encountersKey: 'hoenn-route-130',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Winona' },

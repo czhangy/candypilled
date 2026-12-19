@@ -2,7 +2,7 @@ import {
     lakeVerityPostGalactic,
     lakeVerityPreGalactic,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const LAKE_VERITY: Location = {
@@ -36,16 +36,16 @@ const LAKE_VERITY: Location = {
             name: 'Post-Byron',
             map: lakeVerityPostGalactic,
             mapAnchor: MapAnchor.BottomRight,
-            encountersKey: 'lake-verity',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Ground',
                     slug: 'fire-blast',
+                    x: 39.84,
+                    y: 85.16,
                 },
             ],
+            encountersKey: 'lake-verity',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Candice' },
                 { method: EncounterMethod.Surf, split: 'Candice' },

@@ -9,6 +9,23 @@ const RUSTURF_TUNNEL: Location = {
     name: 'Rusturf Tunnel',
     map: { Ruby: rusturfTunnelRuby, Sapphire: rusturfTunnelSapphire },
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'poke-ball', x: 9.72, y: 6.25 },
+        { count: 1, hidden: false, slug: 'max-ether', x: 84.72, y: 10.42 },
+        { count: 1, npc: true, slug: 'strength', x: 65.28, y: 22.27 },
+        {
+            battleKey: 'team-magma-grunt-m-rusturf-tunnel',
+            count: 1,
+            game: 'Ruby',
+            slug: 'devon-goods',
+        },
+        {
+            battleKey: 'team-aqua-grunt-m-rusturf-tunnel',
+            count: 1,
+            game: 'Sapphire',
+            slug: 'devon-goods',
+        },
+    ],
     encountersKey: 'rusturf-tunnel',
     methodSplits: [{ method: EncounterMethod.Cave, split: 'Roxanne' }],
     transitions: [

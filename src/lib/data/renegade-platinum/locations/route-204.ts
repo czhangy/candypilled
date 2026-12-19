@@ -2,7 +2,7 @@ import {
     route204North,
     route204South,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_204: Location = {
@@ -12,6 +12,23 @@ const ROUTE_204: Location = {
             name: 'South',
             map: route204South,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'sea-incense',
+                    x: 7.81,
+                    y: 89.06,
+                },
+                { count: 1, hidden: false, slug: 'hp-up', x: 92.19, y: 39.06 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'paralyze-heal',
+                    x: 54.69,
+                    y: 57.81,
+                },
+            ],
             encountersKey: 'sinnoh-route-204-south-towards-jubilife-city',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Roark' },
@@ -61,30 +78,24 @@ const ROUTE_204: Location = {
             name: 'North',
             map: route204North,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'sinnoh-route-204-north-towards-floaroma-town',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Far left, past the fences',
                     slug: 'bullet-seed',
+                    x: 7.81,
+                    y: 32.81,
                 },
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Gift from lady in top-right',
-                    slug: 'captivate',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'On the ledge, past Aroma Lady Taylor',
                     slug: 'miracle-seed',
+                    x: 64.06,
+                    y: 73.44,
                 },
+                { count: 99, npc: true, slug: 'captivate', x: 98.54, y: 12.7 },
             ],
+            encountersKey: 'sinnoh-route-204-north-towards-floaroma-town',
             methodSplits: [
                 { method: EncounterMethod.Grass, split: 'Gardenia' },
                 { method: EncounterMethod.PokeRadar, split: 'Gardenia' },

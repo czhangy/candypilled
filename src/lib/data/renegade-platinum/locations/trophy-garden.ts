@@ -16,6 +16,7 @@ const TROPHY_GARDEN: Location = {
             direction: 'down',
             height: 20,
             location: 'Pokémon Mansion',
+            subarea: 'Post-Galactic',
             width: 512,
             x: 50.0,
             y: 101.95,

@@ -1,42 +1,32 @@
 import { route224Dawn, route224Lucas } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_224: Location = {
     name: 'Route 224',
     map: { male: route224Dawn, female: route224Lucas },
     mapAnchor: MapAnchor.BottomLeft,
-    encountersKey: 'route-224',
     items: [
-        {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'sitrus-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 3,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'bluk-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 3,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'nanab-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 3,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'wepear-berry',
-        },
+        { count: 1, hidden: false, slug: 'razor-claw', x: 32.03, y: 94.27 },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 8.59, y: 52.57 },
+        { count: 1, hidden: false, slug: 'destiny-knot', x: 67.97, y: 30.68 },
+        { count: 1, hidden: false, slug: 'repeat-ball', x: 92.97, y: 24.43 },
+        { count: 1, hidden: false, slug: 'pp-max', x: 63.28, y: 46.32 },
+        { count: 1, hidden: false, slug: 'ultra-ball', x: 78.91, y: 30.68 },
+        { count: 1, hidden: false, slug: 'up-grade', x: 21.09, y: 64.04 },
+        { count: 1, hidden: true, slug: 'rare-candy', x: 27.34, y: 52.57 },
+        { count: 1, hidden: true, slug: 'pearl', x: 55.47, y: 57.79 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 69.53, y: 52.57 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 78.91, y: 55.7 },
+        { count: 1, hidden: true, slug: 'pearl', x: 83.59, y: 51.53 },
+        { count: 1, hidden: true, slug: 'zinc', x: 30.47, y: 86.97 },
+        { count: 1, hidden: true, slug: 'ultra-ball', x: 69.53, y: 49.45 },
+        { count: 5, hidden: false, slug: 'sitrus-berry', x: 66.41, y: 44.23 },
+        { count: 5, hidden: false, slug: 'bluk-berry', x: 67.97, y: 44.23 },
+        { count: 5, hidden: false, slug: 'nanab-berry', x: 69.53, y: 44.23 },
+        { count: 5, hidden: false, slug: 'wepear-berry', x: 71.09, y: 44.23 },
     ],
+    encountersKey: 'route-224',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Cynthia' },
         { method: EncounterMethod.Surf, split: 'Cynthia' },

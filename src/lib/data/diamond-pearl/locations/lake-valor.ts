@@ -12,6 +12,9 @@ const LAKE_VALOR: Location = {
             name: 'Pre-Spear Pillar',
             map: lakeValorPreSpearPillar,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                { count: 1, hidden: true, slug: 'hp-up', x: 19.53, y: 24.22 },
+            ],
             transitions: [
                 {
                     direction: 'right',
@@ -52,6 +55,15 @@ const LAKE_VALOR: Location = {
             name: 'Post-Spear Pillar',
             map: lakeValorPostSpearPillar,
             mapAnchor: MapAnchor.TopRight,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'thunder',
+                    x: 83.59,
+                    y: 72.66,
+                },
+            ],
             transitions: [
                 {
                     direction: 'right',

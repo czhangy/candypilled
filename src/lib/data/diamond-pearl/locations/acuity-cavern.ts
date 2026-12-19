@@ -9,7 +9,7 @@ const ACUITY_CAVERN: Location = {
     encountersKey: 'lake-acuity-cavern',
     methodSplits: [{ method: EncounterMethod.Static, split: 'Volkner' }],
     transitions: [
-        { height: 32, location: 'Lake Acuity', width: 32, x: 50, y: 96.08 },
+        { height: 32, location: 'Lake Acuity', width: 32, x: 50, y: 94.53 },
     ],
 };
 

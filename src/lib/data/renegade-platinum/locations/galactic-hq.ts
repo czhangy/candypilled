@@ -3,10 +3,11 @@ import {
     galacticHq2f,
     galacticHq3f,
     galacticHq4f,
+    galacticHqLab,
     galacticHqPixieRoom,
     galacticHqWarehouse,
 } from '@/lib/data/renegade-platinum/maps';
-import { ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const GALACTIC_HQ: Location = {
@@ -18,26 +19,20 @@ const GALACTIC_HQ: Location = {
             mapAnchor: MapAnchor.Left,
             items: [
                 {
-                    category: ItemCategory.KeyItem,
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
+                    slug: 'toxic-orb',
+                    x: 34.34,
+                    y: 51.08,
+                },
+                {
+                    count: 1,
+                    hidden: false,
                     slug: 'galactic-key',
+                    x: 23.49,
+                    y: 16.55,
                 },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Ground',
-                    slug: 'snatch',
-                },
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Ground',
-                    slug: 'fly',
-                },
+                { count: 1, hidden: false, slug: 'zinc', x: 74.1, y: 5.04 },
             ],
             battles: [
                 {
@@ -55,7 +50,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Veilstone City',
-                    subarea: 'City',
+                    subarea: 'Warehouse',
                     width: 32,
                     x: 1.36,
                     y: 81.12,
@@ -84,12 +79,20 @@ const GALACTIC_HQ: Location = {
             mapAnchor: MapAnchor.Center,
             items: [
                 {
-                    category: ItemCategory.TmHm,
+                    count: 99,
+                    hidden: false,
+                    slug: 'snatch',
+                    x: 99.16,
+                    y: 57.58,
+                },
+                {
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
-                    slug: 'frustration',
+                    slug: 'dubious-disc',
+                    x: 29.84,
+                    y: 18.79,
                 },
+                { count: 1, hidden: true, slug: 'pp-up', x: 85.68, y: 91.52 },
             ],
             battles: [
                 {
@@ -174,6 +177,36 @@ const GALACTIC_HQ: Location = {
             name: '2F',
             map: galacticHq2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-revive',
+                    x: 91.35,
+                    y: 92.64,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'green-shard',
+                    x: 4.81,
+                    y: 43.56,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'poke-doll',
+                    x: 83.65,
+                    y: 14.11,
+                },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-potion',
+                    x: 0.96,
+                    y: 48.47,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-hq-2f-1',
@@ -243,6 +276,38 @@ const GALACTIC_HQ: Location = {
             name: '3F',
             map: galacticHq3f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 99,
+                    hidden: false,
+                    slug: 'frustration',
+                    x: 68.27,
+                    y: 49.09,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 95.19,
+                    y: 92.73,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'protein',
+                    x: 72.12,
+                    y: 87.88,
+                },
+                { count: 1, hidden: true, slug: 'elixir', x: 74.04, y: 92.73 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'rare-candy',
+                    x: 2.88,
+                    y: 78.18,
+                },
+                { count: 1, hidden: true, slug: 'nugget', x: 39.42, y: 58.79 },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-grunt-m-hq-3f-1',
@@ -296,6 +361,20 @@ const GALACTIC_HQ: Location = {
             name: '4F',
             map: galacticHq4f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'razor-claw',
+                    x: 88.64,
+                    y: 30.83,
+                },
+                {
+                    battleKey: 'galactic-boss-cyrus',
+                    count: 1,
+                    slug: 'master-ball',
+                },
+            ],
             battles: [
                 {
                     battleKey: 'galactic-boss-cyrus',
@@ -315,7 +394,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Galactic HQ',
-                    subarea: 'Pixie Room',
+                    subarea: 'Lab',
                     width: 32,
                     x: 97.73,
                     y: 6.87,
@@ -327,6 +406,38 @@ const GALACTIC_HQ: Location = {
                     width: 32,
                     x: 93.32,
                     y: 91.03,
+                },
+            ],
+        },
+        {
+            name: 'Lab',
+            map: galacticHqLab,
+            mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'full-restore',
+                    x: 14.08,
+                    y: 46.77,
+                },
+            ],
+            transitions: [
+                {
+                    height: 32,
+                    location: 'Galactic HQ',
+                    subarea: '4F',
+                    width: 32,
+                    x: 1.28,
+                    y: 71.14,
+                },
+                {
+                    height: 32,
+                    location: 'Galactic HQ',
+                    subarea: 'Pixie Room',
+                    width: 32,
+                    x: 91.2,
+                    y: 5.97,
                 },
             ],
         },
@@ -345,7 +456,7 @@ const GALACTIC_HQ: Location = {
                 {
                     height: 32,
                     location: 'Galactic HQ',
-                    subarea: '4F',
+                    subarea: 'Lab',
                     width: 32,
                     x: 49.79,
                     y: 95.7,

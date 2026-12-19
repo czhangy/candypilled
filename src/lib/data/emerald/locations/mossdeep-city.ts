@@ -17,6 +17,30 @@ const MOSSDEEP_CITY: Location = {
             name: 'City',
             map: mossdeepCity,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'net-ball',
+                    x: 78.12,
+                    y: 88.75,
+                },
+                {
+                    count: 1,
+                    npc: true,
+                    slug: 'king-s-rock',
+                    x: 29.38,
+                    y: 33.36,
+                },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'super-rod',
+                    x: 61.88,
+                    y: 16.25,
+                },
+                { count: 1, hidden: false, slug: 'dive', x: 24.38, y: 26.25 },
+            ],
             shops: [
                 {
                     currency: 'money',
@@ -93,6 +117,9 @@ const MOSSDEEP_CITY: Location = {
             name: 'Space Center 1F',
             map: mossdeepCitySpaceCenter1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { count: 1, npc: true, slug: 'sun-stone', x: 40.62, y: 63.44 },
+            ],
             battles: [
                 {
                     battleKey: 'team-magma-grunt-m-mossdeep-space-center-1',

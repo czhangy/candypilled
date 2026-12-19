@@ -34,6 +34,15 @@ const LAKE_VERITY: Location = {
             name: 'Post-Byron',
             map: lakeVerityPostByron,
             mapAnchor: MapAnchor.BottomRight,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'fire-blast',
+                    x: 39.84,
+                    y: 85.16,
+                },
+            ],
             transitions: [
                 {
                     direction: 'down',

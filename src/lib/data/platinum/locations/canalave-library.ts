@@ -65,7 +65,7 @@ const CANALAVE_LIBRARY: Location = {
                     subarea: '2F',
                     width: 32,
                     x: 24.84,
-                    y: 12.42,
+                    y: 11.26,
                 },
             ],
         },

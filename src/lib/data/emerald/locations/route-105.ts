@@ -6,6 +6,11 @@ const ROUTE_105: Location = {
     name: 'Route 105',
     map: route105,
     mapAnchor: MapAnchor.Top,
+    items: [
+        { count: 1, hidden: false, slug: 'iron', x: 21.25, y: 91.88 },
+        { count: 1, hidden: true, slug: 'heart-scale', x: 38.75, y: 85.62 },
+        { count: 1, hidden: true, slug: 'big-pearl', x: 13.75, y: 70.62 },
+    ],
     encountersKey: 'hoenn-route-105',
     methodSplits: [
         { method: EncounterMethod.OldRod, split: 'Winona' },

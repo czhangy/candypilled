@@ -7,6 +7,17 @@ const ROUTE_114: Location = {
     name: 'Route 114',
     map: route114,
     mapAnchor: MapAnchor.Top,
+    items: [
+        { count: 2, hidden: false, slug: 'persim-berry', x: 78.75, y: 54.37 },
+        { count: 2, hidden: false, slug: 'persim-berry', x: 78.75, y: 55.62 },
+        { count: 2, hidden: false, slug: 'persim-berry', x: 78.75, y: 56.88 },
+        { count: 1, hidden: false, slug: 'rare-candy', x: 18.75, y: 8.12 },
+        { count: 1, hidden: false, slug: 'protein', x: 28.75, y: 46.88 },
+        { count: 1, hidden: true, slug: 'carbos', x: 51.25, y: 71.88 },
+        { count: 1, hidden: true, slug: 'revive', x: 18.75, y: 38.12 },
+        { count: 1, npc: true, slug: 'roar', x: 48.75, y: 14.18 },
+        { count: 1, hidden: false, slug: 'dig', x: 73.75, y: 6.88 },
+    ],
     encountersKey: 'hoenn-route-114',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Flannery' },

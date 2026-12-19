@@ -9,6 +9,9 @@ const LAVARIDGE_GYM: Location = {
             name: '1F',
             map: lavaridgeGym1f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                { battleKey: 'leader-flannery', count: 1, slug: 'overheat' },
+            ],
             battles: [
                 {
                     battleKey: 'cooltrainer-m-gerald',

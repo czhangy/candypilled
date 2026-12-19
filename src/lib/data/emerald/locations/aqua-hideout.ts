@@ -42,6 +42,23 @@ const AQUA_HIDEOUT: Location = {
             name: 'B1F',
             map: aquaHideoutB1f,
             mapAnchor: MapAnchor.Left,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'master-ball',
+                    x: 30.39,
+                    y: 39.58,
+                },
+                { count: 1, hidden: false, slug: 'nugget', x: 30.39, y: 43.75 },
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'max-elixir',
+                    x: 57.84,
+                    y: 52.08,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-aqua-grunt-m-aqua-hideout-2',
@@ -105,6 +122,15 @@ const AQUA_HIDEOUT: Location = {
             name: 'B2F',
             map: aquaHideoutB2f,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'nest-ball',
+                    x: 10.29,
+                    y: 56.25,
+                },
+            ],
             battles: [
                 {
                     battleKey: 'team-aqua-grunt-m-aqua-hideout-4',

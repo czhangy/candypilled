@@ -6,6 +6,7 @@ const ETERNA_GYM: Location = {
     name: 'Eterna Gym',
     map: eternaGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-gardenia', count: 1, slug: 'grass-knot' }],
     battles: [
         {
             battleKey: 'lass-caroline',

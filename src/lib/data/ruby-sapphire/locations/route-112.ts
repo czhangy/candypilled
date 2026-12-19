@@ -13,6 +13,9 @@ const ROUTE_112: Location = {
             name: 'South',
             map: route112South,
             mapAnchor: MapAnchor.BottomRight,
+            items: [
+                { count: 1, hidden: false, slug: 'nugget', x: 36.25, y: 58.75 },
+            ],
             encountersKey: 'hoenn-route-112',
             methodSplits: ROUTE_112_METHOD_SPLITS,
             battles: [
@@ -83,6 +86,36 @@ const ROUTE_112: Location = {
             name: 'North',
             map: route112North,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'rawst-berry',
+                    x: 68.75,
+                    y: 32.5,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 71.25,
+                    y: 32.5,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'pecha-berry',
+                    x: 73.75,
+                    y: 32.5,
+                },
+                {
+                    count: 2,
+                    hidden: false,
+                    slug: 'rawst-berry',
+                    x: 76.25,
+                    y: 32.5,
+                },
+            ],
             encountersKey: 'hoenn-route-112',
             methodSplits: ROUTE_112_METHOD_SPLITS,
             transitions: [

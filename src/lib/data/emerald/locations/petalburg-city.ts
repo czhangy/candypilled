@@ -6,6 +6,12 @@ const PETALBURG_CITY: Location = {
     name: 'Petalburg City',
     map: petalburgCity,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: false, slug: 'max-revive', x: 65, y: 8.33 },
+        { count: 1, hidden: false, slug: 'ether', x: 11.67, y: 95 },
+        { count: 1, hidden: true, slug: 'rare-candy', x: 38.33, y: 98.33 },
+        { count: 1, hidden: false, slug: 'surf', x: 25, y: 18.33 },
+    ],
     shops: [
         {
             currency: 'money',

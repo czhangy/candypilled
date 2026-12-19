@@ -1,49 +1,37 @@
 import { route207Dawn, route207Lucas } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const ROUTE_207: Location = {
     name: 'Route 207',
     map: { male: route207Dawn, female: route207Lucas },
     mapAnchor: MapAnchor.Center,
-    encountersKey: 'sinnoh-route-207',
     items: [
+        { count: 1, hidden: false, slug: 'hard-stone', x: 5.47, y: 23.44 },
+        { count: 1, hidden: false, slug: 'metal-coat', x: 55.47, y: 82.81 },
+        { count: 1, hidden: false, slug: 'iron', x: 74.22, y: 67.19 },
+        { count: 1, hidden: false, slug: 'super-potion', x: 61.72, y: 35.94 },
+        { count: 1, hidden: false, slug: 'timer-ball', x: 94.53, y: 73.44 },
+        { count: 1, hidden: true, slug: 'rare-candy', x: 39.84, y: 48.44 },
+        { count: 1, hidden: true, slug: 'poke-ball', x: 17.97, y: 23.44 },
+        { count: 1, hidden: true, slug: 'great-ball', x: 77.34, y: 26.56 },
+        { count: 1, hidden: true, slug: 'revive', x: 78.91, y: 45.31 },
+        { count: 5, hidden: false, slug: 'oran-berry', x: 3.91, y: 7.81 },
+        { count: 5, hidden: false, slug: 'cheri-berry', x: 5.47, y: 7.81 },
+        { count: 5, hidden: false, slug: 'bluk-berry', x: 7.03, y: 7.81 },
+        { count: 5, hidden: false, slug: 'oran-berry', x: 8.59, y: 7.81 },
         {
-            category: ItemCategory.Berry,
-            count: 2,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'oran-berry',
-        },
-        {
-            category: ItemCategory.Berry,
+            battleKey: 'pkmn-trainer-dawn-route-207',
             count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'cheri-berry',
-        },
-        {
-            category: ItemCategory.Berry,
-            count: 1,
-            hidden: false,
-            method: 'Berry tree',
-            slug: 'bluk-berry',
-        },
-        {
-            category: ItemCategory.KeyItem,
-            count: 1,
-            hidden: false,
-            method: 'Gift from Dawn/Lucas',
             slug: 'vs-seeker',
         },
         {
-            category: ItemCategory.HeldItem,
+            battleKey: 'pkmn-trainer-lucas-route-207',
             count: 1,
-            hidden: false,
-            method: 'Ground',
-            slug: 'hard-stone',
+            slug: 'vs-seeker',
         },
     ],
+    encountersKey: 'sinnoh-route-207',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },
         { method: EncounterMethod.PokeRadar, split: 'Roark' },

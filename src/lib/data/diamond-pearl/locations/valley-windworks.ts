@@ -12,6 +12,23 @@ const VALLEY_WINDWORKS: Location = {
             name: 'Exterior',
             map: valleyWindworks,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: false,
+                    slug: 'thunderbolt',
+                    x: 57.81,
+                    y: 14.06,
+                },
+                { count: 1, hidden: false, slug: 'potion', x: 70.31, y: 64.06 },
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'max-elixir',
+                    x: 35.94,
+                    y: 32.81,
+                },
+            ],
             transitions: [
                 {
                     direction: 'left',

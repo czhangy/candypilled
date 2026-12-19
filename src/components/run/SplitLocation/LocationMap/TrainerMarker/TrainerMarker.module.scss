@@ -55,6 +55,21 @@
         }
     }
 
+    // Item tags hanging off the top-left corner, ringed in the marker's color.
+    .trainer-marker__rewards {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        left: 0;
+        position: absolute;
+        top: 0;
+        transform: translate(-50%, -50%);
+
+        .trainer-marker__reward {
+            border-color: var(--marker-color-base);
+        }
+    }
+
     .trainer-marker__wipe-badge {
         align-items: center;
         background: $red;

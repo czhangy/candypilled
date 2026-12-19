@@ -2,7 +2,7 @@ import {
     oreburghGate1f,
     oreburghGateB1f,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const OREBURGH_GATE: Location = {
@@ -11,17 +11,11 @@ const OREBURGH_GATE: Location = {
         {
             name: '1F',
             map: oreburghGate1f,
+            items: [
+                { count: 1, npc: true, slug: 'rock-smash', x: 19.71, y: 66.74 },
+            ],
             mapAnchor: MapAnchor.Center,
             encountersKey: 'oreburgh-gate-1f',
-            items: [
-                {
-                    category: ItemCategory.TmHm,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Hiker',
-                    slug: 'rock-smash',
-                },
-            ],
             methodSplits: [{ method: EncounterMethod.Cave, split: 'Roark' }],
             battles: [
                 {
@@ -65,37 +59,38 @@ const OREBURGH_GATE: Location = {
             name: 'B1F',
             map: oreburghGateB1f,
             mapAnchor: MapAnchor.Right,
-            encountersKey: 'oreburgh-gate-b1f',
             items: [
                 {
-                    category: ItemCategory.TmHm,
-                    count: 1,
+                    count: 99,
                     hidden: false,
-                    method: 'Ground',
                     slug: 'focus-punch',
+                    x: 11.72,
+                    y: 37.94,
                 },
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
+                    slug: 'light-clay',
+                    x: 11.72,
+                    y: 67.63,
+                },
+                {
+                    count: 99,
+                    hidden: false,
                     slug: 'brick-break',
+                    x: 36.72,
+                    y: 31.34,
                 },
+                { count: 99, hidden: false, slug: 'flash', x: 89.84, y: 37.94 },
                 {
-                    category: ItemCategory.TmHm,
                     count: 1,
                     hidden: false,
-                    method: 'Ground',
-                    slug: 'flash',
-                },
-                {
-                    category: ItemCategory.HeldItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Ground',
-                    slug: 'muscle-band',
+                    slug: 'big-pearl',
+                    x: 64.84,
+                    y: 34.64,
                 },
             ],
+            encountersKey: 'oreburgh-gate-b1f',
             methodSplits: [
                 { method: EncounterMethod.Cave, split: 'Roark' },
                 { method: EncounterMethod.Surf, split: 'Byron' },

@@ -1,0 +1,13 @@
+@use '@/styles/constants' as *;
+
+// A block centered on its spot; a short last row is centered too.
+.item-stack-marker {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    left: var(--x);
+    position: absolute;
+    top: var(--y);
+    transform: translate(-50%, -50%);
+    width: calc(var(--columns) * #{$item-marker-size});
+}

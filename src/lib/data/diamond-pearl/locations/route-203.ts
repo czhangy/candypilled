@@ -6,6 +6,10 @@ const ROUTE_203: Location = {
     name: 'Route 203',
     map: route203,
     mapAnchor: MapAnchor.Left,
+    items: [
+        { count: 1, hidden: false, slug: 'repel', x: 47.66, y: 29.69 },
+        { count: 1, hidden: false, slug: 'poke-ball', x: 30.47, y: 45.31 },
+    ],
     encountersKey: 'sinnoh-route-203',
     methodSplits: [
         { method: EncounterMethod.Grass, split: 'Roark' },

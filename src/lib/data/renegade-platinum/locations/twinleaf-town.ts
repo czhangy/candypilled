@@ -2,7 +2,7 @@ import {
     twinleafTownHouse,
     twinleafTownTown,
 } from '@/lib/data/renegade-platinum/maps';
-import { EncounterMethod, ItemCategory, MapAnchor } from '@/lib/static/enums';
+import { EncounterMethod, MapAnchor } from '@/lib/static/enums';
 import { Location } from '@/lib/static/types';
 
 const TWINLEAF_TOWN: Location = {
@@ -12,6 +12,15 @@ const TWINLEAF_TOWN: Location = {
             name: 'Town',
             map: twinleafTownTown,
             mapAnchor: MapAnchor.Center,
+            items: [
+                {
+                    count: 1,
+                    hidden: true,
+                    slug: 'odd-keystone',
+                    x: 35.94,
+                    y: 92.19,
+                },
+            ],
             encountersKey: 'twinleaf-town',
             methodSplits: [
                 { method: EncounterMethod.Surf, split: 'Byron' },
@@ -42,37 +51,12 @@ const TWINLEAF_TOWN: Location = {
             name: 'House',
             map: twinleafTownHouse,
             mapAnchor: MapAnchor.Center,
-            encountersKey: 'twinleaf-town-house',
             items: [
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Mom',
-                    slug: 'bicycle',
-                },
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Mom',
-                    slug: 'running-shoes',
-                },
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: 'Gift from Mom',
-                    slug: 'journal',
-                },
-                {
-                    category: ItemCategory.KeyItem,
-                    count: 1,
-                    hidden: false,
-                    method: "Gift from Barry's Mom",
-                    slug: 'parcel',
-                },
+                { count: 1, npc: true, slug: 'journal', x: 59.38, y: 64.03 },
+                { count: 1, npc: true, slug: 'bicycle', x: 59.38, y: 64.03 },
+                { count: 1, npc: true, slug: 'parcel', x: 50.28, y: 85.61 },
             ],
+            encountersKey: 'twinleaf-town-house',
             methodSplits: [{ method: EncounterMethod.Gift, split: 'Roark' }],
             transitions: [
                 {
