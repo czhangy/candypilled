@@ -1,20 +1,21 @@
 import Image from 'next/image';
-import { TrainerAssetFolder } from '@/lib/static/enums';
+import { GameVersionGroup } from '@/lib/static/enums';
+import { TrainerAppearance } from '@/lib/static/types';
 import TrainerHelpers from '@/lib/utils/TrainerHelpers';
 import styles from './TrainerSprite.module.scss';
 
 type TrainerSpriteProps = {
     alt: string;
     position: 'top' | 'middle';
-    trainerAssetFolder: TrainerAssetFolder;
-    trainerClass: string;
+    trainer: TrainerAppearance;
+    version: GameVersionGroup;
 };
 
 const TrainerSprite: React.FC<TrainerSpriteProps> = ({
     alt,
     position,
-    trainerAssetFolder,
-    trainerClass,
+    trainer,
+    version,
 }) => {
     // -------------------------------------------------------------------------
     // CONSTANTS
@@ -39,10 +40,7 @@ const TrainerSprite: React.FC<TrainerSpriteProps> = ({
                 <Image
                     alt={alt}
                     height={SPRITE_SIZE}
-                    src={TrainerHelpers.getTrainerSprite(
-                        trainerClass,
-                        trainerAssetFolder
-                    )}
+                    src={TrainerHelpers.getFrontSprite(trainer, version)}
                     width={SPRITE_SIZE}
                 />
             </div>

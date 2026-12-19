@@ -150,7 +150,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pokefan-m-miguel': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'pokefan-m',
+        trainerClass: 'pokefan',
+        trainerGender: 'male',
         name: 'Miguel',
         teams: [
             {
@@ -587,7 +588,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-petalburg-woods': {
         metadata: [BattleMetadata.Required],
         split: 'Roxanne',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -608,7 +610,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-petalburg-woods': {
         metadata: [BattleMetadata.Required],
         split: 'Roxanne',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -742,7 +745,8 @@ export const BATTLES: Record<string, BattleData> = {
     'expert-m-timothy': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'expert-m',
+        trainerClass: 'expert',
+        trainerGender: 'male',
         name: 'Timothy',
         teams: [
             {
@@ -920,7 +924,8 @@ export const BATTLES: Record<string, BattleData> = {
     'school-kid-m-jerry': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'school-kid-m',
+        trainerClass: 'school-kid',
+        trainerGender: 'male',
         name: 'Jerry',
         teams: [
             {
@@ -941,7 +946,8 @@ export const BATTLES: Record<string, BattleData> = {
     'school-kid-f-karen': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'school-kid-f',
+        trainerClass: 'school-kid',
+        trainerGender: 'female',
         name: 'Karen',
         teams: [
             {
@@ -970,7 +976,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-rusturf-tunnel': {
         metadata: [BattleMetadata.Required],
         split: 'Brawly',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -991,7 +998,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-rusturf-tunnel': {
         metadata: [BattleMetadata.Required],
         split: 'Brawly',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -1156,7 +1164,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-beth': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Beth',
         teams: [
             {
@@ -1193,7 +1202,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-darrin': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Darrin',
         teams: [
             {
@@ -1243,7 +1253,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-tony': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Tony',
         teams: [
             {
@@ -1264,7 +1275,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-denise': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Denise',
         teams: [
             {
@@ -1343,7 +1355,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-douglas': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Douglas',
         teams: [
             {
@@ -1372,7 +1385,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-nicole': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Nicole',
         teams: [
             {
@@ -1451,7 +1465,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-m-ricky': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'tuber-m',
+        trainerClass: 'tuber',
+        trainerGender: 'male',
         name: 'Ricky',
         teams: [
             {
@@ -1473,7 +1488,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-f-lola': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'tuber-f',
+        trainerClass: 'tuber',
+        trainerGender: 'female',
         name: 'Lola',
         teams: [
             {
@@ -1502,7 +1518,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-m-simon': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'tuber-m',
+        trainerClass: 'tuber',
+        trainerGender: 'male',
         name: 'Simon',
         teams: [
             {
@@ -1589,7 +1606,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-f-gwen': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'tuber-f',
+        trainerClass: 'tuber',
+        trainerGender: 'female',
         name: 'Gwen',
         teams: [
             {
@@ -1610,7 +1628,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-f-carmen': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'tuber-f',
+        trainerClass: 'tuber',
+        trainerGender: 'female',
         name: 'Carmen',
         teams: [
             {
@@ -1631,7 +1650,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-alice': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Alice',
         teams: [
             {
@@ -1668,7 +1688,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-david': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'David',
         teams: [
             {
@@ -1774,7 +1795,8 @@ export const BATTLES: Record<string, BattleData> = {
         metadata: [BattleMetadata.Required, BattleMetadata.BackToBack],
         split: 'Brawly',
         plainName: true,
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: 'Team Magma Grunts',
         teams: [
             {
@@ -1817,7 +1839,8 @@ export const BATTLES: Record<string, BattleData> = {
         metadata: [BattleMetadata.Required, BattleMetadata.BackToBack],
         split: 'Brawly',
         plainName: true,
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: 'Team Aqua Grunts',
         teams: [
             {
@@ -1859,7 +1882,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pokefan-f-isabel': {
         metadata: [BattleMetadata.Required],
         split: 'Brawly',
-        trainerClass: 'pokefan-f',
+        trainerClass: 'pokefan',
+        trainerGender: 'female',
         name: 'Isabel',
         teams: [
             {
@@ -1956,7 +1980,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-edward': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Edward',
         teams: [
             {
@@ -2243,7 +2268,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-jaclyn': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Jaclyn',
         teams: [
             {
@@ -2265,7 +2291,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-biker-f-abigail': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-biker-f',
+        trainerClass: 'triathlete-biker',
+        trainerGender: 'female',
         name: 'Abigail',
         teams: [
             {
@@ -2286,7 +2313,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-biker-m-anthony': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-biker-m',
+        trainerClass: 'triathlete-biker',
+        trainerGender: 'male',
         name: 'Anthony',
         teams: [
             {
@@ -2315,7 +2343,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-biker-m-benjamin': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-biker-m',
+        trainerClass: 'triathlete-biker',
+        trainerGender: 'male',
         name: 'Benjamin',
         teams: [
             {
@@ -2336,7 +2365,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-biker-f-jasmine': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-biker-f',
+        trainerClass: 'triathlete-biker',
+        trainerGender: 'female',
         name: 'Jasmine',
         teams: [
             {
@@ -2373,7 +2403,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-biker-m-jacob': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-biker-m',
+        trainerClass: 'triathlete-biker',
+        trainerGender: 'male',
         name: 'Jacob',
         teams: [
             {
@@ -2497,7 +2528,8 @@ export const BATTLES: Record<string, BattleData> = {
     'school-kid-m-ted': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'school-kid-m',
+        trainerClass: 'school-kid',
+        trainerGender: 'male',
         name: 'Ted',
         teams: [
             {
@@ -2518,7 +2550,8 @@ export const BATTLES: Record<string, BattleData> = {
     'school-kid-m-paul': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'school-kid-m',
+        trainerClass: 'school-kid',
+        trainerGender: 'male',
         name: 'Paul',
         teams: [
             {
@@ -2555,7 +2588,8 @@ export const BATTLES: Record<string, BattleData> = {
     'school-kid-f-georgia': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'school-kid-f',
+        trainerClass: 'school-kid',
+        trainerGender: 'female',
         name: 'Georgia',
         teams: [
             {
@@ -2742,7 +2776,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-f-sophia': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'pkmn-ranger-f',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'female',
         name: 'Sophia',
         teams: [
             {
@@ -2781,7 +2816,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-m-sebastian': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'pkmn-ranger-m',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'male',
         name: 'Sebastian',
         teams: [
             {
@@ -2849,7 +2885,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-joshua': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Joshua',
         teams: [
             {
@@ -2899,7 +2936,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-alexis': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Alexis',
         teams: [
             {
@@ -3398,7 +3436,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-wilton': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Wilton',
         teams: [
             {
@@ -3445,7 +3484,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-brooke': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Brooke',
         teams: [
             {
@@ -3514,11 +3554,15 @@ export const BATTLES: Record<string, BattleData> = {
         metadata: [BattleMetadata.Optional, BattleMetadata.BackToBack],
         split: 'Brawly',
         plainName: true,
-        trainerClass: 'pokefan-m',
+        trainerClass: 'pokefan',
+        trainerGender: 'male',
         name: 'Winstrate Family',
         teams: [
             {
-                trainerClass: 'pokefan-m',
+                trainerOverride: {
+                    trainerClass: 'pokefan',
+                    trainerGender: 'male',
+                },
                 aiFlags: [Gen3AiFlag.CheckBadMove],
                 team: [
                     {
@@ -3542,7 +3586,10 @@ export const BATTLES: Record<string, BattleData> = {
                 ],
             },
             {
-                trainerClass: 'pokefan-f',
+                trainerOverride: {
+                    trainerClass: 'pokefan',
+                    trainerGender: 'female',
+                },
                 aiFlags: [Gen3AiFlag.CheckBadMove, Gen3AiFlag.CheckViability],
                 team: [
                     {
@@ -3557,7 +3604,9 @@ export const BATTLES: Record<string, BattleData> = {
                 ],
             },
             {
-                trainerClass: 'lass',
+                trainerOverride: {
+                    trainerClass: 'lass',
+                },
                 aiFlags: [
                     Gen3AiFlag.CheckBadMove,
                     Gen3AiFlag.CheckViability,
@@ -3591,7 +3640,10 @@ export const BATTLES: Record<string, BattleData> = {
                 ],
             },
             {
-                trainerClass: 'expert-f',
+                trainerOverride: {
+                    trainerClass: 'expert',
+                    trainerGender: 'female',
+                },
                 aiFlags: [
                     Gen3AiFlag.CheckBadMove,
                     Gen3AiFlag.CheckViability,
@@ -3655,7 +3707,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-runner-m-dylan': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-runner-m',
+        trainerClass: 'triathlete-runner',
+        trainerGender: 'male',
         name: 'Dylan',
         teams: [
             {
@@ -3676,7 +3729,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-breeder-f-lydia': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'pkmn-breeder-f',
+        trainerClass: 'pkmn-breeder',
+        trainerGender: 'female',
         name: 'Lydia',
         teams: [
             {
@@ -3737,7 +3791,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-runner-f-maria': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'triathlete-runner-f',
+        trainerClass: 'triathlete-runner',
+        trainerGender: 'female',
         name: 'Maria',
         teams: [
             {
@@ -3795,7 +3850,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-breeder-m-isaac': {
         metadata: [BattleMetadata.Optional],
         split: 'Brawly',
-        trainerClass: 'pkmn-breeder-m',
+        trainerClass: 'pkmn-breeder',
+        trainerGender: 'male',
         name: 'Isaac',
         teams: [
             {
@@ -4837,7 +4893,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-mt-chimney': {
         metadata: [BattleMetadata.Required],
         split: 'Flannery',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -4866,7 +4923,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-mt-chimney': {
         metadata: [BattleMetadata.Required],
         split: 'Flannery',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -5113,7 +5171,8 @@ export const BATTLES: Record<string, BattleData> = {
     'expert-f-shelby': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'expert-f',
+        trainerClass: 'expert',
+        trainerGender: 'female',
         name: 'Shelby',
         teams: [
             {
@@ -5299,7 +5358,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-zane': {
         metadata: [BattleMetadata.Optional],
         split: 'Flannery',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Zane',
         items: [
             {
@@ -5476,7 +5536,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-randall': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Randall',
         items: [
             {
@@ -5507,7 +5568,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-parker': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Parker',
         items: [
             {
@@ -5538,7 +5600,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-george': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'George',
         items: [
             {
@@ -5569,7 +5632,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-berke': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Berke',
         items: [
             {
@@ -5600,7 +5664,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-mary': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Mary',
         items: [
             {
@@ -5631,7 +5696,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-lori': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Lori',
         items: [
             {
@@ -5662,7 +5728,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-jody': {
         metadata: [BattleMetadata.Choice],
         split: 'Norman',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Jody',
         items: [
             {
@@ -5748,7 +5815,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-dawn': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Dawn',
         teams: [
             {
@@ -5769,7 +5837,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-beverly': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Beverly',
         teams: [
             {
@@ -5798,7 +5867,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-austin': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Austin',
         teams: [
             {
@@ -5866,7 +5936,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-luis': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Luis',
         teams: [
             {
@@ -5887,7 +5958,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-jerome': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Jerome',
         teams: [
             {
@@ -5916,7 +5988,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-tara': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Tara',
         teams: [
             {
@@ -5945,7 +6018,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-matthew': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Matthew',
         teams: [
             {
@@ -5966,7 +6040,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-missy': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Missy',
         teams: [
             {
@@ -6040,7 +6115,8 @@ export const BATTLES: Record<string, BattleData> = {
     'tuber-m-charlie': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'tuber-m',
+        trainerClass: 'tuber',
+        trainerGender: 'male',
         name: 'Charlie',
         teams: [
             {
@@ -6185,7 +6261,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-wendy': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Wendy',
         items: [
             {
@@ -6245,7 +6322,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-clyde': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Clyde',
         items: [
             {
@@ -6333,7 +6411,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-jacki': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Jacki',
         teams: [
             {
@@ -6362,7 +6441,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-cameron': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Cameron',
         teams: [
             {
@@ -6610,7 +6690,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-f-catherine': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'pkmn-ranger-f',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'female',
         name: 'Catherine',
         items: [
             {
@@ -6649,7 +6730,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-m-jackson': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'pkmn-ranger-m',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'male',
         name: 'Jackson',
         items: [
             {
@@ -6837,7 +6919,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-f-weather-institute': {
         metadata: [BattleMetadata.Choice],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-f',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'female',
         name: '1',
         teams: [
             {
@@ -6858,7 +6941,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-weather-institute-1': {
         metadata: [BattleMetadata.Choice],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -6887,7 +6971,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-weather-institute-2': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -6916,7 +7001,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-weather-institute-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -6986,7 +7072,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-f-weather-institute': {
         metadata: [BattleMetadata.Choice],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-f',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'female',
         name: '1',
         teams: [
             {
@@ -7007,7 +7094,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-weather-institute-1': {
         metadata: [BattleMetadata.Choice],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -7036,7 +7124,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-weather-institute-2': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -7065,7 +7154,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-weather-institute-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -7539,7 +7629,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-jennifer': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Jennifer',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -7565,7 +7656,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-f-jenna': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'pkmn-ranger-f',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'female',
         name: 'Jenna',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -7607,7 +7699,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pkmn-ranger-m-carlos': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'pkmn-ranger-m',
+        trainerClass: 'pkmn-ranger',
+        trainerGender: 'male',
         name: 'Carlos',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -7889,7 +7982,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pokefan-f-vanessa': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'pokefan-f',
+        trainerClass: 'pokefan',
+        trainerGender: 'female',
         name: 'Vanessa',
         teams: [
             {
@@ -8229,7 +8323,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-kayla': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Kayla',
         teams: [
             {
@@ -8250,7 +8345,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-william': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'William',
         teams: [
             {
@@ -8366,7 +8462,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-mt-pyre-summit-1': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -8403,7 +8500,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-mt-pyre-summit-2': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -8432,7 +8530,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-mt-pyre-summit-3': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -8461,7 +8560,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-mt-pyre-summit-1': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -8498,7 +8598,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-mt-pyre-summit-2': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -8527,7 +8628,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-mt-pyre-summit-3': {
         metadata: [BattleMetadata.Required],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -8556,7 +8658,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-magma-hideout-1': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -8585,7 +8688,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-f-magma-hideout-5': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-f',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'female',
         name: '5',
         teams: [
             {
@@ -8606,7 +8710,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-magma-hideout-2': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -8635,7 +8740,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-magma-hideout-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -8680,7 +8786,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-f-magma-hideout-4': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-f',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'female',
         name: '4',
         teams: [
             {
@@ -8717,7 +8824,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-magma-hideout-6': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '6',
         teams: [
             {
@@ -8780,7 +8888,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-aqua-hideout-1': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -8809,7 +8918,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-f-aqua-hideout-2': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-f',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'female',
         name: '2',
         teams: [
             {
@@ -8846,7 +8956,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-aqua-hideout-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -8891,7 +9002,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-aqua-hideout-4': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '4',
         teams: [
             {
@@ -8920,7 +9032,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-aqua-hideout-5': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '5',
         teams: [
             {
@@ -8941,7 +9054,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-f-aqua-hideout-6': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'team-aqua-grunt-f',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'female',
         name: '6',
         teams: [
             {
@@ -9004,7 +9118,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-grace': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Grace',
         teams: [
             {
@@ -9070,7 +9185,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-spencer': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Spencer',
         teams: [
             {
@@ -9107,7 +9223,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-jenny': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Jenny',
         teams: [
             {
@@ -9128,7 +9245,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-chad': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Chad',
         teams: [
             {
@@ -9157,7 +9275,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-roland': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Roland',
         teams: [
             {
@@ -9178,7 +9297,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-sharon': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Sharon',
         teams: [
             {
@@ -9244,7 +9364,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-tanya': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Tanya',
         teams: [
             {
@@ -9306,7 +9427,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-stan': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Stan',
         teams: [
             {
@@ -9327,7 +9449,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-cody': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Cody',
         teams: [
             {
@@ -9356,7 +9479,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-barry': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Barry',
         teams: [
             {
@@ -9377,7 +9501,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-dean': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Dean',
         teams: [
             {
@@ -9414,7 +9539,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-brenda': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Brenda',
         teams: [
             {
@@ -9435,7 +9561,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-nikki': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Nikki',
         teams: [
             {
@@ -9501,7 +9628,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-f-connor': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-f',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'female',
         name: 'Connor',
         teams: [
             {
@@ -9673,7 +9801,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-m-caleb': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-m',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'male',
         name: 'Caleb',
         teams: [
             {
@@ -9747,7 +9876,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-ruben': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Ruben',
         items: [{ count: 1, slug: 'hyper-potion' }],
         teams: [
@@ -9789,7 +9919,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-alexa': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Alexa',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -9868,7 +9999,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-m-isaiah': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-m',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'male',
         name: 'Isaiah',
         teams: [
             {
@@ -9889,7 +10021,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-f-katelyn': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-f',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'female',
         name: 'Katelyn',
         teams: [
             {
@@ -9910,7 +10043,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-f-allison': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-f',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'female',
         name: 'Allison',
         teams: [
             {
@@ -9955,7 +10089,8 @@ export const BATTLES: Record<string, BattleData> = {
     'triathlete-swimmer-m-chase': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'triathlete-swimmer-m',
+        trainerClass: 'triathlete-swimmer',
+        trainerGender: 'male',
         name: 'Chase',
         teams: [
             {
@@ -9984,7 +10119,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-reed': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Reed',
         teams: [
             {
@@ -10029,7 +10165,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-tisha': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Tisha',
         teams: [
             {
@@ -10066,7 +10203,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-katie': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Katie',
         teams: [
             {
@@ -10103,7 +10241,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-rodney': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Rodney',
         teams: [
             {
@@ -10132,7 +10271,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-kara': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Kara',
         teams: [
             {
@@ -10153,7 +10293,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-herman': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Herman',
         teams: [
             {
@@ -10182,7 +10323,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-susie': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Susie',
         teams: [
             {
@@ -10219,7 +10361,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-richard': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Richard',
         teams: [
             {
@@ -10269,7 +10412,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-dana': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Dana',
         teams: [
             {
@@ -10306,7 +10450,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-gilbert': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Gilbert',
         teams: [
             {
@@ -10425,7 +10570,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-franklin': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Franklin',
         teams: [
             {
@@ -10454,7 +10600,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-warren': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Warren',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -10525,7 +10672,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-debra': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Debra',
         teams: [
             {
@@ -10554,7 +10702,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-linda': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Linda',
         teams: [
             {
@@ -10583,7 +10732,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-m-jack': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-m',
+        trainerClass: 'swimmer',
+        trainerGender: 'male',
         name: 'Jack',
         teams: [
             {
@@ -10612,7 +10762,8 @@ export const BATTLES: Record<string, BattleData> = {
     'swimmer-f-laurel': {
         metadata: [BattleMetadata.Optional],
         split: 'Winona',
-        trainerClass: 'swimmer-f',
+        trainerClass: 'swimmer',
+        trainerGender: 'female',
         name: 'Laurel',
         teams: [
             {
@@ -10926,7 +11077,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-preston': {
         metadata: [BattleMetadata.Optional],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Preston',
         teams: [
             {
@@ -10947,7 +11099,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-maura': {
         metadata: [BattleMetadata.Optional],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Maura',
         teams: [
             {
@@ -10976,7 +11129,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-samantha': {
         metadata: [BattleMetadata.Required],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Samantha',
         teams: [
             {
@@ -10997,7 +11151,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-fritz': {
         metadata: [BattleMetadata.Optional],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Fritz',
         teams: [
             {
@@ -11034,7 +11189,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-m-virgil': {
         metadata: [BattleMetadata.Optional],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-m',
+        trainerClass: 'psychic',
+        trainerGender: 'male',
         name: 'Virgil',
         teams: [
             {
@@ -11063,7 +11219,8 @@ export const BATTLES: Record<string, BattleData> = {
     'psychic-f-hannah': {
         metadata: [BattleMetadata.Optional],
         split: 'Tate & Liza',
-        trainerClass: 'psychic-f',
+        trainerClass: 'psychic',
+        trainerGender: 'female',
         name: 'Hannah',
         teams: [
             {
@@ -11138,7 +11295,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-seafloor-cavern-1': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -11167,7 +11325,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-seafloor-cavern-2': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -11188,7 +11347,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-aqua-grunt-m-seafloor-cavern-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-aqua-grunt-m',
+        trainerClass: 'team-aqua-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -11300,7 +11460,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-seafloor-cavern-1': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '1',
         teams: [
             {
@@ -11329,7 +11490,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-seafloor-cavern-2': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '2',
         teams: [
             {
@@ -11350,7 +11512,8 @@ export const BATTLES: Record<string, BattleData> = {
     'team-magma-grunt-m-seafloor-cavern-3': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'team-magma-grunt-m',
+        trainerClass: 'team-magma-grunt',
+        trainerGender: 'male',
         name: '3',
         teams: [
             {
@@ -11649,7 +11812,8 @@ export const BATTLES: Record<string, BattleData> = {
     'pokefan-f-marissa': {
         metadata: [BattleMetadata.Optional],
         split: 'Wallace',
-        trainerClass: 'pokefan-f',
+        trainerClass: 'pokefan',
+        trainerGender: 'female',
         name: 'Marissa',
         teams: [
             {
@@ -11777,7 +11941,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-albert': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Albert',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11811,7 +11976,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-hope': {
         metadata: [BattleMetadata.Required],
         split: 'Steven',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Hope',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11837,7 +12003,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-shannon': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Shannon',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11863,7 +12030,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-samuel': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Samuel',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11905,7 +12073,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-julie': {
         metadata: [BattleMetadata.Required],
         split: 'Steven',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Julie',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11939,7 +12108,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-owen': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Owen',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -11981,7 +12151,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-caroline': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Caroline',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -12015,7 +12186,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-vito': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Vito',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -12065,7 +12237,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-f-michelle': {
         metadata: [BattleMetadata.Optional],
         split: 'Steven',
-        trainerClass: 'cooltrainer-f',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'female',
         name: 'Michelle',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [
@@ -12107,7 +12280,8 @@ export const BATTLES: Record<string, BattleData> = {
     'cooltrainer-m-edgar': {
         metadata: [BattleMetadata.Required],
         split: 'Steven',
-        trainerClass: 'cooltrainer-m',
+        trainerClass: 'ace-trainer',
+        trainerGender: 'male',
         name: 'Edgar',
         items: [{ count: 1, slug: 'full-restore' }],
         teams: [

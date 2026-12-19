@@ -1,561 +1,2424 @@
+import { GameVersionGroup } from '@/lib/static/enums';
 import { TrainerClass } from '@/lib/static/types';
 
-// Every trainer class in the game, keyed by slug. Classes fielded by a
-// single named individual (Leader, Commander, Galactic Boss, PKMN Trainer)
-// get one entry per person instead of a shared entry, since their sprite
-// comes from the person, not the class — displayName stays the generic
-// class label (the person's own name lives in Battle.name).
+// Every trainer class, keyed by slug, then by each game that has it. A game's
+// entry defines the label that game shows and full paths to its own sprites.
+// A class drawn differently by gender has `male` and `female` sprites,
+// picked by the trainer's `trainerGender`; every other class has a single
+// `default` sprite. Classes fielded by a single named individual (Leader,
+// Commander, Galactic Boss, PKMN Trainer) get one entry per person, since
+// their sprite comes from the person, not the class — displayName stays the
+// generic class label (the person's own name lives in Battle.name).
+//
+// Sprites live at public/trainers/<folder>/<role>[-<gender>].<games>.png.
+// <folder> is the class slug, or just the person's name for a class fielded
+// by one named person (aaron, not elite-four-aaron; two classes for the
+// same person share one folder). <role> is front, back or overworld.
+// <games> is the codes of every base game using that exact art, in release
+// order: rs (Ruby/Sapphire), e (Emerald), dp (Diamond/Pearl), pt
+// (Platinum), hgss (HeartGold/SoulSilver). A file shared by Diamond/Pearl
+// and Platinum is `dppt`. ROM hacks have no code and never add files:
+// their entries point at the base game's file.
 export const TRAINER_CLASSES: Record<string, TrainerClass> = {
-    'ace-trainer-f': {
-        displayName: 'Ace Trainer',
-        spriteSlug: 'ace-trainer-f',
+    'ace-trainer': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Cooltrainer',
+            sprites: {
+                male: { front: '/trainers/ace-trainer/front-male.rse.png' },
+                female: { front: '/trainers/ace-trainer/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Cooltrainer',
+            sprites: {
+                male: { front: '/trainers/ace-trainer/front-male.rse.png' },
+                female: { front: '/trainers/ace-trainer/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: { front: '/trainers/ace-trainer/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/ace-trainer/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: { front: '/trainers/ace-trainer/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/ace-trainer/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: { front: '/trainers/ace-trainer/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/ace-trainer/front-female.dppt.png',
+                },
+            },
+        },
     },
-    'ace-trainer-m': {
-        displayName: 'Ace Trainer',
-        spriteSlug: 'ace-trainer-m',
-    },
-    'ace-trainer-snow-f': {
-        displayName: 'Ace Trainer',
-        spriteSlug: 'ace-trainer-snow-f',
-    },
-    'ace-trainer-snow-m': {
-        displayName: 'Ace Trainer',
-        spriteSlug: 'ace-trainer-snow-m',
+    'ace-trainer-snow': {
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: {
+                    front: '/trainers/ace-trainer-snow/front-male.dppt.png',
+                },
+                female: {
+                    front: '/trainers/ace-trainer-snow/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: {
+                    front: '/trainers/ace-trainer-snow/front-male.dppt.png',
+                },
+                female: {
+                    front: '/trainers/ace-trainer-snow/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Ace Trainer',
+            sprites: {
+                male: {
+                    front: '/trainers/ace-trainer-snow/front-male.dppt.png',
+                },
+                female: {
+                    front: '/trainers/ace-trainer-snow/front-female.dppt.png',
+                },
+            },
+        },
     },
     'aqua-admin-matt': {
-        displayName: 'Aqua Admin',
-        spriteSlug: 'matt',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Aqua Admin',
+            sprites: { default: { front: '/trainers/matt/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Aqua Admin',
+            sprites: { default: { front: '/trainers/matt/front.rse.png' } },
+        },
     },
     'aqua-admin-shelly': {
-        displayName: 'Aqua Admin',
-        spriteSlug: 'shelly',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Aqua Admin',
+            sprites: { default: { front: '/trainers/shelly/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Aqua Admin',
+            sprites: { default: { front: '/trainers/shelly/front.rse.png' } },
+        },
     },
     'aqua-leader-archie': {
-        displayName: 'Aqua Leader',
-        spriteSlug: 'archie',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Aqua Leader',
+            sprites: { default: { front: '/trainers/archie/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Aqua Leader',
+            sprites: { default: { front: '/trainers/archie/front.rse.png' } },
+        },
     },
     'arcade-star-dahlia': {
-        displayName: 'Arcade Star',
-        spriteSlug: 'dahlia',
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Arcade Star',
+            sprites: { default: { front: '/trainers/dahlia/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Arcade Star',
+            sprites: { default: { front: '/trainers/dahlia/front.pt.png' } },
+        },
     },
     'aroma-lady': {
-        displayName: 'Aroma Lady',
-        spriteSlug: 'aroma-lady',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Aroma Lady',
+            sprites: {
+                default: { front: '/trainers/aroma-lady/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Aroma Lady',
+            sprites: {
+                default: { front: '/trainers/aroma-lady/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Aroma Lady',
+            sprites: {
+                default: { front: '/trainers/aroma-lady/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Aroma Lady',
+            sprites: {
+                default: { front: '/trainers/aroma-lady/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Aroma Lady',
+            sprites: {
+                default: { front: '/trainers/aroma-lady/front.dppt.png' },
+            },
+        },
     },
     artist: {
-        displayName: 'Artist',
-        spriteSlug: 'artist',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Artist',
+            sprites: { default: { front: '/trainers/artist/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Artist',
+            sprites: { default: { front: '/trainers/artist/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Artist',
+            sprites: { default: { front: '/trainers/artist/front.dppt.png' } },
+        },
     },
     'battle-girl': {
-        displayName: 'Battle Girl',
-        spriteSlug: 'battle-girl',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Battle Girl',
+            sprites: {
+                default: { front: '/trainers/battle-girl/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Battle Girl',
+            sprites: {
+                default: { front: '/trainers/battle-girl/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Battle Girl',
+            sprites: {
+                default: { front: '/trainers/battle-girl/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Battle Girl',
+            sprites: {
+                default: { front: '/trainers/battle-girl/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Battle Girl',
+            sprites: {
+                default: { front: '/trainers/battle-girl/front.dppt.png' },
+            },
+        },
     },
     beauty: {
-        displayName: 'Beauty',
-        spriteSlug: 'beauty',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Beauty',
+            sprites: { default: { front: '/trainers/beauty/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Beauty',
+            sprites: { default: { front: '/trainers/beauty/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Beauty',
+            sprites: { default: { front: '/trainers/beauty/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Beauty',
+            sprites: { default: { front: '/trainers/beauty/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Beauty',
+            sprites: { default: { front: '/trainers/beauty/front.dppt.png' } },
+        },
     },
     'belle-and-pa': {
-        displayName: 'Belle & Pa',
-        spriteSlug: 'belle-and-pa',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Belle & Pa',
+            sprites: {
+                default: { front: '/trainers/belle-and-pa/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Belle & Pa',
+            sprites: {
+                default: { front: '/trainers/belle-and-pa/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Belle & Pa',
+            sprites: {
+                default: { front: '/trainers/belle-and-pa/front.dppt.png' },
+            },
+        },
     },
     'bird-keeper': {
-        displayName: 'Bird Keeper',
-        spriteSlug: 'bird-keeper',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Bird Keeper',
+            sprites: {
+                default: { front: '/trainers/bird-keeper/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Bird Keeper',
+            sprites: {
+                default: { front: '/trainers/bird-keeper/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Bird Keeper',
+            sprites: {
+                default: { front: '/trainers/bird-keeper/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Bird Keeper',
+            sprites: {
+                default: { front: '/trainers/bird-keeper/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Bird Keeper',
+            sprites: {
+                default: { front: '/trainers/bird-keeper/front.dppt.png' },
+            },
+        },
     },
     'black-belt': {
-        displayName: 'Black Belt',
-        spriteSlug: 'black-belt',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Black Belt',
+            sprites: {
+                default: { front: '/trainers/black-belt/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Black Belt',
+            sprites: {
+                default: { front: '/trainers/black-belt/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Black Belt',
+            sprites: {
+                default: { front: '/trainers/black-belt/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Black Belt',
+            sprites: {
+                default: { front: '/trainers/black-belt/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Black Belt',
+            sprites: {
+                default: { front: '/trainers/black-belt/front.dppt.png' },
+            },
+        },
     },
     'bug-catcher': {
-        displayName: 'Bug Catcher',
-        spriteSlug: 'bug-catcher',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Bug Catcher',
+            sprites: {
+                default: { front: '/trainers/bug-catcher/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Bug Catcher',
+            sprites: {
+                default: { front: '/trainers/bug-catcher/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Bug Catcher',
+            sprites: {
+                default: { front: '/trainers/bug-catcher/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Bug Catcher',
+            sprites: {
+                default: { front: '/trainers/bug-catcher/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Bug Catcher',
+            sprites: {
+                default: { front: '/trainers/bug-catcher/front.dppt.png' },
+            },
+        },
     },
     'bug-maniac': {
-        displayName: 'Bug Maniac',
-        spriteSlug: 'bug-maniac',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Bug Maniac',
+            sprites: {
+                default: { front: '/trainers/bug-maniac/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Bug Maniac',
+            sprites: {
+                default: { front: '/trainers/bug-maniac/front.rse.png' },
+            },
+        },
     },
     cameraman: {
-        displayName: 'Cameraman',
-        spriteSlug: 'cameraman',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Cameraman',
+            sprites: {
+                default: { front: '/trainers/cameraman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Cameraman',
+            sprites: {
+                default: { front: '/trainers/cameraman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Cameraman',
+            sprites: {
+                default: { front: '/trainers/cameraman/front.dppt.png' },
+            },
+        },
     },
     camper: {
-        displayName: 'Camper',
-        spriteSlug: 'camper',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Camper',
+            sprites: { default: { front: '/trainers/camper/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Camper',
+            sprites: { default: { front: '/trainers/camper/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Camper',
+            sprites: { default: { front: '/trainers/camper/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Camper',
+            sprites: { default: { front: '/trainers/camper/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Camper',
+            sprites: { default: { front: '/trainers/camper/front.dppt.png' } },
+        },
     },
     'castle-valet-darach': {
-        displayName: 'Castle Valet',
-        spriteSlug: 'darach',
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Castle Valet',
+            sprites: { default: { front: '/trainers/darach/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Castle Valet',
+            sprites: { default: { front: '/trainers/darach/front.pt.png' } },
+        },
     },
     'champion-cynthia': {
-        displayName: 'Champion',
-        spriteSlug: 'cynthia',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/cynthia/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/cynthia/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/cynthia/front.pt.png' } },
+        },
     },
     'champion-steven': {
-        displayName: 'Champion',
-        spriteSlug: 'steven',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+        },
     },
     'champion-wallace': {
-        displayName: 'Champion',
-        spriteSlug: 'wallace',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/wallace/front.rs.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Champion',
+            sprites: { default: { front: '/trainers/wallace/front.e.png' } },
+        },
     },
     collector: {
-        displayName: 'Collector',
-        spriteSlug: 'collector',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Collector',
+            sprites: {
+                default: { front: '/trainers/collector/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Collector',
+            sprites: {
+                default: { front: '/trainers/collector/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Collector',
+            sprites: {
+                default: { front: '/trainers/collector/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Collector',
+            sprites: {
+                default: { front: '/trainers/collector/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Collector',
+            sprites: {
+                default: { front: '/trainers/collector/front.dppt.png' },
+            },
+        },
     },
     'commander-jupiter': {
-        displayName: 'Commander',
-        spriteSlug: 'jupiter',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/jupiter/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/jupiter/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/jupiter/front.dppt.png' } },
+        },
     },
     'commander-mars': {
-        displayName: 'Commander',
-        spriteSlug: 'mars',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/mars/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/mars/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/mars/front.dppt.png' } },
+        },
     },
     'commander-saturn': {
-        displayName: 'Commander',
-        spriteSlug: 'saturn',
-    },
-    'cooltrainer-f': {
-        displayName: 'Cooltrainer',
-        spriteSlug: 'cooltrainer-f',
-    },
-    'cooltrainer-m': {
-        displayName: 'Cooltrainer',
-        spriteSlug: 'cooltrainer-m',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/saturn/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/saturn/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Commander',
+            sprites: { default: { front: '/trainers/saturn/front.dppt.png' } },
+        },
     },
     cowgirl: {
-        displayName: 'Cowgirl',
-        spriteSlug: 'cowgirl',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Cowgirl',
+            sprites: { default: { front: '/trainers/cowgirl/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Cowgirl',
+            sprites: { default: { front: '/trainers/cowgirl/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Cowgirl',
+            sprites: { default: { front: '/trainers/cowgirl/front.dppt.png' } },
+        },
     },
-    'cyclist-f': {
-        displayName: 'Cyclist',
-        spriteSlug: 'cyclist-f',
-    },
-    'cyclist-m': {
-        displayName: 'Cyclist',
-        spriteSlug: 'cyclist-m',
+    cyclist: {
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Cyclist',
+            sprites: {
+                male: { front: '/trainers/cyclist/front-male.dppt.png' },
+                female: { front: '/trainers/cyclist/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Cyclist',
+            sprites: {
+                male: { front: '/trainers/cyclist/front-male.dppt.png' },
+                female: { front: '/trainers/cyclist/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Cyclist',
+            sprites: {
+                male: { front: '/trainers/cyclist/front-male.dppt.png' },
+                female: { front: '/trainers/cyclist/front-female.dppt.png' },
+            },
+        },
     },
     'double-team': {
-        displayName: 'Double Team',
-        spriteSlug: 'double-team',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Double Team',
+            sprites: {
+                default: { front: '/trainers/double-team/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Double Team',
+            sprites: {
+                default: { front: '/trainers/double-team/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Double Team',
+            sprites: {
+                default: { front: '/trainers/double-team/front.dppt.png' },
+            },
+        },
     },
     'dragon-tamer': {
-        displayName: 'Dragon Tamer',
-        spriteSlug: 'dragon-tamer',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Dragon Tamer',
+            sprites: {
+                default: { front: '/trainers/dragon-tamer/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Dragon Tamer',
+            sprites: {
+                default: { front: '/trainers/dragon-tamer/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Dragon Tamer',
+            sprites: {
+                default: { front: '/trainers/dragon-tamer/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Dragon Tamer',
+            sprites: {
+                default: { front: '/trainers/dragon-tamer/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Dragon Tamer',
+            sprites: {
+                default: { front: '/trainers/dragon-tamer/front.dppt.png' },
+            },
+        },
     },
     'elite-four-aaron': {
-        displayName: 'Elite Four',
-        spriteSlug: 'aaron',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/aaron/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/aaron/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/aaron/front.pt.png' } },
+        },
     },
     'elite-four-bertha': {
-        displayName: 'Elite Four',
-        spriteSlug: 'bertha',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/bertha/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/bertha/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/bertha/front.pt.png' } },
+        },
     },
     'elite-four-drake': {
-        displayName: 'Elite Four',
-        spriteSlug: 'drake',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/drake/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/drake/front.rse.png' } },
+        },
     },
     'elite-four-flint': {
-        displayName: 'Elite Four',
-        spriteSlug: 'flint',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/flint/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/flint/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/flint/front.pt.png' } },
+        },
     },
     'elite-four-glacia': {
-        displayName: 'Elite Four',
-        spriteSlug: 'glacia',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/glacia/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/glacia/front.rse.png' } },
+        },
     },
     'elite-four-lucian': {
-        displayName: 'Elite Four',
-        spriteSlug: 'lucian',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/lucian/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/lucian/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/lucian/front.pt.png' } },
+        },
     },
     'elite-four-phoebe': {
-        displayName: 'Elite Four',
-        spriteSlug: 'phoebe',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/phoebe/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/phoebe/front.rse.png' } },
+        },
     },
     'elite-four-sidney': {
-        displayName: 'Elite Four',
-        spriteSlug: 'sidney',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/sidney/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Elite Four',
+            sprites: { default: { front: '/trainers/sidney/front.rse.png' } },
+        },
     },
-    'expert-f': {
-        displayName: 'Expert',
-        spriteSlug: 'expert-f',
-    },
-    'expert-m': {
-        displayName: 'Expert',
-        spriteSlug: 'expert-m',
+    expert: {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Expert',
+            sprites: {
+                male: { front: '/trainers/expert/front-male.rse.png' },
+                female: { front: '/trainers/expert/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Expert',
+            sprites: {
+                male: { front: '/trainers/expert/front-male.rse.png' },
+                female: { front: '/trainers/expert/front-female.rse.png' },
+            },
+        },
     },
     fisherman: {
-        displayName: 'Fisherman',
-        spriteSlug: 'fisherman',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Fisherman',
+            sprites: {
+                default: { front: '/trainers/fisherman/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Fisherman',
+            sprites: {
+                default: { front: '/trainers/fisherman/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Fisherman',
+            sprites: {
+                default: { front: '/trainers/fisherman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Fisherman',
+            sprites: {
+                default: { front: '/trainers/fisherman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Fisherman',
+            sprites: {
+                default: { front: '/trainers/fisherman/front.dppt.png' },
+            },
+        },
     },
     'galactic-boss-cyrus': {
-        displayName: 'Galactic Boss',
-        spriteSlug: 'cyrus',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Galactic Boss',
+            sprites: { default: { front: '/trainers/cyrus/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Galactic Boss',
+            sprites: { default: { front: '/trainers/cyrus/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Galactic Boss',
+            sprites: { default: { front: '/trainers/cyrus/front.pt.png' } },
+        },
     },
-    'galactic-grunt-f': {
-        displayName: 'Galactic Grunt',
-        spriteSlug: 'galactic-grunt-f',
-    },
-    'galactic-grunt-m': {
-        displayName: 'Galactic Grunt',
-        spriteSlug: 'galactic-grunt-m',
+    'galactic-grunt': {
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Galactic Grunt',
+            sprites: {
+                male: { front: '/trainers/galactic-grunt/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/galactic-grunt/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Galactic Grunt',
+            sprites: {
+                male: { front: '/trainers/galactic-grunt/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/galactic-grunt/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Galactic Grunt',
+            sprites: {
+                male: { front: '/trainers/galactic-grunt/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/galactic-grunt/front-female.dppt.png',
+                },
+            },
+        },
     },
     gentleman: {
-        displayName: 'Gentleman',
-        spriteSlug: 'gentleman',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Gentleman',
+            sprites: {
+                default: { front: '/trainers/gentleman/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Gentleman',
+            sprites: {
+                default: { front: '/trainers/gentleman/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Gentleman',
+            sprites: {
+                default: { front: '/trainers/gentleman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Gentleman',
+            sprites: {
+                default: { front: '/trainers/gentleman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Gentleman',
+            sprites: {
+                default: { front: '/trainers/gentleman/front.dppt.png' },
+            },
+        },
     },
     guitarist: {
-        displayName: 'Guitarist',
-        spriteSlug: 'guitarist',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Guitarist',
+            sprites: {
+                default: { front: '/trainers/guitarist/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Guitarist',
+            sprites: {
+                default: { front: '/trainers/guitarist/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Guitarist',
+            sprites: {
+                default: { front: '/trainers/guitarist/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Guitarist',
+            sprites: {
+                default: { front: '/trainers/guitarist/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Guitarist',
+            sprites: {
+                default: { front: '/trainers/guitarist/front.dppt.png' },
+            },
+        },
     },
     'hex-maniac': {
-        displayName: 'Hex Maniac',
-        spriteSlug: 'hex-maniac',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Hex Maniac',
+            sprites: {
+                default: { front: '/trainers/hex-maniac/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Hex Maniac',
+            sprites: {
+                default: { front: '/trainers/hex-maniac/front.rse.png' },
+            },
+        },
     },
     hiker: {
-        displayName: 'Hiker',
-        spriteSlug: 'hiker',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Hiker',
+            sprites: { default: { front: '/trainers/hiker/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Hiker',
+            sprites: { default: { front: '/trainers/hiker/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Hiker',
+            sprites: { default: { front: '/trainers/hiker/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Hiker',
+            sprites: { default: { front: '/trainers/hiker/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Hiker',
+            sprites: { default: { front: '/trainers/hiker/front.dppt.png' } },
+        },
     },
     interviewers: {
-        displayName: 'Interviewer',
-        spriteSlug: 'interviewers',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Interviewer',
+            sprites: {
+                default: { front: '/trainers/interviewers/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Interviewer',
+            sprites: {
+                default: { front: '/trainers/interviewers/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Interviewer',
+            sprites: {
+                default: { front: '/trainers/interviewers/front.pt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Interviewer',
+            sprites: {
+                default: { front: '/trainers/interviewers/front.pt.png' },
+            },
+        },
     },
     jogger: {
-        displayName: 'Jogger',
-        spriteSlug: 'jogger',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Jogger',
+            sprites: { default: { front: '/trainers/jogger/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Jogger',
+            sprites: { default: { front: '/trainers/jogger/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Jogger',
+            sprites: { default: { front: '/trainers/jogger/front.dppt.png' } },
+        },
     },
     kindler: {
-        displayName: 'Kindler',
-        spriteSlug: 'kindler',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Kindler',
+            sprites: { default: { front: '/trainers/kindler/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Kindler',
+            sprites: { default: { front: '/trainers/kindler/front.rse.png' } },
+        },
     },
     lady: {
-        displayName: 'Lady',
-        spriteSlug: 'lady',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Lady',
+            sprites: { default: { front: '/trainers/lady/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Lady',
+            sprites: { default: { front: '/trainers/lady/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Lady',
+            sprites: { default: { front: '/trainers/lady/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Lady',
+            sprites: { default: { front: '/trainers/lady/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Lady',
+            sprites: { default: { front: '/trainers/lady/front.dppt.png' } },
+        },
     },
     lass: {
-        displayName: 'Lass',
-        spriteSlug: 'lass',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Lass',
+            sprites: { default: { front: '/trainers/lass/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Lass',
+            sprites: { default: { front: '/trainers/lass/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Lass',
+            sprites: { default: { front: '/trainers/lass/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Lass',
+            sprites: { default: { front: '/trainers/lass/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Lass',
+            sprites: { default: { front: '/trainers/lass/front.dppt.png' } },
+        },
     },
     'leader-brawly': {
-        displayName: 'Leader',
-        spriteSlug: 'brawly',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/brawly/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/brawly/front.rse.png' } },
+        },
     },
     'leader-byron': {
-        displayName: 'Leader',
-        spriteSlug: 'byron',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/byron/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/byron/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/byron/front.pt.png' } },
+        },
     },
     'leader-candice': {
-        displayName: 'Leader',
-        spriteSlug: 'candice',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/candice/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/candice/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/candice/front.pt.png' } },
+        },
     },
     'leader-fantina': {
-        displayName: 'Leader',
-        spriteSlug: 'fantina',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/fantina/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/fantina/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/fantina/front.pt.png' } },
+        },
     },
     'leader-flannery': {
-        displayName: 'Leader',
-        spriteSlug: 'flannery',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/flannery/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/flannery/front.rse.png' } },
+        },
     },
     'leader-gardenia': {
-        displayName: 'Leader',
-        spriteSlug: 'gardenia',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/gardenia/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/gardenia/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/gardenia/front.pt.png' } },
+        },
     },
     'leader-juan': {
-        displayName: 'Leader',
-        spriteSlug: 'juan',
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/juan/front.e.png' } },
+        },
     },
     'leader-maylene': {
-        displayName: 'Leader',
-        spriteSlug: 'maylene',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/maylene/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/maylene/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/maylene/front.pt.png' } },
+        },
     },
     'leader-norman': {
-        displayName: 'Leader',
-        spriteSlug: 'norman',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/norman/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/norman/front.rse.png' } },
+        },
     },
     'leader-roark': {
-        displayName: 'Leader',
-        spriteSlug: 'roark',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/roark/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/roark/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/roark/front.pt.png' } },
+        },
     },
     'leader-roxanne': {
-        displayName: 'Leader',
-        spriteSlug: 'roxanne',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/roxanne/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/roxanne/front.rse.png' } },
+        },
     },
     'leader-tate-and-liza': {
-        displayName: 'Leader',
-        spriteSlug: 'tate-and-liza',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: {
+                default: { front: '/trainers/tate-and-liza/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: {
+                default: { front: '/trainers/tate-and-liza/front.rse.png' },
+            },
+        },
     },
     'leader-volkner': {
-        displayName: 'Leader',
-        spriteSlug: 'volkner',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/volkner/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/volkner/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/volkner/front.pt.png' } },
+        },
     },
     'leader-wake': {
-        displayName: 'Leader',
-        spriteSlug: 'wake',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wake/front.dp.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wake/front.pt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wake/front.pt.png' } },
+        },
     },
     'leader-wallace': {
-        displayName: 'Leader',
-        spriteSlug: 'wallace',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wallace/front.rs.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wallace/front.e.png' } },
+        },
     },
     'leader-wattson': {
-        displayName: 'Leader',
-        spriteSlug: 'wattson',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wattson/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/wattson/front.rse.png' } },
+        },
     },
     'leader-winona': {
-        displayName: 'Leader',
-        spriteSlug: 'winona',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/winona/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Leader',
+            sprites: { default: { front: '/trainers/winona/front.rse.png' } },
+        },
     },
     'magma-admin-courtney': {
-        displayName: 'Magma Admin',
-        spriteSlug: 'courtney',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Magma Admin',
+            sprites: { default: { front: '/trainers/courtney/front.rs.png' } },
+        },
     },
     'magma-admin-tabitha': {
-        displayName: 'Magma Admin',
-        spriteSlug: 'tabitha',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Magma Admin',
+            sprites: { default: { front: '/trainers/tabitha/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Magma Admin',
+            sprites: { default: { front: '/trainers/tabitha/front.rse.png' } },
+        },
     },
     'magma-leader-maxie': {
-        displayName: 'Magma Leader',
-        spriteSlug: 'maxie',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Magma Leader',
+            sprites: { default: { front: '/trainers/maxie/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Magma Leader',
+            sprites: { default: { front: '/trainers/maxie/front.rse.png' } },
+        },
     },
     'ninja-boy': {
-        displayName: 'Ninja Boy',
-        spriteSlug: 'ninja-boy',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Ninja Boy',
+            sprites: {
+                default: { front: '/trainers/ninja-boy/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Ninja Boy',
+            sprites: {
+                default: { front: '/trainers/ninja-boy/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Ninja Boy',
+            sprites: {
+                default: { front: '/trainers/ninja-boy/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Ninja Boy',
+            sprites: {
+                default: { front: '/trainers/ninja-boy/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Ninja Boy',
+            sprites: {
+                default: { front: '/trainers/ninja-boy/front.dppt.png' },
+            },
+        },
     },
     'old-couple': {
-        displayName: 'Old Couple',
-        spriteSlug: 'old-couple',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Old Couple',
+            sprites: {
+                default: { front: '/trainers/old-couple/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Old Couple',
+            sprites: {
+                default: { front: '/trainers/old-couple/front.rse.png' },
+            },
+        },
     },
     'parasol-lady': {
-        displayName: 'Parasol Lady',
-        spriteSlug: 'parasol-lady',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Parasol Lady',
+            sprites: {
+                default: { front: '/trainers/parasol-lady/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Parasol Lady',
+            sprites: {
+                default: { front: '/trainers/parasol-lady/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Parasol Lady',
+            sprites: {
+                default: { front: '/trainers/parasol-lady/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Parasol Lady',
+            sprites: {
+                default: { front: '/trainers/parasol-lady/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Parasol Lady',
+            sprites: {
+                default: { front: '/trainers/parasol-lady/front.dppt.png' },
+            },
+        },
     },
     pi: {
-        displayName: 'PI',
-        spriteSlug: 'pi',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PI',
+            sprites: { default: { front: '/trainers/pi/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PI',
+            sprites: { default: { front: '/trainers/pi/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PI',
+            sprites: { default: { front: '/trainers/pi/front.dppt.png' } },
+        },
     },
     picnicker: {
-        displayName: 'Picnicker',
-        spriteSlug: 'picnicker',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Picnicker',
+            sprites: {
+                default: { front: '/trainers/picnicker/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Picnicker',
+            sprites: {
+                default: { front: '/trainers/picnicker/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Picnicker',
+            sprites: {
+                default: { front: '/trainers/picnicker/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Picnicker',
+            sprites: {
+                default: { front: '/trainers/picnicker/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Picnicker',
+            sprites: {
+                default: { front: '/trainers/picnicker/front.dppt.png' },
+            },
+        },
     },
-    'pkmn-breeder-f': {
-        displayName: 'PKMN Breeder',
-        spriteSlug: 'pkmn-breeder-f',
+    'pkmn-breeder': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Breeder',
+            sprites: {
+                male: { front: '/trainers/pkmn-breeder/front-male.rse.png' },
+                female: {
+                    front: '/trainers/pkmn-breeder/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Breeder',
+            sprites: {
+                male: { front: '/trainers/pkmn-breeder/front-male.rse.png' },
+                female: {
+                    front: '/trainers/pkmn-breeder/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Breeder',
+            sprites: {
+                male: { front: '/trainers/pkmn-breeder/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-breeder/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Breeder',
+            sprites: {
+                male: { front: '/trainers/pkmn-breeder/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-breeder/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Breeder',
+            sprites: {
+                male: { front: '/trainers/pkmn-breeder/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-breeder/front-female.dppt.png',
+                },
+            },
+        },
     },
-    'pkmn-breeder-m': {
-        displayName: 'PKMN Breeder',
-        spriteSlug: 'pkmn-breeder-m',
-    },
-    'pkmn-ranger-f': {
-        displayName: 'PKMN Ranger',
-        spriteSlug: 'pkmn-ranger-f',
-    },
-    'pkmn-ranger-m': {
-        displayName: 'PKMN Ranger',
-        spriteSlug: 'pkmn-ranger-m',
+    'pkmn-ranger': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Ranger',
+            sprites: {
+                male: { front: '/trainers/pkmn-ranger/front-male.rse.png' },
+                female: { front: '/trainers/pkmn-ranger/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Ranger',
+            sprites: {
+                male: { front: '/trainers/pkmn-ranger/front-male.rse.png' },
+                female: { front: '/trainers/pkmn-ranger/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Ranger',
+            sprites: {
+                male: { front: '/trainers/pkmn-ranger/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-ranger/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Ranger',
+            sprites: {
+                male: { front: '/trainers/pkmn-ranger/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-ranger/front-female.dppt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Ranger',
+            sprites: {
+                male: { front: '/trainers/pkmn-ranger/front-male.dppt.png' },
+                female: {
+                    front: '/trainers/pkmn-ranger/front-female.dppt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-barry': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'barry',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/barry/back.dp.png',
+                    front: '/trainers/barry/front.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/barry/back.pt.png',
+                    front: '/trainers/barry/front.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/barry/back.pt.png',
+                    front: '/trainers/barry/front.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-brendan': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'brendan',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/brendan/front.rs.png',
+                    overworld: '/trainers/brendan/overworld.rs.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/brendan/front.e.png',
+                    overworld: '/trainers/brendan/overworld.e.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-cheryl': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'cheryl',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/cheryl/back.dppt.png',
+                    front: '/trainers/cheryl/front.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/cheryl/back.dppt.png',
+                    front: '/trainers/cheryl/front.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/cheryl/back.dppt.png',
+                    front: '/trainers/cheryl/front.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-dawn': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'dawn',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/dawn/back.dp.png',
+                    front: '/trainers/dawn/front.dp.png',
+                    overworld: '/trainers/dawn/overworld.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/dawn/back.pt.png',
+                    front: '/trainers/dawn/front.pt.png',
+                    overworld: '/trainers/dawn/overworld.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/dawn/back.pt.png',
+                    front: '/trainers/dawn/front.pt.png',
+                    overworld: '/trainers/dawn/overworld.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-lucas': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'lucas',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/lucas/back.dp.png',
+                    front: '/trainers/lucas/front.dp.png',
+                    overworld: '/trainers/lucas/overworld.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/lucas/back.pt.png',
+                    front: '/trainers/lucas/front.pt.png',
+                    overworld: '/trainers/lucas/overworld.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/lucas/back.pt.png',
+                    front: '/trainers/lucas/front.pt.png',
+                    overworld: '/trainers/lucas/overworld.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-marley': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'marley',
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/marley/back.pt.png',
+                    front: '/trainers/marley/front.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/marley/back.pt.png',
+                    front: '/trainers/marley/front.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-may': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'may',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/may/front.rs.png',
+                    overworld: '/trainers/may/overworld.rs.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/may/front.e.png',
+                    overworld: '/trainers/may/overworld.e.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-mira': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'mira',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/mira/back.dppt.png',
+                    front: '/trainers/mira/front.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/mira/back.dppt.png',
+                    front: '/trainers/mira/front.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/mira/back.dppt.png',
+                    front: '/trainers/mira/front.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-riley': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'riley',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/riley/back.dppt.png',
+                    front: '/trainers/riley/front.dp.png',
+                },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/riley/back.dppt.png',
+                    front: '/trainers/riley/front.pt.png',
+                },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/riley/back.dppt.png',
+                    front: '/trainers/riley/front.pt.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-steven': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'steven',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Trainer',
+            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    back: '/trainers/steven/back.e.png',
+                    front: '/trainers/steven/front.rse.png',
+                },
+            },
+        },
     },
     'pkmn-trainer-wally': {
-        displayName: 'PKMN Trainer',
-        spriteSlug: 'wally',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'PKMN Trainer',
+            sprites: { default: { front: '/trainers/wally/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'PKMN Trainer',
+            sprites: { default: { front: '/trainers/wally/front.rse.png' } },
+        },
     },
     'poke-kid': {
-        displayName: 'Poké Kid',
-        spriteSlug: 'poke-kid',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Poké Kid',
+            sprites: {
+                default: { front: '/trainers/poke-kid/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Poké Kid',
+            sprites: {
+                default: { front: '/trainers/poke-kid/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Poké Kid',
+            sprites: {
+                default: { front: '/trainers/poke-kid/front.dppt.png' },
+            },
+        },
     },
     'poke-maniac': {
-        displayName: 'Poké Maniac',
-        spriteSlug: 'pokemaniac',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Poké Maniac',
+            sprites: {
+                default: { front: '/trainers/poke-maniac/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Poké Maniac',
+            sprites: {
+                default: { front: '/trainers/poke-maniac/front.rse.png' },
+            },
+        },
     },
-    'pokefan-f': {
-        displayName: 'Pokéfan',
-        spriteSlug: 'pokefan-f',
-    },
-    'pokefan-m': {
-        displayName: 'Pokéfan',
-        spriteSlug: 'pokefan-m',
+    pokefan: {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Pokéfan',
+            sprites: {
+                male: { front: '/trainers/pokefan/front-male.rse.png' },
+                female: { front: '/trainers/pokefan/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Pokéfan',
+            sprites: {
+                male: { front: '/trainers/pokefan/front-male.rse.png' },
+                female: { front: '/trainers/pokefan/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Pokéfan',
+            sprites: {
+                male: { front: '/trainers/pokefan/front-male.dppt.png' },
+                female: { front: '/trainers/pokefan/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Pokéfan',
+            sprites: {
+                male: { front: '/trainers/pokefan/front-male.dppt.png' },
+                female: { front: '/trainers/pokefan/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Pokéfan',
+            sprites: {
+                male: { front: '/trainers/pokefan/front-male.dppt.png' },
+                female: { front: '/trainers/pokefan/front-female.dppt.png' },
+            },
+        },
     },
     policeman: {
-        displayName: 'Policeman',
-        spriteSlug: 'policeman',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Policeman',
+            sprites: {
+                default: { front: '/trainers/policeman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Policeman',
+            sprites: {
+                default: { front: '/trainers/policeman/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Policeman',
+            sprites: {
+                default: { front: '/trainers/policeman/front.dppt.png' },
+            },
+        },
     },
-    'psychic-f': {
-        displayName: 'Psychic',
-        spriteSlug: 'psychic-f',
-    },
-    'psychic-m': {
-        displayName: 'Psychic',
-        spriteSlug: 'psychic-m',
+    psychic: {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Psychic',
+            sprites: {
+                male: { front: '/trainers/psychic/front-male.rse.png' },
+                female: { front: '/trainers/psychic/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Psychic',
+            sprites: {
+                male: { front: '/trainers/psychic/front-male.rse.png' },
+                female: { front: '/trainers/psychic/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Psychic',
+            sprites: {
+                male: { front: '/trainers/psychic/front-male.dppt.png' },
+                female: { front: '/trainers/psychic/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Psychic',
+            sprites: {
+                male: { front: '/trainers/psychic/front-male.dppt.png' },
+                female: { front: '/trainers/psychic/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Psychic',
+            sprites: {
+                male: { front: '/trainers/psychic/front-male.dppt.png' },
+                female: { front: '/trainers/psychic/front-female.dppt.png' },
+            },
+        },
     },
     rancher: {
-        displayName: 'Rancher',
-        spriteSlug: 'rancher',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Rancher',
+            sprites: { default: { front: '/trainers/rancher/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Rancher',
+            sprites: { default: { front: '/trainers/rancher/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Rancher',
+            sprites: { default: { front: '/trainers/rancher/front.dppt.png' } },
+        },
     },
     reporter: {
-        displayName: 'Reporter',
-        spriteSlug: 'reporter',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Reporter',
+            sprites: {
+                default: { front: '/trainers/reporter/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Reporter',
+            sprites: {
+                default: { front: '/trainers/reporter/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Reporter',
+            sprites: {
+                default: { front: '/trainers/reporter/front.dppt.png' },
+            },
+        },
     },
     'rich-boy': {
-        displayName: 'Rich Boy',
-        spriteSlug: 'rich-boy',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Rich Boy',
+            sprites: { default: { front: '/trainers/rich-boy/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Rich Boy',
+            sprites: { default: { front: '/trainers/rich-boy/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Rich Boy',
+            sprites: {
+                default: { front: '/trainers/rich-boy/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Rich Boy',
+            sprites: {
+                default: { front: '/trainers/rich-boy/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Rich Boy',
+            sprites: {
+                default: { front: '/trainers/rich-boy/front.dppt.png' },
+            },
+        },
     },
     roughneck: {
-        displayName: 'Roughneck',
-        spriteSlug: 'roughneck',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Roughneck',
+            sprites: {
+                default: { front: '/trainers/roughneck/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Roughneck',
+            sprites: {
+                default: { front: '/trainers/roughneck/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Roughneck',
+            sprites: {
+                default: { front: '/trainers/roughneck/front.dppt.png' },
+            },
+        },
     },
     'ruin-maniac': {
-        displayName: 'Ruin Maniac',
-        spriteSlug: 'ruin-maniac',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Ruin Maniac',
+            sprites: {
+                default: { front: '/trainers/ruin-maniac/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Ruin Maniac',
+            sprites: {
+                default: { front: '/trainers/ruin-maniac/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Ruin Maniac',
+            sprites: {
+                default: { front: '/trainers/ruin-maniac/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Ruin Maniac',
+            sprites: {
+                default: { front: '/trainers/ruin-maniac/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Ruin Maniac',
+            sprites: {
+                default: { front: '/trainers/ruin-maniac/front.dppt.png' },
+            },
+        },
     },
     sailor: {
-        displayName: 'Sailor',
-        spriteSlug: 'sailor',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Sailor',
+            sprites: { default: { front: '/trainers/sailor/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Sailor',
+            sprites: { default: { front: '/trainers/sailor/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Sailor',
+            sprites: { default: { front: '/trainers/sailor/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Sailor',
+            sprites: { default: { front: '/trainers/sailor/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Sailor',
+            sprites: { default: { front: '/trainers/sailor/front.dppt.png' } },
+        },
     },
-    'school-kid-f': {
-        displayName: 'School Kid',
-        spriteSlug: 'school-kid-f',
-    },
-    'school-kid-m': {
-        displayName: 'School Kid',
-        spriteSlug: 'school-kid-m',
+    'school-kid': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'School Kid',
+            sprites: {
+                male: { front: '/trainers/school-kid/front-male.rse.png' },
+                female: { front: '/trainers/school-kid/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'School Kid',
+            sprites: {
+                male: { front: '/trainers/school-kid/front-male.rse.png' },
+                female: { front: '/trainers/school-kid/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'School Kid',
+            sprites: {
+                male: { front: '/trainers/school-kid/front-male.dppt.png' },
+                female: { front: '/trainers/school-kid/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'School Kid',
+            sprites: {
+                male: { front: '/trainers/school-kid/front-male.dppt.png' },
+                female: { front: '/trainers/school-kid/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'School Kid',
+            sprites: {
+                male: { front: '/trainers/school-kid/front-male.dppt.png' },
+                female: { front: '/trainers/school-kid/front-female.dppt.png' },
+            },
+        },
     },
     scientist: {
-        displayName: 'Scientist',
-        spriteSlug: 'scientist',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Scientist',
+            sprites: {
+                default: { front: '/trainers/scientist/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Scientist',
+            sprites: {
+                default: { front: '/trainers/scientist/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Scientist',
+            sprites: {
+                default: { front: '/trainers/scientist/front.dppt.png' },
+            },
+        },
     },
     'sis-and-bro': {
-        displayName: 'Sis and Bro',
-        spriteSlug: 'sis-and-bro',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Sis and Bro',
+            sprites: {
+                default: { front: '/trainers/sis-and-bro/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Sis and Bro',
+            sprites: {
+                default: { front: '/trainers/sis-and-bro/front.rse.png' },
+            },
+        },
     },
-    'skier-f': {
-        displayName: 'Skier',
-        spriteSlug: 'skier-f',
-    },
-    'skier-m': {
-        displayName: 'Skier',
-        spriteSlug: 'skier-m',
+    skier: {
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Skier',
+            sprites: {
+                male: { front: '/trainers/skier/front-male.dppt.png' },
+                female: { front: '/trainers/skier/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Skier',
+            sprites: {
+                male: { front: '/trainers/skier/front-male.dppt.png' },
+                female: { front: '/trainers/skier/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Skier',
+            sprites: {
+                male: { front: '/trainers/skier/front-male.dppt.png' },
+                female: { front: '/trainers/skier/front-female.dppt.png' },
+            },
+        },
     },
     socialite: {
-        displayName: 'Socialite',
-        spriteSlug: 'socialite',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Socialite',
+            sprites: {
+                default: { front: '/trainers/socialite/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Socialite',
+            sprites: {
+                default: { front: '/trainers/socialite/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Socialite',
+            sprites: {
+                default: { front: '/trainers/socialite/front.dppt.png' },
+            },
+        },
     },
     'sr-and-jr': {
-        displayName: 'Sr. and Jr.',
-        spriteSlug: 'sr-and-jr',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Sr. and Jr.',
+            sprites: {
+                default: { front: '/trainers/sr-and-jr/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Sr. and Jr.',
+            sprites: {
+                default: { front: '/trainers/sr-and-jr/front.rse.png' },
+            },
+        },
     },
-    'swimmer-f': {
-        displayName: 'Swimmer',
-        spriteSlug: 'swimmer-f',
+    swimmer: {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Swimmer',
+            sprites: {
+                male: { front: '/trainers/swimmer/front-male.rse.png' },
+                female: { front: '/trainers/swimmer/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Swimmer',
+            sprites: {
+                male: { front: '/trainers/swimmer/front-male.rse.png' },
+                female: { front: '/trainers/swimmer/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Swimmer',
+            sprites: {
+                male: { front: '/trainers/swimmer/front-male.dppt.png' },
+                female: { front: '/trainers/swimmer/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Swimmer',
+            sprites: {
+                male: { front: '/trainers/swimmer/front-male.dppt.png' },
+                female: { front: '/trainers/swimmer/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Swimmer',
+            sprites: {
+                male: { front: '/trainers/swimmer/front-male.dppt.png' },
+                female: { front: '/trainers/swimmer/front-female.dppt.png' },
+            },
+        },
     },
-    'swimmer-m': {
-        displayName: 'Swimmer',
-        spriteSlug: 'swimmer-m',
+    'team-aqua-grunt': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Team Aqua Grunt',
+            sprites: {
+                male: { front: '/trainers/team-aqua-grunt/front-male.rse.png' },
+                female: {
+                    front: '/trainers/team-aqua-grunt/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Team Aqua Grunt',
+            sprites: {
+                male: { front: '/trainers/team-aqua-grunt/front-male.rse.png' },
+                female: {
+                    front: '/trainers/team-aqua-grunt/front-female.rse.png',
+                },
+            },
+        },
     },
-    'team-aqua-grunt-f': {
-        displayName: 'Team Aqua Grunt',
-        spriteSlug: 'team-aqua-grunt-f',
+    'team-magma-grunt': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Team Magma Grunt',
+            sprites: {
+                male: {
+                    front: '/trainers/team-magma-grunt/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/team-magma-grunt/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Team Magma Grunt',
+            sprites: {
+                male: {
+                    front: '/trainers/team-magma-grunt/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/team-magma-grunt/front-female.rse.png',
+                },
+            },
+        },
     },
-    'team-aqua-grunt-m': {
-        displayName: 'Team Aqua Grunt',
-        spriteSlug: 'team-aqua-grunt-m',
+    'triathlete-biker': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-biker/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-biker/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-biker/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-biker/front-female.rse.png',
+                },
+            },
+        },
     },
-    'team-magma-grunt-f': {
-        displayName: 'Team Magma Grunt',
-        spriteSlug: 'team-magma-grunt-f',
+    'triathlete-runner': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-runner/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-runner/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-runner/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-runner/front-female.rse.png',
+                },
+            },
+        },
     },
-    'team-magma-grunt-m': {
-        displayName: 'Team Magma Grunt',
-        spriteSlug: 'team-magma-grunt-m',
+    'triathlete-swimmer': {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-swimmer/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-swimmer/front-female.rse.png',
+                },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Triathlete',
+            sprites: {
+                male: {
+                    front: '/trainers/triathlete-swimmer/front-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/triathlete-swimmer/front-female.rse.png',
+                },
+            },
+        },
     },
-    'triathlete-biker-f': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-biker-f',
-    },
-    'triathlete-biker-m': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-biker-m',
-    },
-    'triathlete-runner-f': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-runner-f',
-    },
-    'triathlete-runner-m': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-runner-m',
-    },
-    'triathlete-swimmer-f': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-swimmer-f',
-    },
-    'triathlete-swimmer-m': {
-        displayName: 'Triathlete',
-        spriteSlug: 'triathlete-swimmer-m',
-    },
-    'tuber-f': {
-        displayName: 'Tuber',
-        spriteSlug: 'tuber-f',
-    },
-    'tuber-m': {
-        displayName: 'Tuber',
-        spriteSlug: 'tuber-m',
+    tuber: {
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Tuber',
+            sprites: {
+                male: { front: '/trainers/tuber/front-male.rse.png' },
+                female: { front: '/trainers/tuber/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Tuber',
+            sprites: {
+                male: { front: '/trainers/tuber/front-male.rse.png' },
+                female: { front: '/trainers/tuber/front-female.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Tuber',
+            sprites: {
+                male: { front: '/trainers/tuber/front-male.dppt.png' },
+                female: { front: '/trainers/tuber/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Tuber',
+            sprites: {
+                male: { front: '/trainers/tuber/front-male.dppt.png' },
+                female: { front: '/trainers/tuber/front-female.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Tuber',
+            sprites: {
+                male: { front: '/trainers/tuber/front-male.dppt.png' },
+                female: { front: '/trainers/tuber/front-female.dppt.png' },
+            },
+        },
     },
     twins: {
-        displayName: 'Twins',
-        spriteSlug: 'twins',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Twins',
+            sprites: { default: { front: '/trainers/twins/front.rse.png' } },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Twins',
+            sprites: { default: { front: '/trainers/twins/front.rse.png' } },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Twins',
+            sprites: { default: { front: '/trainers/twins/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Twins',
+            sprites: { default: { front: '/trainers/twins/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Twins',
+            sprites: { default: { front: '/trainers/twins/front.dppt.png' } },
+        },
     },
     veteran: {
-        displayName: 'Veteran',
-        spriteSlug: 'veteran',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Veteran',
+            sprites: { default: { front: '/trainers/veteran/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Veteran',
+            sprites: { default: { front: '/trainers/veteran/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Veteran',
+            sprites: { default: { front: '/trainers/veteran/front.dppt.png' } },
+        },
     },
     waitress: {
-        displayName: 'Waitress',
-        spriteSlug: 'waitress',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Waitress',
+            sprites: {
+                default: { front: '/trainers/waitress/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Waitress',
+            sprites: {
+                default: { front: '/trainers/waitress/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Waitress',
+            sprites: {
+                default: { front: '/trainers/waitress/front.dppt.png' },
+            },
+        },
     },
     worker: {
-        displayName: 'Worker',
-        spriteSlug: 'worker',
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Worker',
+            sprites: { default: { front: '/trainers/worker/front.dppt.png' } },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Worker',
+            sprites: { default: { front: '/trainers/worker/front.dppt.png' } },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Worker',
+            sprites: { default: { front: '/trainers/worker/front.dppt.png' } },
+        },
     },
     'young-couple': {
-        displayName: 'Young Couple',
-        spriteSlug: 'young-couple',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Young Couple',
+            sprites: {
+                default: { front: '/trainers/young-couple/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Young Couple',
+            sprites: {
+                default: { front: '/trainers/young-couple/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Young Couple',
+            sprites: {
+                default: { front: '/trainers/young-couple/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Young Couple',
+            sprites: {
+                default: { front: '/trainers/young-couple/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Young Couple',
+            sprites: {
+                default: { front: '/trainers/young-couple/front.dppt.png' },
+            },
+        },
     },
     youngster: {
-        displayName: 'Youngster',
-        spriteSlug: 'youngster',
+        [GameVersionGroup.RubySapphire]: {
+            displayName: 'Youngster',
+            sprites: {
+                default: { front: '/trainers/youngster/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.Emerald]: {
+            displayName: 'Youngster',
+            sprites: {
+                default: { front: '/trainers/youngster/front.rse.png' },
+            },
+        },
+        [GameVersionGroup.DiamondPearl]: {
+            displayName: 'Youngster',
+            sprites: {
+                default: { front: '/trainers/youngster/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.Platinum]: {
+            displayName: 'Youngster',
+            sprites: {
+                default: { front: '/trainers/youngster/front.dppt.png' },
+            },
+        },
+        [GameVersionGroup.RenegadePlatinum]: {
+            displayName: 'Youngster',
+            sprites: {
+                default: { front: '/trainers/youngster/front.dppt.png' },
+            },
+        },
     },
 };

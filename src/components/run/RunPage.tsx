@@ -474,7 +474,8 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
                             className={styles.gender}
                             height={32}
                             src={TrainerHelpers.getOverworldSprite(
-                                game.genders[run.gender]
+                                { trainerClass: game.genders[run.gender] },
+                                game.version
                             )}
                             width={32}
                         />
@@ -644,7 +645,6 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
             {isGenderSelectOpen && (
                 <GenderSelectModal
                     game={game}
-                    genders={game.genders}
                     onClose={handleGenderSelectClose}
                     onSelect={handleRespawnGenderSelect}
                 />

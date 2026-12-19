@@ -30,7 +30,7 @@ Then create `src/lib/data/<slug>/ONBOARDING.md` and record every answer in it. L
 | Does it change the trainer AI (scripts, flags or per-trainer flag assignments) from its base game?                    | Whether `battle-ai-flags` and `move-ai-rules` can reuse the base game's data, or need the hack's own `trdata` flags and AI script diff.              |
 | Is it one of a set of variants that differ only in wild encounters (like Diamond and Pearl)?                          | One shared data folder plus a subfolder per variant.                                                                                                 |
 | What generation and PokeAPI version-group slug does it use? (For a hack, that of the base game it patches.)           | `Game.generation`, `Game.version`, and the PokeAPI version slug used for encounters.                                                                 |
-| Which sprite and badge art does it use?                                                                               | Whether `badgeAssetFolder`, `trainerAssetFolder` and `pokemonAssetFolder` reuse an existing folder, or need new art.                                 |
+| Which sprite and badge art does it use?                                                                               | Whether `badgeAssetFolder` and `pokemonAssetFolder` reuse an existing folder, or need new art.                                                       |
 | What is its accent color?                                                                                             | `Game.accentColor`.                                                                                                                                  |
 | Does it need a text contrast color? (Optional.)                                                                       | `Game.textContrastColor`, omitted when not needed.                                                                                                   |
 
@@ -61,7 +61,7 @@ Start each data file as an empty typed export. Don't register the game yet. Add 
 Tell the user which assets are needed and where to place them, then wait for confirmation. Skip any folder that step 1 said is shared with an existing game.
 
 - `public/logos/<slug>.png`: the game logo.
-- `public/trainers/<trainerAssetFolder>/`: the male and female protagonist sprites, e.g. `lucas.png` and `dawn.png`.
+- `public/trainers/<folder>/`: each protagonist's front, overworld and (if they can be a tag partner) back sprite, named per step 9, e.g. `lucas/front.dp.png`.
 
 Badges and trainer class sprites are requested later, once the splits and trainer classes are known.
 
@@ -93,9 +93,9 @@ Once `encounters.ts` is populated:
 
 1. Find which `encountersKey` holds the `Starter` encounters in `encounters.ts`, work out which location it is, and suggest it to the user. Wait for confirmation.
 2. Wire only that location: a `Location` whose map is the inline placeholder `{ src: 'data:image/gif;base64,R0lGODlhAQABAAAAACw=', height: 1, width: 1 }` (no file), with `mapAnchor: MapAnchor.Center` and its `encountersKey`. Add it to `locations.ts` and to one split. Ask the user for the split's name. Set the split's `saveCondition` to the placeholder `{ type: 'badge', bit: -1 }`; step 10 replaces it. Set `Game.starters` to the species of the `Starter` encounters.
-3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 17 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 16. `genders` is `{ male: '/trainers/<trainerAssetFolder>/<male file>.png', female: '/trainers/<trainerAssetFolder>/<female file>.png' }`, from the step 3 sprites.
+3. Ask the user for `wipeMessages` (`[]` is valid). Assemble the `Game` in `<slug>.ts` with every required field. Set `moveAi` to the empty `{ moves: {}, rules: {} }`; step 17 fills it. Set `battleOrder` to `BATTLE_ORDER` from `battle-order.ts`, empty until step 16. `genders` is `{ male: '<male protagonist class slug>', female: '<female protagonist class slug>' }`: the `TRAINER_CLASSES` slugs of the two protagonists, added in step 9 with a `front` and an `overworld` sprite from the step 3 files (e.g. `pkmn-trainer-lucas`).
 4. Register the game. For a variant group, do this for each variant:
-    - Add a member to `GameName`, and to `GameVersionGroup`, `BadgeAssetFolder` and `TrainerAssetFolder` when the value is new.
+    - Add a member to `GameName`, and to `GameVersionGroup` and `BadgeAssetFolder` when the value is new.
     - Add the game to `GAMES` and its slug to `GAME_LOADERS` in `RunPageLoader.tsx`.
 
 ## 7. Met-locations table
@@ -114,9 +114,9 @@ Create one `Location` per met-table name, following the `wire-location` skill an
 ## 9. Trainer classes
 
 1. From the trainer source (see step 11), list every trainer class the game uses.
-2. `src/lib/data/trainer-classes.ts` is shared across all games. Add only classes that are missing from it.
-3. Every class the game uses needs `public/trainers/<trainerAssetFolder>/<spriteSlug>.png`. Tell the user which sprites are missing from that folder and wait for them.
-4. For each new class, run `npm run gen:trainer-class <folder> <classSlug> <displayName> [spriteSlug]`, where `<folder>` is the game's `trainerAssetFolder`.
+2. `src/lib/data/trainer-classes.ts` is keyed by class slug, then by game (`GameVersionGroup`). Every game that has a class defines its own `displayName` and full sprite paths, so a game's label can differ (Cooltrainer in Gen 3 is Ace Trainer in Gen 4, one `ace-trainer` class). A class drawn differently by gender is one class with `male` and `female` sprites; every other class has a single `default` sprite. A class fielded by one named person gets one class per person.
+3. Every class the game uses needs its `front` sprite file; a protagonist also needs `overworld`, and a tag partner `back`. Tell the user which sprites are missing and wait for them.
+4. Add each class by hand in `trainer-classes.ts`: a new class, or a new entry for this game under an existing class. Sprite files go at `public/trainers/<folder>/<role>[-<gender>].<games>.png`, where `<folder>` is the class slug, or just the person's name for a class fielded by one named person (`aaron`, not `elite-four-aaron`; two classes for the same person share one folder), and `<games>` is the codes of every base game using that exact art in release order (`rs`, `e`, `dp`, `pt`, `hgss`; a file shared by Diamond/Pearl and Platinum is `dppt`). Compare the new art to the existing files by decoded pixels: identical art reuses the existing file, so add this game's code to its name and update every catalog path to it. A ROM hack has no code and never adds files; its entries point at the base game's files. `check:data` verifies every path exists and that every sprite a battle, tag partner or protagonist needs is defined.
 
 ## 10. Splits
 
@@ -133,7 +133,7 @@ Create one `Location` per met-table name, following the `wire-location` skill an
 1. Fetch the location's trainers in order from the trainer source. Vanilla: Bulbapedia's raw wikitext for that game's section, via the Wayback URL (`curl --compressed web.archive.org/web/2026id_/<url>`). Pages stack several games' tables, so confirm which section you're reading. Hack: its own battle source. If a floor or room label is missing, ask the user instead of guessing.
 2. Ask the user for each battle's `BattleMetadata`. Report what the source says about battle structure (Tag, Double, BackToBack) and ask how to model it.
 3. Look each trainer up in the game's trainer data and read team, species, level, moves, held item, ability, nature and gender. IVs follow the `battle-ivs` skill. State exactly what you parsed and get the user's confirmation before writing. Never guess a value; a missing or ambiguous one is a question for the user. `gender` is never omitted for a species that has one.
-4. Add each battle to `battles.ts` under its `battleKey`: `<trainer-class-slug>-<name>` for a named trainer, or `<trainer-class-slug>-<number>` (with `name` set to the number as a string) for repeated anonymous trainers. Ask the user for each battle's `split`.
+4. Add each battle to `battles.ts` under its `battleKey`: `<trainer-class-slug>-<name>` for a named trainer, or `<trainer-class-slug>-<number>` (with `name` set to the number as a string) for repeated anonymous trainers. Set `trainerClass` to the class slug, plus `trainerGender: 'male' | 'female'` exactly when the class has male and female sprites (`check:data` enforces both directions). The `battleKey` doesn't change with the class. Ask the user for each battle's `split`.
 5. Set every team's required `aiFlags` following the `battle-ai-flags` skill, from the game's own trainer data (never from the user for a vanilla game). Report every team that cannot be matched to a trainer. The skill also covers the `Double`/`TrueDouble`/`Tag` implied flag, which comes from the metadata the user gave in step 2.
 6. Add the battle to the location's `battles: []` with its `battleKey` and `x`/`y`, following the `battle-marker-placement` skill. Keep the array in the order the player fights them (each subarea's own array), since the battle order in step 16 relies on it. Ask the user when the source order is unclear.
 7. A roster that varies by run state (starter-dependent) is one battle with several `teams`, each with a `condition`. A different trainer or position by gender or game is a separate `Battle` entry with `gender` or `game` set.

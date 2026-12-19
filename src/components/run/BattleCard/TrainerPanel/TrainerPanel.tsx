@@ -3,9 +3,14 @@ import Tooltip from '@/components/common/Tooltip/Tooltip';
 import {
     BattleMetadata,
     FieldCondition,
-    TrainerAssetFolder,
+    GameVersionGroup,
 } from '@/lib/static/enums';
-import { Battle, BattleItem, GameDataSource } from '@/lib/static/types';
+import {
+    Battle,
+    BattleItem,
+    GameDataSource,
+    TrainerAppearance,
+} from '@/lib/static/types';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
 import TrainerHelpers from '@/lib/utils/TrainerHelpers';
 import styles from './TrainerPanel.module.scss';
@@ -16,9 +21,9 @@ type TrainerPanelProps = {
     isStacked: boolean;
     items?: BattleItem[];
     metadata: BattleMetadata[];
-    trainerAssetFolder: TrainerAssetFolder;
-    trainerClass: string;
+    trainer: TrainerAppearance;
     trainerName: string;
+    version: GameVersionGroup;
 };
 
 const TrainerPanel: React.FC<TrainerPanelProps> = ({
@@ -27,9 +32,9 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
     isStacked,
     items,
     metadata,
-    trainerAssetFolder,
-    trainerClass,
+    trainer,
     trainerName,
+    version,
 }) => {
     // -------------------------------------------------------------------------
     // CONSTANTS
@@ -60,14 +65,12 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
             <div className={styles['trainer__sprite']}>
                 <Image
                     alt={TrainerHelpers.getDisplayName(
-                        trainerClass,
-                        trainerName
+                        trainer.trainerClass,
+                        trainerName,
+                        version
                     )}
                     height={SPRITE_SIZE}
-                    src={TrainerHelpers.getTrainerSprite(
-                        trainerClass,
-                        trainerAssetFolder
-                    )}
+                    src={TrainerHelpers.getFrontSprite(trainer, version)}
                     width={SPRITE_SIZE}
                 />
             </div>

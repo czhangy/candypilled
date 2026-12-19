@@ -120,7 +120,10 @@ const BattleCard: React.FC<BattleCardProps> = ({
             items: group.items,
             name: group.name,
             team: row.team,
-            trainerClass: row.trainerClass,
+            trainer: {
+                trainerClass: row.trainerClass,
+                trainerGender: row.trainerGender,
+            },
         }))
     );
     const isStacked = rows.length > 1;
@@ -302,7 +305,7 @@ const BattleCard: React.FC<BattleCardProps> = ({
                     return (
                         <div
                             className={styles.row}
-                            key={`${row.trainerClass}-${row.name}-${rowIndex}`}
+                            key={`${row.trainer.trainerClass}-${row.name}-${rowIndex}`}
                         >
                             {isLastRow ? (
                                 <TrainerPanel
@@ -311,19 +314,20 @@ const BattleCard: React.FC<BattleCardProps> = ({
                                     isStacked={isStacked}
                                     items={row.items}
                                     metadata={metadata}
-                                    trainerAssetFolder={game.trainerAssetFolder}
-                                    trainerClass={row.trainerClass}
+                                    trainer={row.trainer}
                                     trainerName={row.name}
+                                    version={game.version}
                                 />
                             ) : (
                                 <TrainerSprite
                                     alt={TrainerHelpers.getDisplayName(
-                                        row.trainerClass,
-                                        row.name
+                                        row.trainer.trainerClass,
+                                        row.name,
+                                        game.version
                                     )}
                                     position={rowIndex === 0 ? 'top' : 'middle'}
-                                    trainerAssetFolder={game.trainerAssetFolder}
-                                    trainerClass={row.trainerClass}
+                                    trainer={row.trainer}
+                                    version={game.version}
                                 />
                             )}
                             <div className={styles.team}>
