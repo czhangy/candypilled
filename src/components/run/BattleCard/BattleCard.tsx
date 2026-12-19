@@ -6,6 +6,7 @@ import ConfirmModal from '@/components/common/ConfirmModal/ConfirmModal';
 import Tooltip from '@/components/common/Tooltip/Tooltip';
 import ChevronIcon from '@/lib/icons/ChevronIcon';
 import EditIcon from '@/lib/icons/EditIcon';
+import SkullIcon from '@/lib/icons/SkullIcon';
 import { Battle, Game } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 import StringHelpers from '@/lib/utils/StringHelpers';
@@ -234,14 +235,28 @@ const BattleCard: React.FC<BattleCardProps> = ({
                         <ChevronIcon />
                     </button>
                 )}
-                <button
-                    aria-label="Add notes"
-                    className={styles['notes-button']}
-                    onClick={handleNotesButtonClick}
-                    type="button"
-                >
-                    <EditIcon />
-                </button>
+                {rest.mode === 'link' && rest.onWipeBattle && (
+                    <Tooltip position="center" text="Wipe">
+                        <button
+                            aria-label="Wipe"
+                            className={styles['wipe-button']}
+                            onClick={handleWipeButtonClick}
+                            type="button"
+                        >
+                            <SkullIcon />
+                        </button>
+                    </Tooltip>
+                )}
+                <Tooltip position="right" text="Edit Notes">
+                    <button
+                        aria-label="Edit Notes"
+                        className={styles['notes-button']}
+                        onClick={handleNotesButtonClick}
+                        type="button"
+                    >
+                        <EditIcon />
+                    </button>
+                </Tooltip>
             </div>
             {isNotesModalOpen && (
                 <BattleNotesModal
@@ -270,12 +285,6 @@ const BattleCard: React.FC<BattleCardProps> = ({
             <div className={styles.body}>
                 {rows.map((row, rowIndex) => {
                     const isLastRow = rowIndex === rows.length - 1;
-                    const handleRowWipeClick =
-                        rowIndex === 0 &&
-                        rest.mode === 'link' &&
-                        rest.onWipeBattle
-                            ? handleWipeButtonClick
-                            : undefined;
                     const firstMemberIndex = rows
                         .slice(0, rowIndex)
                         .reduce(
@@ -302,7 +311,6 @@ const BattleCard: React.FC<BattleCardProps> = ({
                                     isStacked={isStacked}
                                     items={row.items}
                                     metadata={metadata}
-                                    onWipeClick={handleRowWipeClick}
                                     trainerAssetFolder={game.trainerAssetFolder}
                                     trainerClass={row.trainerClass}
                                     trainerName={row.name}
@@ -313,7 +321,6 @@ const BattleCard: React.FC<BattleCardProps> = ({
                                         row.trainerClass,
                                         row.name
                                     )}
-                                    onWipeClick={handleRowWipeClick}
                                     position={rowIndex === 0 ? 'top' : 'middle'}
                                     trainerAssetFolder={game.trainerAssetFolder}
                                     trainerClass={row.trainerClass}

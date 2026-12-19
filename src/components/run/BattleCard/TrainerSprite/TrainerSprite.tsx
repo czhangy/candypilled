@@ -1,12 +1,10 @@
 import Image from 'next/image';
-import WipeButton from '@/components/run/BattleCard/WipeButton/WipeButton';
 import { TrainerAssetFolder } from '@/lib/static/enums';
 import TrainerHelpers from '@/lib/utils/TrainerHelpers';
 import styles from './TrainerSprite.module.scss';
 
 type TrainerSpriteProps = {
     alt: string;
-    onWipeClick?: () => void;
     position: 'top' | 'middle';
     trainerAssetFolder: TrainerAssetFolder;
     trainerClass: string;
@@ -14,7 +12,6 @@ type TrainerSpriteProps = {
 
 const TrainerSprite: React.FC<TrainerSpriteProps> = ({
     alt,
-    onWipeClick,
     position,
     trainerAssetFolder,
     trainerClass,
@@ -34,12 +31,10 @@ const TrainerSprite: React.FC<TrainerSpriteProps> = ({
             className={[
                 styles['trainer-sprite'],
                 styles[`trainer-sprite--${position}`],
-                onWipeClick && styles['trainer-sprite--wipe'],
             ]
                 .filter(Boolean)
                 .join(' ')}
         >
-            {onWipeClick && <WipeButton onClick={onWipeClick} />}
             <div className={styles['trainer-sprite__image']}>
                 <Image
                     alt={alt}

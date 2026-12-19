@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Tooltip from '@/components/common/Tooltip/Tooltip';
-import WipeButton from '@/components/run/BattleCard/WipeButton/WipeButton';
 import {
     BattleMetadata,
     FieldCondition,
@@ -17,7 +16,6 @@ type TrainerPanelProps = {
     isStacked: boolean;
     items?: BattleItem[];
     metadata: BattleMetadata[];
-    onWipeClick?: () => void;
     trainerAssetFolder: TrainerAssetFolder;
     trainerClass: string;
     trainerName: string;
@@ -29,7 +27,6 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
     isStacked,
     items,
     metadata,
-    onWipeClick,
     trainerAssetFolder,
     trainerClass,
     trainerName,
@@ -60,7 +57,6 @@ const TrainerPanel: React.FC<TrainerPanelProps> = ({
                     : styles['trainer--single'],
             ].join(' ')}
         >
-            {onWipeClick && <WipeButton onClick={onWipeClick} />}
             <div className={styles['trainer__sprite']}>
                 <Image
                     alt={TrainerHelpers.getDisplayName(

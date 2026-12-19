@@ -71,6 +71,7 @@
         }
 
         .nav-button,
+        .wipe-button,
         .notes-button {
             align-items: center;
             background: $background-light;
@@ -113,6 +114,14 @@
 
             &--next svg {
                 transform: rotate(-90deg);
+            }
+        }
+
+        .wipe-button {
+            @media (hover: hover) {
+                &:hover:not(:disabled) {
+                    color: $red;
+                }
             }
         }
 
