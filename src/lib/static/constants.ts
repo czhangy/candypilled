@@ -18,6 +18,18 @@ export const SETTINGS: Setting[] = [
         id: 'show-legendaries',
         title: 'Show Legendaries',
     },
+    {
+        id: 'hide-battle-markers',
+        title: 'Hide Battle Markers',
+    },
+    {
+        id: 'hide-warp-markers',
+        title: 'Hide Warp Markers',
+    },
+    {
+        id: 'hide-item-markers',
+        title: 'Hide Item Markers',
+    },
 ];
 
 export const MIN_LEVEL = 1;
