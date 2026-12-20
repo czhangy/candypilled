@@ -241,7 +241,11 @@ const RunEntry: React.FC<RunEntryProps> = ({ game, run }) => {
                                     className={styles.gender}
                                     height={32}
                                     src={TrainerHelpers.getOverworldSprite(
-                                        game.genders[run.gender]
+                                        {
+                                            trainerClass:
+                                                game.genders[run.gender],
+                                        },
+                                        game.version
                                     )}
                                     width={32}
                                 />
@@ -332,7 +336,6 @@ const RunEntry: React.FC<RunEntryProps> = ({ game, run }) => {
             {isGenderSelectOpen && (
                 <GenderSelectModal
                     game={game}
-                    genders={game.genders}
                     onClose={handleGenderSelectClose}
                     onSelect={handleGenderSelect}
                 />

@@ -1,11 +1,7 @@
 import { VANILLA_DATA_SOURCE } from '@/lib/data/data-sources';
 import { PLATINUM_MOVE_AI } from '@/lib/data/move-ai/platinum';
 import { BATTLE_ORDER } from '@/lib/data/platinum/battle-order';
-import {
-    BadgeAssetFolder,
-    GameVersionGroup,
-    TrainerAssetFolder,
-} from '@/lib/static/enums';
+import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { BATTLES } from './battles';
 import { ENCOUNTERS } from './encounters';
@@ -28,10 +24,9 @@ const PLATINUM: Game = {
     version: GameVersionGroup.Platinum,
     dataSource: VANILLA_DATA_SOURCE,
     badgeAssetFolder: BadgeAssetFolder.Sinnoh,
-    trainerAssetFolder: TrainerAssetFolder.Platinum,
     genders: {
-        male: '/trainers/platinum/lucas.png',
-        female: '/trainers/platinum/dawn.png',
+        male: 'pkmn-trainer-lucas',
+        female: 'pkmn-trainer-dawn',
     },
     locations: LOCATIONS,
     starters: ['turtwig', 'chimchar', 'piplup'],

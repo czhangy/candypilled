@@ -5,18 +5,17 @@ import Image from 'next/image';
 import Modal from '@/components/common/Modal/Modal';
 import { Game } from '@/lib/static/types';
 import StringHelpers from '@/lib/utils/StringHelpers';
+import TrainerHelpers from '@/lib/utils/TrainerHelpers';
 import styles from './GenderSelectModal.module.scss';
 
 type GenderSelectModalProps = {
     game: Game;
-    genders: { male: string; female: string };
     onClose: () => void;
     onSelect: (gender: 'male' | 'female') => void;
 };
 
 const GenderSelectModal: React.FC<GenderSelectModalProps> = ({
     game,
-    genders,
     onClose,
     onSelect,
 }) => {
@@ -78,7 +77,10 @@ const GenderSelectModal: React.FC<GenderSelectModalProps> = ({
                                 <Image
                                     alt={StringHelpers.toTitleCase(gender)}
                                     height={SPRITE_SIZE}
-                                    src={genders[gender]}
+                                    src={TrainerHelpers.getFrontSprite(
+                                        { trainerClass: game.genders[gender] },
+                                        game.version
+                                    )}
                                     width={SPRITE_SIZE}
                                 />
                             </button>

@@ -14,11 +14,7 @@ import getTateAndLiza from '@/lib/data/ruby-sapphire/splits/tate-and-liza';
 import WALLACE from '@/lib/data/ruby-sapphire/splits/wallace';
 import WATTSON from '@/lib/data/ruby-sapphire/splits/wattson';
 import WINONA from '@/lib/data/ruby-sapphire/splits/winona';
-import {
-    BadgeAssetFolder,
-    GameVersionGroup,
-    TrainerAssetFolder,
-} from '@/lib/static/enums';
+import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { ENCOUNTERS } from './encounters';
 
@@ -29,10 +25,9 @@ const SAPPHIRE: Game = {
     version: GameVersionGroup.RubySapphire,
     dataSource: VANILLA_DATA_SOURCE,
     badgeAssetFolder: BadgeAssetFolder.RubySapphire,
-    trainerAssetFolder: TrainerAssetFolder.RubySapphire,
     genders: {
-        male: '/trainers/ruby-sapphire/brendan.png',
-        female: '/trainers/ruby-sapphire/may.png',
+        male: 'pkmn-trainer-brendan',
+        female: 'pkmn-trainer-may',
     },
     locations: [...LOCATIONS, AQUA_HIDEOUT],
     starters: ['treecko', 'torchic', 'mudkip'],

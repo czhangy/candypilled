@@ -24,8 +24,6 @@ import {
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 import EncounterHelpers from '@/lib/utils/EncounterHelpers';
 import EvolutionHelpers from '@/lib/utils/EvolutionHelpers';
-import NotesHelpers from '@/lib/utils/NotesHelpers';
-import PersonalBestHelpers from '@/lib/utils/PersonalBestHelpers';
 import RunHelpers from '@/lib/utils/RunHelpers';
 import SettingsHelpers from '@/lib/utils/SettingsHelpers';
 import SplitHelpers from '@/lib/utils/SplitHelpers';
@@ -381,11 +379,7 @@ const SplitLocation: React.FC<SplitLocationProps> = ({
     };
 
     const handleWipeBattle = async (battleKey: string): Promise<void> => {
-        await NotesHelpers.recordWipe(game, battleKey);
-        await PersonalBestHelpers.considerCandidate(game, run.gender, {
-            battleKey,
-        });
-        await RunHelpers.saveRun(game, { ...run, wipe: true });
+        await RunHelpers.recordWipe(game, run, battleKey);
     };
 
     // -------------------------------------------------------------------------

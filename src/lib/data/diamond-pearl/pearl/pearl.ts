@@ -14,11 +14,7 @@ import ROARK from '@/lib/data/diamond-pearl/splits/roark';
 import VOLKNER from '@/lib/data/diamond-pearl/splits/volkner';
 import WAKE from '@/lib/data/diamond-pearl/splits/wake';
 import { DIAMOND_PEARL_MOVE_AI } from '@/lib/data/move-ai/diamond-pearl';
-import {
-    BadgeAssetFolder,
-    GameVersionGroup,
-    TrainerAssetFolder,
-} from '@/lib/static/enums';
+import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { ENCOUNTERS } from './encounters';
 
@@ -34,10 +30,9 @@ const PEARL: Game = {
     // Diamond/Pearl's trainer sprites diverge from Platinum's for a
     // handful of classes (e.g. School Kid M, Skier F, Socialite), so they
     // keep their own folder rather than sharing Platinum's.
-    trainerAssetFolder: TrainerAssetFolder.DiamondPearl,
     genders: {
-        male: '/trainers/diamond-pearl/lucas.png',
-        female: '/trainers/diamond-pearl/dawn.png',
+        male: 'pkmn-trainer-lucas',
+        female: 'pkmn-trainer-dawn',
     },
     locations: LOCATIONS,
     starters: ['turtwig', 'chimchar', 'piplup'],

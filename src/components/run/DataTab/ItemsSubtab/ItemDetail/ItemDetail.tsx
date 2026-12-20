@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Game } from '@/lib/static/types';
+import { Game, ItemLocation } from '@/lib/static/types';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
 import styles from './ItemDetail.module.scss';
 
@@ -21,6 +21,15 @@ const ItemDetail: React.FC<ItemDetailProps> = ({
     // -------------------------------------------------------------------------
 
     const SPRITE_SIZE = 32;
+
+    // -------------------------------------------------------------------------
+    // COMPUTATIONS
+    // -------------------------------------------------------------------------
+
+    const getLocationBadge = (location: ItemLocation): string => {
+        if (location.isSold) return 'Shop';
+        return location.count > 1 ? `x${location.count}` : '';
+    };
 
     // -------------------------------------------------------------------------
     // RENDERING
@@ -101,7 +110,7 @@ const ItemDetail: React.FC<ItemDetailProps> = ({
                                                 >
                                                     {location.name}
                                                 </span>
-                                                {location.count > 1 && (
+                                                {getLocationBadge(location) && (
                                                     <span
                                                         className={
                                                             styles[
@@ -109,7 +118,9 @@ const ItemDetail: React.FC<ItemDetailProps> = ({
                                                             ]
                                                         }
                                                     >
-                                                        x{location.count}
+                                                        {getLocationBadge(
+                                                            location
+                                                        )}
                                                     </span>
                                                 )}
                                             </button>

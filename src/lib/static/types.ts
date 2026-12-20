@@ -11,7 +11,6 @@ import {
     MapAnchor,
     Nature,
     PokemonStatus,
-    TrainerAssetFolder,
 } from '@/lib/static/enums';
 
 // A trainer AI flag from any generation.
@@ -270,13 +269,45 @@ export type BattlePokemon = {
     slug: PokemonSlug;
 };
 
-// A trainer class' display name and sprite, keyed by slug in
-// TRAINER_CLASSES. Classes fielded by a single named individual (e.g.
+// The gender of a trainer whose class draws differently by gender. Only
+// set on a trainer whose class has `male`/`female` sprites.
+export type TrainerGender = 'male' | 'female';
+
+// Which of a class's sprites a trainer uses: its male or female art, or
+// `default` for a class with a single look (Lass, Gym Leaders, a duo).
+export type TrainerSpriteKey = TrainerGender | 'default';
+
+// One look for a trainer class in one game: full paths under public/.
+export type TrainerSprite = {
+    // The trainer's back sprite, shown when it's the player's tag partner.
+    back?: string;
+    // Battle front sprite.
+    front: string;
+    // The small map sprite, shown beside the trainer's name on battle cards
+    // and for a run's protagonist.
+    overworld: string;
+};
+
+// A trainer class as one game defines it: the label that game shows and its
+// own sprite files. A class drawn differently by gender has both `male` and
+// `female` keys; every other class has only `default`.
+export type TrainerClassEntry = {
+    displayName: string;
+    sprites: Partial<Record<TrainerSpriteKey, TrainerSprite>>;
+};
+
+// A trainer class, keyed by slug in TRAINER_CLASSES, with an entry for every
+// game that has it. Classes fielded by a single named individual (e.g.
 // Leader, Commander) get one catalog entry per person rather than a shared
 // entry, since their sprite isn't determined by the class alone.
-export type TrainerClass = {
-    displayName: string;
-    spriteSlug: string;
+export type TrainerClass = Partial<Record<GameVersionGroup, TrainerClassEntry>>;
+
+// Which trainer a battle shows: a TRAINER_CLASSES slug, plus the gender
+// that picks between the class's male and female sprites.
+export type TrainerAppearance = {
+    trainerClass: string;
+    // Required exactly when the class has male/female sprites.
+    trainerGender?: TrainerGender;
 };
 
 // A condition gating whether a BattleTeam applies to the current run. Add a
@@ -290,10 +321,10 @@ export type BattleTeamCondition = { type: 'starter'; starter: PokemonSlug };
 // rendered together — a trainer can have several genuinely independent,
 // unconditioned team options (e.g. a randomized roster), and there's no way
 // to know from a run alone which one a given playthrough actually has.
-// `trainerClass` overrides the battle's own sprite for this one team only —
-// for a BackToBack sequence whose consecutive fights are different named
-// trainers (not one trainer's escalating roster), so each fight can show its
-// own sprite despite sharing the battle's single display name.
+// `trainerOverride` replaces the battle's own trainer for this one team
+// only — for a BackToBack sequence whose consecutive fights are different
+// named trainers (not one trainer's escalating roster), so each fight can
+// show its own sprite despite sharing the battle's single display name.
 export type BattleTeam = {
     // The AI scripts this team runs with: its trainer's flags, the flag the
     // game adds in doubles, and (Gen 3) the other opponent's flags. A Gen 3
@@ -301,19 +332,18 @@ export type BattleTeam = {
     aiFlags: AiFlag[];
     condition?: BattleTeamCondition;
     team: BattlePokemon[];
-    trainerClass?: string;
+    trainerOverride?: TrainerAppearance;
 };
 
-// One trainer's own slice of a battle: their TRAINER_CLASSES slug, name, and
-// every team that survived condition filtering for the current run, each
-// carrying its own resolved trainerClass (falling back to the group's own
-// when a team doesn't override it). A non-tag battle has a single group; a
-// tag battle has one per trainer, in trainerClass/secondTrainer order.
-export type BattleTeamGroup = {
+// One trainer's own slice of a battle: their appearance, name, and every
+// team that survived condition filtering for the current run, each carrying
+// its own resolved appearance (falling back to the group's own when a team
+// doesn't override it). A non-tag battle has a single group; a tag battle
+// has one per trainer, in trainerClass/secondTrainer order.
+export type BattleTeamGroup = TrainerAppearance & {
     items?: BattleItem[];
     name: string;
-    teams: { aiFlags: AiFlag[]; team: BattlePokemon[]; trainerClass: string }[];
-    trainerClass: string;
+    teams: (TrainerAppearance & { aiFlags: AiFlag[]; team: BattlePokemon[] })[];
 };
 
 // A caught Pokémon as tracked for Nuzlocke rule enforcement: one catch per
@@ -376,11 +406,9 @@ export type Gen4SaveLayout = {
 // same battles.json entry (one map marker, one defeat toggle) as the
 // primary trainerClass/team, so each trainer's Pokémon can still be
 // attributed to the trainer that owns them.
-export type BattleTrainer = {
+export type BattleTrainer = TrainerAppearance & {
     name: string;
     teams: BattleTeam[];
-    // TRAINER_CLASSES slug.
-    trainerClass: string;
 };
 
 // One battle's full trainer info — team(s), items, and (for a tag battle)
@@ -388,7 +416,7 @@ export type BattleTrainer = {
 // in Game.battles. Split out from the Location-owned Battle (bare
 // placement) so a battle's team data/metadata has one home regardless of
 // where it's fought.
-export type BattleData = {
+export type BattleData = TrainerAppearance & {
     name: string;
     teams: BattleTeam[];
     items?: BattleItem[];
@@ -405,8 +433,6 @@ export type BattleData = {
     // than one split whose battle set differs between them — and drives
     // the split badge shown on the battle card.
     split: string;
-    // TRAINER_CLASSES slug.
-    trainerClass: string;
 };
 
 export type Battle = {
@@ -635,6 +661,7 @@ export type LocationItem = FieldItem | NpcItem | BattleRewardItem;
 // the subarea, e.g. "Route 201 (North)".
 export type ItemLocation = {
     count: number;
+    isSold: boolean;
     locationName: string;
     name: string;
 };
@@ -792,24 +819,19 @@ export type Game = {
     // A game that reuses another game's badge art (e.g. a shared region)
     // points at that game's folder instead of duplicating the files.
     badgeAssetFolder: BadgeAssetFolder;
-    // public/trainers/<folder>/ this game's trainer battle sprites are
-    // served from, under the same sharing convention as badgeAssetFolder
-    // — kept independent of it since trainer and badge art don't
-    // necessarily reuse together (e.g. a variant could share one but not
-    // the other).
-    trainerAssetFolder: TrainerAssetFolder;
     // public/pokemon/<folder>/ this game's own Pokémon sprites should
     // resolve from, under the same sharing convention as
-    // badgeAssetFolder/trainerAssetFolder, for a game whose own dataset
+    // badgeAssetFolder, for a game whose own dataset
     // doesn't carry real per-species sprite paths (e.g. an independent
     // ROM-hack dataset reusing its base game's art verbatim). Omitted for
     // every game whose own PokemonData entries carry real sprites keyed by
     // `version` — only set this when sprites should be resolved
     // formulaically from another game's folder instead.
     pokemonAssetFolder?: GameVersionGroup;
-    // The protagonist sprite shown for each gender option at run creation
-    // (it can change more than cosmetics, e.g. which trainer/team a
-    // battle resolves to — see BattleTeamCondition's 'gender' variant).
+    // The protagonist's TRAINER_CLASSES slug for each gender option at run
+    // creation (it can change more than cosmetics, e.g. which trainer/team
+    // a battle resolves to — see BattleTeamCondition's 'gender' variant).
+    // Each class needs a `default` sprite with a `front` and `overworld`.
     genders: { male: string; female: string };
     splits: Split[];
     // Every location in the game, independent of split progress -- the

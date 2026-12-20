@@ -9,6 +9,7 @@ import {
     Game,
     Location,
     TagPartner,
+    TrainerAppearance,
 } from '@/lib/static/types';
 import StringHelpers from '@/lib/utils/StringHelpers';
 import TrainerHelpers from '@/lib/utils/TrainerHelpers';
@@ -33,10 +34,14 @@ export default class BattleHelpers {
         const data = game.battles[battle.battleKey];
         const primaryName = data.plainName
             ? data.name
-            : TrainerHelpers.getDisplayName(data.trainerClass, data.name);
+            : TrainerHelpers.getDisplayName(
+                  data.trainerClass,
+                  data.name,
+                  game.version
+              );
 
         return data.secondTrainer
-            ? `${primaryName} and ${TrainerHelpers.getDisplayName(data.secondTrainer.trainerClass, data.secondTrainer.name)}`
+            ? `${primaryName} and ${TrainerHelpers.getDisplayName(data.secondTrainer.trainerClass, data.secondTrainer.name, game.version)}`
             : primaryName;
     }
 
@@ -65,11 +70,12 @@ export default class BattleHelpers {
         const groups: BattleTeamGroup[] = [
             {
                 trainerClass: data.trainerClass,
+                trainerGender: data.trainerGender,
                 name: data.name,
                 teams: BattleHelpers.getMatchingTeams(
                     data.teams,
                     starter,
-                    data.trainerClass
+                    data
                 ),
                 items: data.items,
             },
@@ -78,11 +84,12 @@ export default class BattleHelpers {
         if (data.secondTrainer) {
             groups.push({
                 trainerClass: data.secondTrainer.trainerClass,
+                trainerGender: data.secondTrainer.trainerGender,
                 name: data.secondTrainer.name,
                 teams: BattleHelpers.getMatchingTeams(
                     data.secondTrainer.teams,
                     starter,
-                    data.secondTrainer.trainerClass
+                    data.secondTrainer
                 ),
             });
         }
@@ -430,20 +437,33 @@ export default class BattleHelpers {
     private static getMatchingTeams(
         teams: BattleTeam[],
         starter: string,
-        defaultTrainerClass: string
-    ): { aiFlags: AiFlag[]; team: BattlePokemon[]; trainerClass: string }[] {
+        defaultTrainer: TrainerAppearance
+    ): BattleTeamGroup['teams'] {
+        const toTeam = (
+            trainer: TrainerAppearance,
+            aiFlags: AiFlag[],
+            team: BattlePokemon[]
+        ) => ({
+            aiFlags,
+            team,
+            trainerClass: trainer.trainerClass,
+            trainerGender: trainer.trainerGender,
+        });
+
         const matching = teams
             .filter((entry) =>
                 BattleHelpers.matchesCondition(entry.condition, starter)
             )
-            .map((entry) => ({
-                aiFlags: entry.aiFlags,
-                team: entry.team,
-                trainerClass: entry.trainerClass ?? defaultTrainerClass,
-            }));
+            .map((entry) =>
+                toTeam(
+                    entry.trainerOverride ?? defaultTrainer,
+                    entry.aiFlags,
+                    entry.team
+                )
+            );
 
         return matching.length > 0
             ? matching
-            : [{ aiFlags: [], team: [], trainerClass: defaultTrainerClass }];
+            : [toTeam(defaultTrainer, [], [])];
     }
 }

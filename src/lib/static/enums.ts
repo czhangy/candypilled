@@ -184,15 +184,6 @@ export enum BadgeAssetFolder {
     Emerald = 'emerald',
 }
 
-// The public/trainers/<folder>/ a game's trainer battle sprites are served
-// from.
-export enum TrainerAssetFolder {
-    DiamondPearl = 'diamond-pearl',
-    Platinum = 'platinum',
-    RubySapphire = 'ruby-sapphire',
-    Emerald = 'emerald',
-}
-
 // Where a map autoscrolls to on load, lower priority than a selected
 // battle marker (which always wins once one exists).
 export enum MapAnchor {

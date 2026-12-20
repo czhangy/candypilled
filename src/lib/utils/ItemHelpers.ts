@@ -42,7 +42,8 @@ export default class ItemHelpers {
      * Every item in dataSource that exists as of generation and is worth
      * browsing or picking, excluding the recovery, status and X items that
      * are in the data only so trainers' battle items can resolve, key
-     * items, and TMs/HMs (see getBrowsableTms).
+     * items, mail, loot, medicine other than berries, and TMs/HMs
+     * (see getBrowsableTms).
      */
     static getBrowsableItems(
         dataSource: GameDataSource,
@@ -50,7 +51,7 @@ export default class ItemHelpers {
     ): ItemData[] {
         return Object.values(dataSource.items).filter(
             (item) =>
-                !ItemHelpers.HIDDEN_CATEGORIES.includes(item.category) &&
+                !ItemHelpers.isHidden(item) &&
                 ItemHelpers.existsInGeneration(item, generation)
         );
     }
@@ -108,9 +109,10 @@ export default class ItemHelpers {
 
     /**
      * Every location or subarea in game where the item slug can be found,
-     * in the game's location order, with the count summed across all
-     * pickups in the same place. Reads game.locations, so it is
-     * independent of split progress.
+     * as a pickup or in a shop's stock, in the game's location order. The
+     * count sums all pickups in the same place and is 0 when the item is
+     * only sold there; isSold says a shop there stocks it. Reads
+     * game.locations, so it is independent of split progress.
      */
     static getItemLocations(game: Game, slug: string): ItemLocation[] {
         return game.locations.flatMap((location) => {
@@ -118,10 +120,17 @@ export default class ItemHelpers {
                 ? location.subareas.map((subarea) => ({
                       items: subarea.items,
                       name: `${location.name} (${subarea.name})`,
+                      shops: subarea.shops,
                   }))
-                : [{ items: location.items, name: location.name }];
+                : [
+                      {
+                          items: location.items,
+                          name: location.name,
+                          shops: location.shops,
+                      },
+                  ];
 
-            return sources.flatMap(({ items, name }) => {
+            return sources.flatMap(({ items, name, shops }) => {
                 // Gendered entries are one pickup at two spots, so only one
                 // gender's is counted.
                 const count = (items ?? [])
@@ -132,9 +141,12 @@ export default class ItemHelpers {
                             (!('game' in item) || item.game === game.name)
                     )
                     .reduce((total, item) => total + item.count, 0);
+                const isSold = (shops ?? []).some((shop) =>
+                    shop.items.some((item) => item.slug === slug)
+                );
 
-                return count > 0
-                    ? [{ count, locationName: location.name, name }]
+                return count > 0 || isSold
+                    ? [{ count, isSold, locationName: location.name, name }]
                     : [];
             });
         });
@@ -170,13 +182,24 @@ export default class ItemHelpers {
 
     private static readonly HIDDEN_CATEGORIES = [
         ItemHelpers.TM_CATEGORY,
+        'all-mail',
         'event-items',
         'gameplay',
         'healing',
+        'loot',
+        'medicine',
         'plot-advancement',
         'stat-boosts',
         'status-cures',
     ];
+
+    // Medicine is hidden except for its berries, which are browsable.
+    private static isHidden(item: ItemData): boolean {
+        return (
+            ItemHelpers.HIDDEN_CATEGORIES.includes(item.category) &&
+            !(item.category === 'medicine' && item.slug.endsWith('-berry'))
+        );
+    }
 
     private static resolveSprite(item: ItemData, generation: number): string {
         return (

@@ -28,7 +28,11 @@ const TagPartnerButton: React.FC<TagPartnerButtonProps> = ({
 
     const data = game.battles[battleKey];
     const displayName = data
-        ? TrainerHelpers.getDisplayName(data.trainerClass, data.name)
+        ? TrainerHelpers.getDisplayName(
+              data.trainerClass,
+              data.name,
+              game.version
+          )
         : '';
 
     // -------------------------------------------------------------------------
@@ -53,10 +57,7 @@ const TagPartnerButton: React.FC<TagPartnerButtonProps> = ({
             <Image
                 alt={displayName}
                 height={SPRITE_SIZE_PX}
-                src={TrainerHelpers.getTagPartnerSprite(
-                    data.trainerClass,
-                    game.trainerAssetFolder
-                )}
+                src={TrainerHelpers.getBackSprite(data, game.version)}
                 width={SPRITE_SIZE_PX}
             />
         </button>

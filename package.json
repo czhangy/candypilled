@@ -11,7 +11,6 @@
         "gen:component": "tsx src/lib/scripts/generators/generate-component.ts",
         "gen:class": "tsx src/lib/scripts/generators/generate-class.ts",
         "gen:icon": "tsx src/lib/scripts/generators/generate-icon.ts",
-        "gen:trainer-class": "tsx src/lib/scripts/generators/generate-trainer-class.ts",
         "stitch-map": "tsx src/lib/scripts/assets/stitch-map.ts",
         "check:data": "tsx src/lib/scripts/validation/check-game-data.ts",
         "prepare": "husky"

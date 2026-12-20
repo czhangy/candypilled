@@ -26,6 +26,7 @@ import BattleHelpers from '@/lib/utils/BattleHelpers';
 import ItemHelpers from '@/lib/utils/ItemHelpers';
 import MoveHelpers from '@/lib/utils/MoveHelpers';
 import PokemonHelpers from '@/lib/utils/PokemonHelpers';
+import RunHelpers from '@/lib/utils/RunHelpers';
 import StatHelpers from '@/lib/utils/StatHelpers';
 import AiMoveModal from './AiMoveModal/AiMoveModal';
 import BoxSelectPanel from './BoxSelectPanel/BoxSelectPanel';
@@ -999,6 +1000,10 @@ const CalcTab: React.FC<CalcTabProps> = ({
         setActiveMove({ index: moveIndex, side: 'defender' });
     };
 
+    const handleBattleCardWipe = async (battleKey: string): Promise<void> => {
+        await RunHelpers.recordWipe(game, run, battleKey);
+    };
+
     const handleAiButtonClick = (): void => {
         setIsAiModalOpen(true);
     };
@@ -1065,6 +1070,7 @@ const CalcTab: React.FC<CalcTabProps> = ({
                             onSelectBattle={onSelectBattle}
                             onSelectMember={handleBattleCardMemberSelect}
                             onSelectMove={handleBattleCardMoveSelect}
+                            onWipeBattle={handleBattleCardWipe}
                             previousBattleKey={previousBattleKey}
                             starter={run.starter}
                             variant={game.pokemonAssetFolder ?? game.version}

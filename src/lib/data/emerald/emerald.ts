@@ -14,11 +14,7 @@ import WALLACE from '@/lib/data/emerald/splits/wallace';
 import WATTSON from '@/lib/data/emerald/splits/wattson';
 import WINONA from '@/lib/data/emerald/splits/winona';
 import { EMERALD_MOVE_AI } from '@/lib/data/move-ai/emerald';
-import {
-    BadgeAssetFolder,
-    GameVersionGroup,
-    TrainerAssetFolder,
-} from '@/lib/static/enums';
+import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 
 const EMERALD: Game = {
@@ -28,10 +24,9 @@ const EMERALD: Game = {
     version: GameVersionGroup.Emerald,
     dataSource: VANILLA_DATA_SOURCE,
     badgeAssetFolder: BadgeAssetFolder.Emerald,
-    trainerAssetFolder: TrainerAssetFolder.Emerald,
     genders: {
-        male: '/trainers/emerald/brendan.png',
-        female: '/trainers/emerald/may.png',
+        male: 'pkmn-trainer-brendan',
+        female: 'pkmn-trainer-may',
     },
     locations: LOCATIONS,
     starters: ['treecko', 'torchic', 'mudkip'],

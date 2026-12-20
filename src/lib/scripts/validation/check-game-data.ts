@@ -1,3 +1,4 @@
+import fs from 'fs';
 import path from 'path';
 import { TRAINER_CLASSES } from '@/lib/data/trainer-classes';
 import {
@@ -24,6 +25,7 @@ import {
     LocationItem,
     MapTransition,
     MethodSplit,
+    TrainerAppearance,
 } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 
@@ -110,25 +112,102 @@ const checkSplitNames = (game: Game): string[] => {
     return [...battleViolations, ...methodViolations];
 };
 
-const getTrainerClasses = (trainer: BattleTrainer): string[] => [
-    trainer.trainerClass,
-    ...trainer.teams.flatMap((team) => team.trainerClass ?? []),
+// Violations for one trainer's appearance: its class exists, its gender
+// matches the class's sprites (required exactly when the class has male and
+// female art), and it has a back sprite when needsBack (front and overworld
+// are required by the type).
+const checkAppearance = (
+    game: Game,
+    label: string,
+    appearance: TrainerAppearance,
+    needsBack: boolean
+): string[] => {
+    const { trainerClass, trainerGender } = appearance;
+    if (!(trainerClass in TRAINER_CLASSES)) {
+        return [`${label}: unknown trainer class "${trainerClass}"`];
+    }
+    const trainer = TRAINER_CLASSES[trainerClass][game.version];
+    if (!trainer) {
+        return [`${label}: "${trainerClass}" has no entry for ${game.name}`];
+    }
+
+    const isGendered = !('default' in trainer.sprites);
+    if (isGendered && !trainerGender) {
+        return [`${label}: "${trainerClass}" needs a trainerGender`];
+    }
+    if (!isGendered && trainerGender) {
+        return [`${label}: "${trainerClass}" has no gendered sprites`];
+    }
+
+    const sprite = trainer.sprites[trainerGender ?? 'default'];
+    if (!sprite) {
+        return [`${label}: "${trainerClass}" has no ${trainerGender} sprite`];
+    }
+
+    return needsBack && !sprite.back
+        ? [`${label}: "${trainerClass}" has no back sprite`]
+        : [];
+};
+
+// Violations for every sprite path game's catalog entries define that isn't a
+// file under public/.
+const checkSpriteFiles = (game: Game): string[] =>
+    Object.entries(TRAINER_CLASSES).flatMap(([slug, trainerClass]) =>
+        Object.values(trainerClass[game.version]?.sprites ?? {})
+            .flatMap((sprite) => Object.values(sprite))
+            .filter((file) => !fs.existsSync(path.join('public', file)))
+            .map((file) => `trainer class ${slug}: missing sprite "${file}"`)
+    );
+
+// Violations for trainer's own appearance (needing a back sprite when
+// needsBack) and each team's override (never a tag partner).
+const checkTrainer = (
+    game: Game,
+    label: string,
+    trainer: BattleTrainer,
+    needsBack: boolean
+): string[] => [
+    ...checkAppearance(game, label, trainer, needsBack),
+    ...trainer.teams.flatMap((team) =>
+        team.trainerOverride
+            ? checkAppearance(game, label, team.trainerOverride, false)
+            : []
+    ),
 ];
 
-const checkTrainerClasses = (game: Game): string[] =>
-    Object.entries(game.battles).flatMap(([key, battle]) =>
-        [
-            ...getTrainerClasses(battle),
-            ...(battle.secondTrainer
-                ? getTrainerClasses(battle.secondTrainer)
-                : []),
-        ]
-            .filter((trainerClass) => !(trainerClass in TRAINER_CLASSES))
-            .map(
-                (trainerClass) =>
-                    `battle ${key}: unknown trainer class "${trainerClass}"`
-            )
+const checkTrainerClasses = (game: Game): string[] => {
+    const tagPartnerKeys = new Set(
+        game.locations
+            .flatMap((location) => [location, ...(location.subareas ?? [])])
+            .flatMap((area) => area.tagPartner ?? [])
+            .map((tagPartner) => tagPartner.battleKey)
     );
+
+    const battleViolations = Object.entries(game.battles).flatMap(
+        ([key, battle]) => {
+            const label = `battle ${key}`;
+            const needsBack = tagPartnerKeys.has(key);
+
+            return [
+                ...checkTrainer(game, label, battle, needsBack),
+                ...(battle.secondTrainer
+                    ? checkTrainer(game, label, battle.secondTrainer, false)
+                    : []),
+            ];
+        }
+    );
+
+    const protagonistViolations = Object.entries(game.genders).flatMap(
+        ([gender, trainerClass]) =>
+            checkAppearance(game, `genders.${gender}`, { trainerClass }, false)
+    );
+
+    return [
+        ...checkSpriteFiles(game),
+        ...battleViolations,
+        ...protagonistViolations,
+    ];
+};
 
 const CATEGORY_METADATA = [
     BattleMetadata.Required,

@@ -27,6 +27,25 @@
             }
         }
 
+        .trainer-sprites {
+            align-items: center;
+            background: $background-light;
+            border: 1px solid $border-subtle;
+            display: flex;
+            flex-shrink: 0;
+            gap: 0;
+            height: 2.75rem;
+            justify-content: center;
+            min-width: 2.75rem;
+            padding: 0 0.25rem;
+
+            .trainer-sprite {
+                height: 2rem;
+                image-rendering: pixelated;
+                width: 2rem;
+            }
+        }
+
         .trainer-header {
             align-items: center;
             background: $background-light;
@@ -127,6 +146,22 @@
 
         .notes-button {
             border-radius: 0 0.25rem 0 0;
+        }
+
+        // The nav arrows are the outermost items, so they take the corners.
+        &--select {
+            .badge,
+            .notes-button {
+                border-radius: 0;
+            }
+
+            .nav-button--previous {
+                border-radius: 0.25rem 0 0;
+            }
+
+            .nav-button--next {
+                border-radius: 0 0.25rem 0 0;
+            }
         }
     }
 
