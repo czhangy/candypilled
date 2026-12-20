@@ -29,7 +29,6 @@ type BattleCardProps = (
           onSelectMove: (slug: string) => void;
           onSelectSpecies: (species: string) => void;
           onSelectTrainer?: (battleKey: string) => void;
-          onWipeBattle?: (battleKey: string) => void;
       }
     | {
           mode: 'select';
@@ -45,6 +44,7 @@ type BattleCardProps = (
     game: Game;
     generation: number;
     isTagPartner?: boolean;
+    onWipeBattle?: (battleKey: string) => void;
     starter: string;
     variant: string;
     version: string;
@@ -55,6 +55,7 @@ const BattleCard: React.FC<BattleCardProps> = ({
     game,
     generation,
     isTagPartner,
+    onWipeBattle,
     starter,
     variant,
     version,
@@ -170,9 +171,7 @@ const BattleCard: React.FC<BattleCardProps> = ({
     };
 
     const handleWipeConfirm = (): void => {
-        if (rest.mode !== 'link') return;
-
-        rest.onWipeBattle?.(BattleHelpers.getBattleKey(battle));
+        onWipeBattle?.(BattleHelpers.getBattleKey(battle));
     };
 
     // -------------------------------------------------------------------------
@@ -181,16 +180,14 @@ const BattleCard: React.FC<BattleCardProps> = ({
 
     return (
         <div className={styles['battle-card']}>
-            <div className={styles['top-row']}>
-                <Tooltip
-                    className={styles.badge}
-                    position="left"
-                    text={`${splitName} Split`}
-                >
-                    <div className={styles['badge-image']}>
-                        <Image alt="" fill sizes="1.5rem" src={badge} />
-                    </div>
-                </Tooltip>
+            <div
+                className={[
+                    styles['top-row'],
+                    rest.mode === 'select' && styles['top-row--select'],
+                ]
+                    .filter(Boolean)
+                    .join(' ')}
+            >
                 {rest.mode === 'select' && (
                     <button
                         aria-label="Previous required battle"
@@ -205,6 +202,30 @@ const BattleCard: React.FC<BattleCardProps> = ({
                         <ChevronIcon />
                     </button>
                 )}
+                <Tooltip
+                    className={styles.badge}
+                    position="left"
+                    text={`${splitName} Split`}
+                >
+                    <div className={styles['badge-image']}>
+                        <Image alt="" fill sizes="1.5rem" src={badge} />
+                    </div>
+                </Tooltip>
+                <div className={styles['trainer-sprites']}>
+                    {teamGroups.map((group, groupIndex) => (
+                        <Image
+                            alt=""
+                            className={styles['trainer-sprite']}
+                            height={32}
+                            key={`${group.trainerClass}-${group.name}-${groupIndex}`}
+                            src={TrainerHelpers.getOverworldSprite(
+                                group,
+                                game.version
+                            )}
+                            width={32}
+                        />
+                    ))}
+                </div>
                 <div className={styles['trainer-header']}>
                     {rest.mode === 'link' && rest.onSelectTrainer ? (
                         <button
@@ -224,21 +245,7 @@ const BattleCard: React.FC<BattleCardProps> = ({
                         </span>
                     )}
                 </div>
-                {rest.mode === 'select' && (
-                    <button
-                        aria-label="Next required battle"
-                        className={[
-                            styles['nav-button'],
-                            styles['nav-button--next'],
-                        ].join(' ')}
-                        disabled={!rest.nextBattleKey}
-                        onClick={handleNextBattleClick}
-                        type="button"
-                    >
-                        <ChevronIcon />
-                    </button>
-                )}
-                {rest.mode === 'link' && rest.onWipeBattle && (
+                {onWipeBattle && (
                     <Tooltip position="center" text="Wipe">
                         <button
                             aria-label="Wipe"
@@ -260,6 +267,20 @@ const BattleCard: React.FC<BattleCardProps> = ({
                         <EditIcon />
                     </button>
                 </Tooltip>
+                {rest.mode === 'select' && (
+                    <button
+                        aria-label="Next required battle"
+                        className={[
+                            styles['nav-button'],
+                            styles['nav-button--next'],
+                        ].join(' ')}
+                        disabled={!rest.nextBattleKey}
+                        onClick={handleNextBattleClick}
+                        type="button"
+                    >
+                        <ChevronIcon />
+                    </button>
+                )}
             </div>
             {isNotesModalOpen && (
                 <BattleNotesModal

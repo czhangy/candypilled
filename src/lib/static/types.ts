@@ -283,8 +283,9 @@ export type TrainerSprite = {
     back?: string;
     // Battle front sprite.
     front: string;
-    // The small map sprite, for a class that can be the run's protagonist.
-    overworld?: string;
+    // The small map sprite, shown beside the trainer's name on battle cards
+    // and for a run's protagonist.
+    overworld: string;
 };
 
 // A trainer class as one game defines it: the label that game shows and its

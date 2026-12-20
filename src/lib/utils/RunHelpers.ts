@@ -1,6 +1,8 @@
 import { GameName } from '@/lib/static/enums';
 import { CaughtPokemon, Game, Run } from '@/lib/static/types';
 import LocalStorageHelpers from '@/lib/utils/LocalStorageHelpers';
+import NotesHelpers from '@/lib/utils/NotesHelpers';
+import PersonalBestHelpers from '@/lib/utils/PersonalBestHelpers';
 import StringHelpers from '@/lib/utils/StringHelpers';
 
 type GameNameRun = {
@@ -151,6 +153,19 @@ export default class RunHelpers {
         LocalStorageHelpers.setItem(RunHelpers.STORAGE_KEY, stored);
 
         RunHelpers.notifyListeners();
+    }
+
+    /** Records a wipe against battleKey: the battle's wipe note, a personal-best candidate for run's gender, and the run's wipe flag. */
+    static async recordWipe(
+        game: Game,
+        run: Run,
+        battleKey: string
+    ): Promise<void> {
+        await NotesHelpers.recordWipe(game, battleKey);
+        await PersonalBestHelpers.considerCandidate(game, run.gender, {
+            battleKey,
+        });
+        await RunHelpers.saveRun(game, { ...run, wipe: true });
     }
 
     /** Deletes the stored run for game and notifies subscribers. */

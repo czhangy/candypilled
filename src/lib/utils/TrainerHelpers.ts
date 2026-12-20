@@ -41,16 +41,12 @@ export default class TrainerHelpers {
         return back;
     }
 
-    /** The overworld sprite path for trainer (a run's protagonist) in version's game. Throws if the class has no overworld sprite there. */
+    /** The overworld sprite path for trainer in version's game. */
     static getOverworldSprite(
         trainer: TrainerAppearance,
         version: GameVersionGroup
     ): string {
-        const { overworld } = TrainerHelpers.getSprite(trainer, version);
-        if (!overworld) {
-            throw new Error(`${trainer.trainerClass} has no overworld sprite`);
-        }
-        return overworld;
+        return TrainerHelpers.getSprite(trainer, version).overworld;
     }
 
     // -------------------------------------------------------------------------

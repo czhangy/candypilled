@@ -26,7 +26,6 @@ import {
     MapTransition,
     MethodSplit,
     TrainerAppearance,
-    TrainerSprite,
 } from '@/lib/static/types';
 import BattleHelpers from '@/lib/utils/BattleHelpers';
 
@@ -113,16 +112,15 @@ const checkSplitNames = (game: Game): string[] => {
     return [...battleViolations, ...methodViolations];
 };
 
-type SpriteRole = keyof TrainerSprite;
-
 // Violations for one trainer's appearance: its class exists, its gender
 // matches the class's sprites (required exactly when the class has male and
-// female art), and each sprite role in roles is defined for the game.
+// female art), and it has a back sprite when needsBack (front and overworld
+// are required by the type).
 const checkAppearance = (
     game: Game,
     label: string,
     appearance: TrainerAppearance,
-    roles: SpriteRole[]
+    needsBack: boolean
 ): string[] => {
     const { trainerClass, trainerGender } = appearance;
     if (!(trainerClass in TRAINER_CLASSES)) {
@@ -146,11 +144,9 @@ const checkAppearance = (
         return [`${label}: "${trainerClass}" has no ${trainerGender} sprite`];
     }
 
-    return roles.flatMap((role) =>
-        sprite[role]
-            ? []
-            : [`${label}: "${trainerClass}" has no ${role} sprite`]
-    );
+    return needsBack && !sprite.back
+        ? [`${label}: "${trainerClass}" has no back sprite`]
+        : [];
 };
 
 // Violations for every sprite path game's catalog entries define that isn't a
@@ -163,18 +159,18 @@ const checkSpriteFiles = (game: Game): string[] =>
             .map((file) => `trainer class ${slug}: missing sprite "${file}"`)
     );
 
-// Violations for trainer's own appearance (needing primaryRoles) and each
-// team's override (a trainer shown only as a front sprite).
+// Violations for trainer's own appearance (needing a back sprite when
+// needsBack) and each team's override (never a tag partner).
 const checkTrainer = (
     game: Game,
     label: string,
     trainer: BattleTrainer,
-    primaryRoles: SpriteRole[]
+    needsBack: boolean
 ): string[] => [
-    ...checkAppearance(game, label, trainer, primaryRoles),
+    ...checkAppearance(game, label, trainer, needsBack),
     ...trainer.teams.flatMap((team) =>
         team.trainerOverride
-            ? checkAppearance(game, label, team.trainerOverride, ['front'])
+            ? checkAppearance(game, label, team.trainerOverride, false)
             : []
     ),
 ];
@@ -190,14 +186,12 @@ const checkTrainerClasses = (game: Game): string[] => {
     const battleViolations = Object.entries(game.battles).flatMap(
         ([key, battle]) => {
             const label = `battle ${key}`;
-            const primaryRoles: SpriteRole[] = tagPartnerKeys.has(key)
-                ? ['front', 'back']
-                : ['front'];
+            const needsBack = tagPartnerKeys.has(key);
 
             return [
-                ...checkTrainer(game, label, battle, primaryRoles),
+                ...checkTrainer(game, label, battle, needsBack),
                 ...(battle.secondTrainer
-                    ? checkTrainer(game, label, battle.secondTrainer, ['front'])
+                    ? checkTrainer(game, label, battle.secondTrainer, false)
                     : []),
             ];
         }
@@ -205,10 +199,7 @@ const checkTrainerClasses = (game: Game): string[] => {
 
     const protagonistViolations = Object.entries(game.genders).flatMap(
         ([gender, trainerClass]) =>
-            checkAppearance(game, `genders.${gender}`, { trainerClass }, [
-                'front',
-                'overworld',
-            ])
+            checkAppearance(game, `genders.${gender}`, { trainerClass }, false)
     );
 
     return [

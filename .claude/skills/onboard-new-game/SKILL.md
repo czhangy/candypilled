@@ -100,7 +100,7 @@ Battles are the core of the data, and the part most likely to differ between gam
 
 ## 10. Trainer classes
 
-The app shows each trainer through its class: a display name and sprites (front, plus back for tag partners and overworld for map markers) that can differ per game and per gender. `src/lib/data/trainer-classes.ts` and its header comment define the catalog's structure and the sprite file layout. Follow them, and read `check:data` for what a battle and a protagonist need.
+The app shows each trainer through its class: a display name and sprites that can differ per game and per gender. Every sprite entry needs a front (battle art) and an overworld sprite (shown beside the trainer's name on the battle card and for protagonists), and a tag partner also needs a back. `src/lib/data/trainer-classes.ts` and its header comment define the catalog's structure and the sprite file layout. Follow them, and read `check:data` for what a battle and a protagonist need.
 
 - Do this once the battles are written, so the classes are exactly the ones battles use. List them from the battles and from the game's own trainer data. Reuse an existing class when it is the same class under another name, and add the game's own entry with the name and art this game uses.
 - Compare sprites by decoded pixels, not file bytes, to find which games genuinely share art. Whether this game's art matches an existing one is something you determine, not assume.
