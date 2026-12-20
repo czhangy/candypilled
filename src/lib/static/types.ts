@@ -661,6 +661,7 @@ export type LocationItem = FieldItem | NpcItem | BattleRewardItem;
 // the subarea, e.g. "Route 201 (North)".
 export type ItemLocation = {
     count: number;
+    isSold: boolean;
     locationName: string;
     name: string;
 };
