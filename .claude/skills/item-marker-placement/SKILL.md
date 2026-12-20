@@ -5,7 +5,7 @@ description: Mark a game's obtainable items on its location maps (ground and hid
 
 # Item markers
 
-Every item the player can get without paying a currency is a marker on a map. This skill is the whole process: what to mark, which kind it is, where it goes, and how to check it.
+Every item the player can get without paying a currency is a marker on a map. This skill covers what to mark, which kind it is, where it goes and how to check it. The data model and the display rules are the app's; what counts as an item source, and how the game stores it, are properties of the game you're onboarding. Find them in its own data instead of assuming another game's.
 
 Items live in `items: LocationItem[]` on a `Location` (when it has one map) or on each `Subarea` (`src/lib/static/types.ts`). They are data only; never change a component for a game. They carry no split.
 
@@ -26,19 +26,21 @@ Items live in `items: LocationItem[]` on a `Location` (when it has one map) or o
 
 ## What to mark
 
-| Source in the game's data                      | Marker                                                                                                                                                          |
-| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Visible item pickups (map objects)             | `FieldItem`, `hidden: false`                                                                                                                                    |
-| Hidden items (background or signpost events)   | `FieldItem`, `hidden: true`                                                                                                                                     |
-| Plants the player harvests (berry trees, etc.) | One `FieldItem` per plant stocked at a new game, `count` = its unwatered minimum. Scan every map for them, not just a few; patches sit on routes and some towns |
-| One-time NPC gifts                             | `NpcItem`                                                                                                                                                       |
-| Items given for winning a battle               | `BattleRewardItem`                                                                                                                                              |
+Starting policy, from earlier games. Check each row against this game's mechanics (it may have item sources that fit no row, or none of some), propose the policy to the user, and follow their decision.
 
-Gifts are scripted, so search both each map's own scripts and the shared script files that several maps call.
+| Source in the game's data                    | Marker                                                                                                                                                        |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Visible item pickups (map objects)           | `FieldItem`, `hidden: false`                                                                                                                                  |
+| Hidden items (background or signpost events) | `FieldItem`, `hidden: true`                                                                                                                                   |
+| Plants or growables the player harvests      | One `FieldItem` per plant that exists at a new game, `count` = what it yields without care. Find how the game stocks them, and scan every map, not just a few |
+| One-time NPC gifts                           | `NpcItem`                                                                                                                                                     |
+| Items given for winning a battle             | `BattleRewardItem`                                                                                                                                            |
 
-**Who hands a gift over.** Never pick the NPC from where the gift's bytes sit in the script file: an entry can jump into code stored elsewhere. Follow the jumps and calls from each object's script entry to find the entries that reach the gift, and read the dialogue those entries show to confirm the speaker. A gift reached only from a scene triggered by a map event belongs to the object the scene moves or addresses. A gift given right after a placed trainer's battle is a `BattleRewardItem`, not an `NpcItem`. When more than one NPC could be the giver, list the candidates and ask.
+Find how this game scripts gifts and where those scripts live; they may be per map, shared by several maps, or both. Search all of them.
 
-**Leave out**, unless the user says otherwise:
+**Who hands a gift over.** Never pick the NPC from where the gift sits in the game's data: an entry can jump into code stored elsewhere. Follow the script's jumps and calls from each object's entry to find the ones that reach the gift, and read the dialogue to confirm the speaker. A gift reached only from a scene triggered by a map event belongs to the object the scene moves or addresses. A gift given right after a placed trainer's battle is a `BattleRewardItem`, not an `NpcItem`. When more than one NPC could be the giver, list the candidates and ask.
+
+**Left out** in earlier games, which is a precedent to propose and not a rule:
 
 - Daily, random or repeatable free gifts, including NPCs who hand out a new plant item each day.
 - Empty planting plots.
@@ -79,7 +81,7 @@ A script that finds the tile's surroundings in the app's image (render the game'
 Captures often lack a pickup already collected, a plant not yet grown or an NPC who has left.
 
 - Keep the correct kind and position anyway. Never turn an undrawn NPC into a ground chip. When the giver is spawned by a script and has no object in the map data, take the position from a recapture that draws them, or ask; never guess a tile.
-- **Berry patches are expected to be empty on the map.** Every stocked patch still gets its marker on the soil plot, and a map showing bare soil or a pot is correct. Don't flag it for recapture or skip the patch for having no tree. Only a rendered tree (Mirage Island) is unusual.
+- **A growable's spot may look empty on the map** (bare soil, an empty pot). It still gets its marker if the game stocks it. Don't flag it for recapture or skip it because nothing is drawn; confirm with the user if you're unsure how this game renders them.
 - List every undrawn NPC, pickup and plant for the user so they can recapture the map.
 - A recapture must come from the same game, not a sister version that draws the place differently.
 - When a recaptured image changes size or crop, every `x`/`y` on it is stale: recompute its items, battles and transitions, and check them on the image. Re-render every marker over the new image, even when the size did not change.
@@ -93,17 +95,19 @@ Every slug needs all three, added by hand:
 2. An entry in `src/lib/data/raw/items.json`, shaped like its neighbours. `introducedInGeneration` and `valuesByGeneration` must cover the game's generation. The `category` decides whether it is listed in the Items tab (`ItemHelpers.HIDDEN_CATEGORIES`).
 3. A 30×30 sprite at `public/items/<slug>.png`, made from the game's own item icons. Tell the user about any you can't source.
 
-**TMs and HMs** use the move's slug. Their sprite path decides both the disc color and the "TM" or "HM" label, so check each machine against this game: which moves are TMs and which are HMs, and each move's type, differ between games. `items.json` is shared and vanilla. A difference between generations goes in `valuesByGeneration[].sprite`; a hack's difference goes in its own `items.ts` overrides, wired into its data source.
+Before adding one, check whether the item already exists under another name, since games rename items.
+
+**TMs and HMs** use the move's slug. Their sprite path decides both the disc color and the "TM" or "HM" label, so check each machine against this game, since which moves are machines, whether each is a TM or an HM, and each move's type all vary between games (and whether the game has them at all). `items.json` is shared and vanilla. A difference between generations goes in `valuesByGeneration[].sprite`; a hack's difference goes in its own `items.ts` overrides, wired into its data source.
 
 ## Source data
 
 Use the game's own data, never memory or another game.
 
-- **Decomp:** the map event files (objects and background events), map and shared scripts, the item pickup table and the new-game script that stocks plants.
+- **A decomp or dump:** find where it keeps map objects and hidden events, the scripts that give items, the item pickup definitions, and whatever stocks plants. Locations and formats differ per game.
 - **No decomp, or a hack:** the hack's own map data or documentation. The base game's items don't apply to a hack. Ask the user for whatever the source doesn't give, including positions and subareas.
 - **Variant group:** check every version's data before sharing a marker, and don't miss version-exclusive locations, which aren't in the shared `locations.ts`.
-- **Reusing another game's coordinates:** only when the images share size and origin. Back-solve the origin from that game's known markers and diff the images before copying any x/y. Similar maps often differ by a few sprites or a row, so re-measure each game's markers.
-- **Placeholder values:** the data can hold values the game never uses (prices of items nobody sells, for example). Never take them as real. Ask the user for the true value.
+- **Reusing another game's coordinates:** only when the images share size and origin, which you must verify by back-solving the origin from known markers and diffing the images. Similar maps often differ by a few sprites or a row, so re-measure each game's markers.
+- **Placeholder values:** data can hold values the game never uses. Never take them as real; ask the user for the true value.
 
 ## Workflow
 

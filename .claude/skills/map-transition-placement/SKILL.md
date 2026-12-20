@@ -5,7 +5,7 @@ description: Place a game's map transitions (the clickable boxes and edge strips
 
 # Map transitions
 
-A map transition is a clickable marker on a map image that navigates to another `Location` (or `Subarea`). Every game needs a complete, consistent set. This skill is the whole process: what to mark, what it looks like, where it goes, and how to check it.
+A map transition is a clickable marker on a map image that navigates to another `Location` (or `Subarea`). Every game needs a complete, consistent set. The marker kinds, sizes and display rules below are the app's. Which links exist and how the game stores them are the new game's, and you find them in its own data.
 
 Transitions live in `transitions: MapTransition[]` on a `Location` (when it has one map) or on each `Subarea` (`src/lib/static/types.ts`). They are data only; never change a component for a game.
 
@@ -56,7 +56,7 @@ When two warps share one spot (two destinations from the same dock or pair of do
 Place every box from the image, never from a tile coordinate alone. Decomp warp tiles are the right tile but often several pixels off the visible graphic (a door tile is one tile of a wider doorway; a cave mouth is drawn above or below its tile).
 
 1. **Know which links exist and where they lead** from the game's data (below). That tells you the set of boxes and their destinations. It does not give final positions.
-2. **Get a candidate pixel** from the tile and the image origin (`px = (tile - originTile) * 16 + 8` for 16 px tiles; origins and calibration are as in the `battle-marker-placement` skill). For an image stitched from several rooms, find each piece's origin from a landmark you can match (a mat, a door) instead of assuming one.
+2. **Get a candidate pixel** from the tile and the image origin, using the tile size and offsets you derived for this game (origins and calibration are as in the `battle-marker-placement` skill). For an image stitched from several rooms, find each piece's origin from a landmark you can match (a mat, a door) instead of assuming one.
 3. **Render a zoomed crop around every candidate** (about 80×80 px at 5×) with the box outline and a crosshair at its center.
 4. **Center the box on the graphic.** The target is the whole doorway, arch, stair, ladder, hole, mat or mouth, not one part of it. Measure instead of eyeballing when it is close: find the dark mouth's bounding box, the mat's lip, the door frame, and use their center. Beware measurements that pick up neighbouring pixels (windows, roofs, sand) and sanity-check them against the crop.
 5. **Re-render and look again.** Adjust only by measured amounts; large nudges overshoot. If the user says one is a little high or low, move it by a fraction of the last move, not another full step.
@@ -64,15 +64,16 @@ Place every box from the image, never from a tile coordinate alone. Decomp warp 
 
 ## Source data, and how games differ
 
-Onboard from the game's own warp and connection data, never from memory or another game.
+Onboard from the game's own warp and connection data, never from memory or another game. Work out from this game's data:
 
-- **Decomp with per-map warp lists** (JSON or text event files with warp tile, destination map and warp id, as in the Gen 3 decomps): warps are doors, stairs, ladders, holes and cave mouths. `connections` (or map-matrix adjacency) are seamless edges: those become strips. Read the destination's warp id to learn which of its warps is the matching entrance.
-- **Decomp or dump with binary zone/event files** (Gen 4 style): a zone's warps list tile, destination map id and anchor. Seamless edges come from the overworld matrix: two chunks adjacent in the matrix are connected with no warp. Gatehouses appear as warps between an outdoor map and a small interior; treat the pair of warps as one border crossing between the two outdoor maps.
-- **No decomp, or a hack:** use the hack's own tracker or map data, then the images and the user. Ask before inferring any link.
-- Map each decomp map name to an app `Location` or `Subarea` once (a table in your scratch notes), including multi-map locations (several rooms or floors drawn as one image, a pre/post-event pair of images, a mountainside with several levels).
-- **Variant maps** (before and after an event, or one image per rival or gender): a link from elsewhere points at one of them (normally the earlier one). The later variant can link out but cannot be linked back to; that single `check:data` warning is expected.
+- **What a link looks like.** Games store warps (doors, stairs, ladders, holes, cave mouths) and seamless edges differently: per-map warp lists, event files, or an overworld matrix. Find out which this game uses, how a warp names its destination, and how to find the matching entrance on the other side. Seamless edges become strips; warps become boxes.
+- **Pairs that stand for one crossing.** Some games model a gatehouse or tunnel as two warps through a small interior. Decide from the data whether two warps are one crossing between two outdoor maps.
+- **No source, or a hack:** use the hack's own tracker or map data, then the images and the user. Ask before inferring any link.
+- Map each source map name to an app `Location` or `Subarea` once (a table in your scratch notes), including places drawn across several maps or one map split into several images (pre/post-event pairs, levels).
+- **Variant maps** (before and after an event, or one image per rival or gender): a link from elsewhere points at one of them (normally the earlier). The later variant can link out but cannot be linked back to; that single `check:data` warning is expected.
 - **Per-game differences inside a variant group:** give a marker a `game` field only when the destination or position truly differs; otherwise keep one marker.
 - A cropped interior image has no recoverable tile origin: place from the image, not the tile.
+- Record the sources and the format you found in the working notes (`ONBOARDING.md`, deleted at the end of onboarding).
 
 ## Reciprocals
 

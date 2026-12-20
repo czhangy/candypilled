@@ -2994,19 +2994,28 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Youngster',
             sprites: {
-                default: { front: '/trainers/youngster/front.dppt.png' },
+                default: {
+                    front: '/trainers/youngster/front.dppt.png',
+                    overworld: '/trainers/youngster/overworld.dppt.png',
+                },
             },
         },
         [GameVersionGroup.Platinum]: {
             displayName: 'Youngster',
             sprites: {
-                default: { front: '/trainers/youngster/front.dppt.png' },
+                default: {
+                    front: '/trainers/youngster/front.dppt.png',
+                    overworld: '/trainers/youngster/overworld.dppt.png',
+                },
             },
         },
         [GameVersionGroup.RenegadePlatinum]: {
             displayName: 'Youngster',
             sprites: {
-                default: { front: '/trainers/youngster/front.dppt.png' },
+                default: {
+                    front: '/trainers/youngster/front.dppt.png',
+                    overworld: '/trainers/youngster/overworld.dppt.png',
+                },
             },
         },
     },
