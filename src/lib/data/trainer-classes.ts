@@ -24,15 +24,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Cooltrainer',
             sprites: {
-                male: { front: '/trainers/ace-trainer/front-male.rse.png' },
-                female: { front: '/trainers/ace-trainer/front-female.rse.png' },
+                male: {
+                    front: '/trainers/ace-trainer/front-male.rse.png',
+                    overworld: '/trainers/ace-trainer/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/ace-trainer/front-female.rse.png',
+                    overworld: '/trainers/ace-trainer/overworld-female.rs.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Cooltrainer',
             sprites: {
-                male: { front: '/trainers/ace-trainer/front-male.rse.png' },
-                female: { front: '/trainers/ace-trainer/front-female.rse.png' },
+                male: {
+                    front: '/trainers/ace-trainer/front-male.rse.png',
+                    overworld: '/trainers/ace-trainer/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/ace-trainer/front-female.rse.png',
+                    overworld: '/trainers/ace-trainer/overworld-female.e.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -101,31 +113,61 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'aqua-admin-matt': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Aqua Admin',
-            sprites: { default: { front: '/trainers/matt/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/matt/front.rse.png',
+                    overworld: '/trainers/matt/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Aqua Admin',
-            sprites: { default: { front: '/trainers/matt/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/matt/front.rse.png',
+                    overworld: '/trainers/matt/overworld.e.png',
+                },
+            },
         },
     },
     'aqua-admin-shelly': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Aqua Admin',
-            sprites: { default: { front: '/trainers/shelly/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/shelly/front.rse.png',
+                    overworld: '/trainers/shelly/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Aqua Admin',
-            sprites: { default: { front: '/trainers/shelly/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/shelly/front.rse.png',
+                    overworld: '/trainers/shelly/overworld.e.png',
+                },
+            },
         },
     },
     'aqua-leader-archie': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Aqua Leader',
-            sprites: { default: { front: '/trainers/archie/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/archie/front.rse.png',
+                    overworld: '/trainers/archie/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Aqua Leader',
-            sprites: { default: { front: '/trainers/archie/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/archie/front.rse.png',
+                    overworld: '/trainers/archie/overworld.rse.png',
+                },
+            },
         },
     },
     'arcade-star-dahlia': {
@@ -142,13 +184,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Aroma Lady',
             sprites: {
-                default: { front: '/trainers/aroma-lady/front.rse.png' },
+                default: {
+                    front: '/trainers/aroma-lady/front.rse.png',
+                    overworld: '/trainers/aroma-lady/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Aroma Lady',
             sprites: {
-                default: { front: '/trainers/aroma-lady/front.rse.png' },
+                default: {
+                    front: '/trainers/aroma-lady/front.rse.png',
+                    overworld: '/trainers/aroma-lady/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -188,13 +236,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Battle Girl',
             sprites: {
-                default: { front: '/trainers/battle-girl/front.rse.png' },
+                default: {
+                    front: '/trainers/battle-girl/front.rse.png',
+                    overworld: '/trainers/battle-girl/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Battle Girl',
             sprites: {
-                default: { front: '/trainers/battle-girl/front.rse.png' },
+                default: {
+                    front: '/trainers/battle-girl/front.rse.png',
+                    overworld: '/trainers/battle-girl/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -219,11 +273,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     beauty: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Beauty',
-            sprites: { default: { front: '/trainers/beauty/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/beauty/front.rse.png',
+                    overworld: '/trainers/beauty/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Beauty',
-            sprites: { default: { front: '/trainers/beauty/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/beauty/front.rse.png',
+                    overworld: '/trainers/beauty/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Beauty',
@@ -262,13 +326,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Bird Keeper',
             sprites: {
-                default: { front: '/trainers/bird-keeper/front.rse.png' },
+                default: {
+                    front: '/trainers/bird-keeper/front.rse.png',
+                    overworld: '/trainers/bird-keeper/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Bird Keeper',
             sprites: {
-                default: { front: '/trainers/bird-keeper/front.rse.png' },
+                default: {
+                    front: '/trainers/bird-keeper/front.rse.png',
+                    overworld: '/trainers/bird-keeper/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -294,13 +364,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Black Belt',
             sprites: {
-                default: { front: '/trainers/black-belt/front.rse.png' },
+                default: {
+                    front: '/trainers/black-belt/front.rse.png',
+                    overworld: '/trainers/black-belt/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Black Belt',
             sprites: {
-                default: { front: '/trainers/black-belt/front.rse.png' },
+                default: {
+                    front: '/trainers/black-belt/front.rse.png',
+                    overworld: '/trainers/black-belt/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -326,13 +402,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Bug Catcher',
             sprites: {
-                default: { front: '/trainers/bug-catcher/front.rse.png' },
+                default: {
+                    front: '/trainers/bug-catcher/front.rse.png',
+                    overworld: '/trainers/bug-catcher/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Bug Catcher',
             sprites: {
-                default: { front: '/trainers/bug-catcher/front.rse.png' },
+                default: {
+                    front: '/trainers/bug-catcher/front.rse.png',
+                    overworld: '/trainers/bug-catcher/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -358,13 +440,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Bug Maniac',
             sprites: {
-                default: { front: '/trainers/bug-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/bug-maniac/front.rse.png',
+                    overworld: '/trainers/bug-maniac/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Bug Maniac',
             sprites: {
-                default: { front: '/trainers/bug-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/bug-maniac/front.rse.png',
+                    overworld: '/trainers/bug-maniac/overworld.rse.png',
+                },
             },
         },
     },
@@ -391,11 +479,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     camper: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Camper',
-            sprites: { default: { front: '/trainers/camper/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/camper/front.rse.png',
+                    overworld: '/trainers/camper/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Camper',
-            sprites: { default: { front: '/trainers/camper/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/camper/front.rse.png',
+                    overworld: '/trainers/camper/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Camper',
@@ -437,34 +535,60 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'champion-steven': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Champion',
-            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/steven/front.rse.png',
+                    overworld: '/trainers/steven/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Champion',
-            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/steven/front.rse.png',
+                    overworld: '/trainers/steven/overworld.rse.png',
+                },
+            },
         },
     },
     'champion-wallace': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Champion',
-            sprites: { default: { front: '/trainers/wallace/front.rs.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wallace/front.rs.png',
+                    overworld: '/trainers/wallace/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Champion',
-            sprites: { default: { front: '/trainers/wallace/front.e.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wallace/front.e.png',
+                    overworld: '/trainers/wallace/overworld.e.png',
+                },
+            },
         },
     },
     collector: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Collector',
             sprites: {
-                default: { front: '/trainers/collector/front.rse.png' },
+                default: {
+                    front: '/trainers/collector/front.rse.png',
+                    overworld: '/trainers/collector/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Collector',
             sprites: {
-                default: { front: '/trainers/collector/front.rse.png' },
+                default: {
+                    front: '/trainers/collector/front.rse.png',
+                    overworld: '/trainers/collector/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -589,13 +713,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Dragon Tamer',
             sprites: {
-                default: { front: '/trainers/dragon-tamer/front.rse.png' },
+                default: {
+                    front: '/trainers/dragon-tamer/front.rse.png',
+                    overworld: '/trainers/dragon-tamer/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Dragon Tamer',
             sprites: {
-                default: { front: '/trainers/dragon-tamer/front.rse.png' },
+                default: {
+                    front: '/trainers/dragon-tamer/front.rse.png',
+                    overworld: '/trainers/dragon-tamer/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -648,11 +778,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'elite-four-drake': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/drake/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/drake/front.rse.png',
+                    overworld: '/trainers/drake/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/drake/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/drake/front.rse.png',
+                    overworld: '/trainers/drake/overworld.rse.png',
+                },
+            },
         },
     },
     'elite-four-flint': {
@@ -672,11 +812,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'elite-four-glacia': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/glacia/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/glacia/front.rse.png',
+                    overworld: '/trainers/glacia/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/glacia/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/glacia/front.rse.png',
+                    overworld: '/trainers/glacia/overworld.rse.png',
+                },
+            },
         },
     },
     'elite-four-lucian': {
@@ -696,36 +846,68 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'elite-four-phoebe': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/phoebe/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/phoebe/front.rse.png',
+                    overworld: '/trainers/phoebe/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/phoebe/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/phoebe/front.rse.png',
+                    overworld: '/trainers/phoebe/overworld.rse.png',
+                },
+            },
         },
     },
     'elite-four-sidney': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/sidney/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/sidney/front.rse.png',
+                    overworld: '/trainers/sidney/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Elite Four',
-            sprites: { default: { front: '/trainers/sidney/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/sidney/front.rse.png',
+                    overworld: '/trainers/sidney/overworld.rse.png',
+                },
+            },
         },
     },
     expert: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Expert',
             sprites: {
-                male: { front: '/trainers/expert/front-male.rse.png' },
-                female: { front: '/trainers/expert/front-female.rse.png' },
+                male: {
+                    front: '/trainers/expert/front-male.rse.png',
+                    overworld: '/trainers/expert/overworld-male.rs.png',
+                },
+                female: {
+                    front: '/trainers/expert/front-female.rse.png',
+                    overworld: '/trainers/expert/overworld-female.rs.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Expert',
             sprites: {
-                male: { front: '/trainers/expert/front-male.rse.png' },
-                female: { front: '/trainers/expert/front-female.rse.png' },
+                male: {
+                    front: '/trainers/expert/front-male.rse.png',
+                    overworld: '/trainers/expert/overworld-male.e.png',
+                },
+                female: {
+                    front: '/trainers/expert/front-female.rse.png',
+                    overworld: '/trainers/expert/overworld-female.e.png',
+                },
             },
         },
     },
@@ -733,13 +915,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Fisherman',
             sprites: {
-                default: { front: '/trainers/fisherman/front.rse.png' },
+                default: {
+                    front: '/trainers/fisherman/front.rse.png',
+                    overworld: '/trainers/fisherman/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Fisherman',
             sprites: {
-                default: { front: '/trainers/fisherman/front.rse.png' },
+                default: {
+                    front: '/trainers/fisherman/front.rse.png',
+                    overworld: '/trainers/fisherman/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -808,13 +996,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Gentleman',
             sprites: {
-                default: { front: '/trainers/gentleman/front.rse.png' },
+                default: {
+                    front: '/trainers/gentleman/front.rse.png',
+                    overworld: '/trainers/gentleman/overworld.rs.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Gentleman',
             sprites: {
-                default: { front: '/trainers/gentleman/front.rse.png' },
+                default: {
+                    front: '/trainers/gentleman/front.rse.png',
+                    overworld: '/trainers/gentleman/overworld.e.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -840,13 +1034,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Guitarist',
             sprites: {
-                default: { front: '/trainers/guitarist/front.rse.png' },
+                default: {
+                    front: '/trainers/guitarist/front.rse.png',
+                    overworld: '/trainers/guitarist/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Guitarist',
             sprites: {
-                default: { front: '/trainers/guitarist/front.rse.png' },
+                default: {
+                    front: '/trainers/guitarist/front.rse.png',
+                    overworld: '/trainers/guitarist/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -872,24 +1072,40 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Hex Maniac',
             sprites: {
-                default: { front: '/trainers/hex-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/hex-maniac/front.rse.png',
+                    overworld: '/trainers/hex-maniac/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Hex Maniac',
             sprites: {
-                default: { front: '/trainers/hex-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/hex-maniac/front.rse.png',
+                    overworld: '/trainers/hex-maniac/overworld.rse.png',
+                },
             },
         },
     },
     hiker: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Hiker',
-            sprites: { default: { front: '/trainers/hiker/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/hiker/front.rse.png',
+                    overworld: '/trainers/hiker/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Hiker',
-            sprites: { default: { front: '/trainers/hiker/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/hiker/front.rse.png',
+                    overworld: '/trainers/hiker/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Hiker',
@@ -908,13 +1124,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Interviewer',
             sprites: {
-                default: { front: '/trainers/interviewers/front.rse.png' },
+                default: {
+                    front: '/trainers/interviewers/front.rse.png',
+                    overworld: '/trainers/interviewers/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Interviewer',
             sprites: {
-                default: { front: '/trainers/interviewers/front.rse.png' },
+                default: {
+                    front: '/trainers/interviewers/front.rse.png',
+                    overworld: '/trainers/interviewers/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Platinum]: {
@@ -947,21 +1169,41 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     kindler: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Kindler',
-            sprites: { default: { front: '/trainers/kindler/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/kindler/front.rse.png',
+                    overworld: '/trainers/kindler/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Kindler',
-            sprites: { default: { front: '/trainers/kindler/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/kindler/front.rse.png',
+                    overworld: '/trainers/kindler/overworld.rse.png',
+                },
+            },
         },
     },
     lady: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Lady',
-            sprites: { default: { front: '/trainers/lady/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/lady/front.rse.png',
+                    overworld: '/trainers/lady/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Lady',
-            sprites: { default: { front: '/trainers/lady/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/lady/front.rse.png',
+                    overworld: '/trainers/lady/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Lady',
@@ -979,11 +1221,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     lass: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Lass',
-            sprites: { default: { front: '/trainers/lass/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/lass/front.rse.png',
+                    overworld: '/trainers/lass/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Lass',
-            sprites: { default: { front: '/trainers/lass/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/lass/front.rse.png',
+                    overworld: '/trainers/lass/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Lass',
@@ -1001,11 +1253,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-brawly': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/brawly/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/brawly/front.rse.png',
+                    overworld: '/trainers/brawly/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/brawly/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/brawly/front.rse.png',
+                    overworld: '/trainers/brawly/overworld.e.png',
+                },
+            },
         },
     },
     'leader-byron': {
@@ -1053,11 +1315,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-flannery': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/flannery/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/flannery/front.rse.png',
+                    overworld: '/trainers/flannery/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/flannery/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/flannery/front.rse.png',
+                    overworld: '/trainers/flannery/overworld.e.png',
+                },
+            },
         },
     },
     'leader-gardenia': {
@@ -1077,7 +1349,12 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-juan': {
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/juan/front.e.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/juan/front.e.png',
+                    overworld: '/trainers/juan/overworld.e.png',
+                },
+            },
         },
     },
     'leader-maylene': {
@@ -1097,11 +1374,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-norman': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/norman/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/norman/front.rse.png',
+                    overworld: '/trainers/norman/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/norman/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/norman/front.rse.png',
+                    overworld: '/trainers/norman/overworld.rse.png',
+                },
+            },
         },
     },
     'leader-roark': {
@@ -1121,24 +1408,40 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-roxanne': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/roxanne/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/roxanne/front.rse.png',
+                    overworld: '/trainers/roxanne/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/roxanne/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/roxanne/front.rse.png',
+                    overworld: '/trainers/roxanne/overworld.rse.png',
+                },
+            },
         },
     },
     'leader-tate-and-liza': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
             sprites: {
-                default: { front: '/trainers/tate-and-liza/front.rse.png' },
+                default: {
+                    front: '/trainers/tate-and-liza/front.rse.png',
+                    overworld: '/trainers/tate-and-liza/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
             sprites: {
-                default: { front: '/trainers/tate-and-liza/front.rse.png' },
+                default: {
+                    front: '/trainers/tate-and-liza/front.rse.png',
+                    overworld: '/trainers/tate-and-liza/overworld.rse.png',
+                },
             },
         },
     },
@@ -1173,70 +1476,131 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'leader-wallace': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/wallace/front.rs.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wallace/front.rs.png',
+                    overworld: '/trainers/wallace/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/wallace/front.e.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wallace/front.e.png',
+                    overworld: '/trainers/wallace/overworld.e.png',
+                },
+            },
         },
     },
     'leader-wattson': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/wattson/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wattson/front.rse.png',
+                    overworld: '/trainers/wattson/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/wattson/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wattson/front.rse.png',
+                    overworld: '/trainers/wattson/overworld.rse.png',
+                },
+            },
         },
     },
     'leader-winona': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/winona/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/winona/front.rse.png',
+                    overworld: '/trainers/winona/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Leader',
-            sprites: { default: { front: '/trainers/winona/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/winona/front.rse.png',
+                    overworld: '/trainers/winona/overworld.rse.png',
+                },
+            },
         },
     },
     'magma-admin-courtney': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Magma Admin',
-            sprites: { default: { front: '/trainers/courtney/front.rs.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/courtney/front.rs.png',
+                    overworld: '/trainers/courtney/overworld.rs.png',
+                },
+            },
         },
     },
     'magma-admin-tabitha': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Magma Admin',
-            sprites: { default: { front: '/trainers/tabitha/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/tabitha/front.rse.png',
+                    overworld: '/trainers/tabitha/overworld.rs.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Magma Admin',
-            sprites: { default: { front: '/trainers/tabitha/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/tabitha/front.rse.png',
+                    overworld: '/trainers/tabitha/overworld.e.png',
+                },
+            },
         },
     },
     'magma-leader-maxie': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Magma Leader',
-            sprites: { default: { front: '/trainers/maxie/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/maxie/front.rse.png',
+                    overworld: '/trainers/maxie/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Magma Leader',
-            sprites: { default: { front: '/trainers/maxie/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/maxie/front.rse.png',
+                    overworld: '/trainers/maxie/overworld.rse.png',
+                },
+            },
         },
     },
     'ninja-boy': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Ninja Boy',
             sprites: {
-                default: { front: '/trainers/ninja-boy/front.rse.png' },
+                default: {
+                    front: '/trainers/ninja-boy/front.rse.png',
+                    overworld: '/trainers/ninja-boy/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Ninja Boy',
             sprites: {
-                default: { front: '/trainers/ninja-boy/front.rse.png' },
+                default: {
+                    front: '/trainers/ninja-boy/front.rse.png',
+                    overworld: '/trainers/ninja-boy/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1262,13 +1626,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Old Couple',
             sprites: {
-                default: { front: '/trainers/old-couple/front.rse.png' },
+                default: {
+                    front: '/trainers/old-couple/front.rse.png',
+                    overworld: '/trainers/old-couple/overworld.rs.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Old Couple',
             sprites: {
-                default: { front: '/trainers/old-couple/front.rse.png' },
+                default: {
+                    front: '/trainers/old-couple/front.rse.png',
+                    overworld: '/trainers/old-couple/overworld.e.png',
+                },
             },
         },
     },
@@ -1276,13 +1646,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Parasol Lady',
             sprites: {
-                default: { front: '/trainers/parasol-lady/front.rse.png' },
+                default: {
+                    front: '/trainers/parasol-lady/front.rse.png',
+                    overworld: '/trainers/parasol-lady/overworld.rs.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Parasol Lady',
             sprites: {
-                default: { front: '/trainers/parasol-lady/front.rse.png' },
+                default: {
+                    front: '/trainers/parasol-lady/front.rse.png',
+                    overworld: '/trainers/parasol-lady/overworld.e.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1322,13 +1698,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Picnicker',
             sprites: {
-                default: { front: '/trainers/picnicker/front.rse.png' },
+                default: {
+                    front: '/trainers/picnicker/front.rse.png',
+                    overworld: '/trainers/picnicker/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Picnicker',
             sprites: {
-                default: { front: '/trainers/picnicker/front.rse.png' },
+                default: {
+                    front: '/trainers/picnicker/front.rse.png',
+                    overworld: '/trainers/picnicker/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1354,18 +1736,28 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'PKMN Breeder',
             sprites: {
-                male: { front: '/trainers/pkmn-breeder/front-male.rse.png' },
+                male: {
+                    front: '/trainers/pkmn-breeder/front-male.rse.png',
+                    overworld: '/trainers/pkmn-breeder/overworld-male.rse.png',
+                },
                 female: {
                     front: '/trainers/pkmn-breeder/front-female.rse.png',
+                    overworld:
+                        '/trainers/pkmn-breeder/overworld-female.rse.png',
                 },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'PKMN Breeder',
             sprites: {
-                male: { front: '/trainers/pkmn-breeder/front-male.rse.png' },
+                male: {
+                    front: '/trainers/pkmn-breeder/front-male.rse.png',
+                    overworld: '/trainers/pkmn-breeder/overworld-male.rse.png',
+                },
                 female: {
                     front: '/trainers/pkmn-breeder/front-female.rse.png',
+                    overworld:
+                        '/trainers/pkmn-breeder/overworld-female.rse.png',
                 },
             },
         },
@@ -1401,15 +1793,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'PKMN Ranger',
             sprites: {
-                male: { front: '/trainers/pkmn-ranger/front-male.rse.png' },
-                female: { front: '/trainers/pkmn-ranger/front-female.rse.png' },
+                male: {
+                    front: '/trainers/pkmn-ranger/front-male.rse.png',
+                    overworld: '/trainers/pkmn-ranger/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/pkmn-ranger/front-female.rse.png',
+                    overworld: '/trainers/pkmn-ranger/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'PKMN Ranger',
             sprites: {
-                male: { front: '/trainers/pkmn-ranger/front-male.rse.png' },
-                female: { front: '/trainers/pkmn-ranger/front-female.rse.png' },
+                male: {
+                    front: '/trainers/pkmn-ranger/front-male.rse.png',
+                    overworld: '/trainers/pkmn-ranger/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/pkmn-ranger/front-female.rse.png',
+                    overworld: '/trainers/pkmn-ranger/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1683,7 +2087,12 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'pkmn-trainer-steven': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'PKMN Trainer',
-            sprites: { default: { front: '/trainers/steven/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/steven/front.rse.png',
+                    overworld: '/trainers/steven/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'PKMN Trainer',
@@ -1691,6 +2100,7 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
                 default: {
                     back: '/trainers/steven/back.e.png',
                     front: '/trainers/steven/front.rse.png',
+                    overworld: '/trainers/steven/overworld.rse.png',
                 },
             },
         },
@@ -1698,11 +2108,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'pkmn-trainer-wally': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'PKMN Trainer',
-            sprites: { default: { front: '/trainers/wally/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wally/front.rse.png',
+                    overworld: '/trainers/wally/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'PKMN Trainer',
-            sprites: { default: { front: '/trainers/wally/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/wally/front.rse.png',
+                    overworld: '/trainers/wally/overworld.rse.png',
+                },
+            },
         },
     },
     'poke-kid': {
@@ -1729,13 +2149,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Poké Maniac',
             sprites: {
-                default: { front: '/trainers/poke-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/poke-maniac/front.rse.png',
+                    overworld: '/trainers/poke-maniac/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Poké Maniac',
             sprites: {
-                default: { front: '/trainers/poke-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/poke-maniac/front.rse.png',
+                    overworld: '/trainers/poke-maniac/overworld.rse.png',
+                },
             },
         },
     },
@@ -1743,15 +2169,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Pokéfan',
             sprites: {
-                male: { front: '/trainers/pokefan/front-male.rse.png' },
-                female: { front: '/trainers/pokefan/front-female.rse.png' },
+                male: {
+                    front: '/trainers/pokefan/front-male.rse.png',
+                    overworld: '/trainers/pokefan/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/pokefan/front-female.rse.png',
+                    overworld: '/trainers/pokefan/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Pokéfan',
             sprites: {
-                male: { front: '/trainers/pokefan/front-male.rse.png' },
-                female: { front: '/trainers/pokefan/front-female.rse.png' },
+                male: {
+                    front: '/trainers/pokefan/front-male.rse.png',
+                    overworld: '/trainers/pokefan/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/pokefan/front-female.rse.png',
+                    overworld: '/trainers/pokefan/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1800,15 +2238,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Psychic',
             sprites: {
-                male: { front: '/trainers/psychic/front-male.rse.png' },
-                female: { front: '/trainers/psychic/front-female.rse.png' },
+                male: {
+                    front: '/trainers/psychic/front-male.rse.png',
+                    overworld: '/trainers/psychic/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/psychic/front-female.rse.png',
+                    overworld: '/trainers/psychic/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Psychic',
             sprites: {
-                male: { front: '/trainers/psychic/front-male.rse.png' },
-                female: { front: '/trainers/psychic/front-female.rse.png' },
+                male: {
+                    front: '/trainers/psychic/front-male.rse.png',
+                    overworld: '/trainers/psychic/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/psychic/front-female.rse.png',
+                    overworld: '/trainers/psychic/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1870,11 +2320,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     'rich-boy': {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Rich Boy',
-            sprites: { default: { front: '/trainers/rich-boy/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/rich-boy/front.rse.png',
+                    overworld: '/trainers/rich-boy/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Rich Boy',
-            sprites: { default: { front: '/trainers/rich-boy/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/rich-boy/front.rse.png',
+                    overworld: '/trainers/rich-boy/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Rich Boy',
@@ -1919,13 +2379,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Ruin Maniac',
             sprites: {
-                default: { front: '/trainers/ruin-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/ruin-maniac/front.rse.png',
+                    overworld: '/trainers/ruin-maniac/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Ruin Maniac',
             sprites: {
-                default: { front: '/trainers/ruin-maniac/front.rse.png' },
+                default: {
+                    front: '/trainers/ruin-maniac/front.rse.png',
+                    overworld: '/trainers/ruin-maniac/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -1950,11 +2416,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     sailor: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Sailor',
-            sprites: { default: { front: '/trainers/sailor/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/sailor/front.rse.png',
+                    overworld: '/trainers/sailor/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Sailor',
-            sprites: { default: { front: '/trainers/sailor/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/sailor/front.rse.png',
+                    overworld: '/trainers/sailor/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Sailor',
@@ -1973,15 +2449,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'School Kid',
             sprites: {
-                male: { front: '/trainers/school-kid/front-male.rse.png' },
-                female: { front: '/trainers/school-kid/front-female.rse.png' },
+                male: {
+                    front: '/trainers/school-kid/front-male.rse.png',
+                    overworld: '/trainers/school-kid/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/school-kid/front-female.rse.png',
+                    overworld: '/trainers/school-kid/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'School Kid',
             sprites: {
-                male: { front: '/trainers/school-kid/front-male.rse.png' },
-                female: { front: '/trainers/school-kid/front-female.rse.png' },
+                male: {
+                    front: '/trainers/school-kid/front-male.rse.png',
+                    overworld: '/trainers/school-kid/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/school-kid/front-female.rse.png',
+                    overworld: '/trainers/school-kid/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -2030,13 +2518,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Sis and Bro',
             sprites: {
-                default: { front: '/trainers/sis-and-bro/front.rse.png' },
+                default: {
+                    front: '/trainers/sis-and-bro/front.rse.png',
+                    overworld: '/trainers/sis-and-bro/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Sis and Bro',
             sprites: {
-                default: { front: '/trainers/sis-and-bro/front.rse.png' },
+                default: {
+                    front: '/trainers/sis-and-bro/front.rse.png',
+                    overworld: '/trainers/sis-and-bro/overworld.rse.png',
+                },
             },
         },
     },
@@ -2087,13 +2581,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Sr. and Jr.',
             sprites: {
-                default: { front: '/trainers/sr-and-jr/front.rse.png' },
+                default: {
+                    front: '/trainers/sr-and-jr/front.rse.png',
+                    overworld: '/trainers/sr-and-jr/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Sr. and Jr.',
             sprites: {
-                default: { front: '/trainers/sr-and-jr/front.rse.png' },
+                default: {
+                    front: '/trainers/sr-and-jr/front.rse.png',
+                    overworld: '/trainers/sr-and-jr/overworld.rse.png',
+                },
             },
         },
     },
@@ -2101,15 +2601,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Swimmer',
             sprites: {
-                male: { front: '/trainers/swimmer/front-male.rse.png' },
-                female: { front: '/trainers/swimmer/front-female.rse.png' },
+                male: {
+                    front: '/trainers/swimmer/front-male.rse.png',
+                    overworld: '/trainers/swimmer/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/swimmer/front-female.rse.png',
+                    overworld: '/trainers/swimmer/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Swimmer',
             sprites: {
-                male: { front: '/trainers/swimmer/front-male.rse.png' },
-                female: { front: '/trainers/swimmer/front-female.rse.png' },
+                male: {
+                    front: '/trainers/swimmer/front-male.rse.png',
+                    overworld: '/trainers/swimmer/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/swimmer/front-female.rse.png',
+                    overworld: '/trainers/swimmer/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -2138,18 +2650,29 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Team Aqua Grunt',
             sprites: {
-                male: { front: '/trainers/team-aqua-grunt/front-male.rse.png' },
+                male: {
+                    front: '/trainers/team-aqua-grunt/front-male.rse.png',
+                    overworld:
+                        '/trainers/team-aqua-grunt/overworld-male.rs.png',
+                },
                 female: {
                     front: '/trainers/team-aqua-grunt/front-female.rse.png',
+                    overworld:
+                        '/trainers/team-aqua-grunt/overworld-female.rs.png',
                 },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Team Aqua Grunt',
             sprites: {
-                male: { front: '/trainers/team-aqua-grunt/front-male.rse.png' },
+                male: {
+                    front: '/trainers/team-aqua-grunt/front-male.rse.png',
+                    overworld: '/trainers/team-aqua-grunt/overworld-male.e.png',
+                },
                 female: {
                     front: '/trainers/team-aqua-grunt/front-female.rse.png',
+                    overworld:
+                        '/trainers/team-aqua-grunt/overworld-female.e.png',
                 },
             },
         },
@@ -2160,9 +2683,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/team-magma-grunt/front-male.rse.png',
+                    overworld:
+                        '/trainers/team-magma-grunt/overworld-male.rs.png',
                 },
                 female: {
                     front: '/trainers/team-magma-grunt/front-female.rse.png',
+                    overworld:
+                        '/trainers/team-magma-grunt/overworld-female.rs.png',
                 },
             },
         },
@@ -2171,9 +2698,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/team-magma-grunt/front-male.rse.png',
+                    overworld:
+                        '/trainers/team-magma-grunt/overworld-male.e.png',
                 },
                 female: {
                     front: '/trainers/team-magma-grunt/front-female.rse.png',
+                    overworld:
+                        '/trainers/team-magma-grunt/overworld-female.e.png',
                 },
             },
         },
@@ -2184,9 +2715,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-biker/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-biker/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-biker/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-biker/overworld-female.rse.png',
                 },
             },
         },
@@ -2195,9 +2730,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-biker/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-biker/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-biker/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-biker/overworld-female.rse.png',
                 },
             },
         },
@@ -2208,9 +2747,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-runner/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-runner/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-runner/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-runner/overworld-female.rse.png',
                 },
             },
         },
@@ -2219,9 +2762,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-runner/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-runner/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-runner/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-runner/overworld-female.rse.png',
                 },
             },
         },
@@ -2232,9 +2779,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-swimmer/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-swimmer/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-swimmer/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-swimmer/overworld-female.rse.png',
                 },
             },
         },
@@ -2243,9 +2794,13 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             sprites: {
                 male: {
                     front: '/trainers/triathlete-swimmer/front-male.rse.png',
+                    overworld:
+                        '/trainers/triathlete-swimmer/overworld-male.rse.png',
                 },
                 female: {
                     front: '/trainers/triathlete-swimmer/front-female.rse.png',
+                    overworld:
+                        '/trainers/triathlete-swimmer/overworld-female.rse.png',
                 },
             },
         },
@@ -2254,15 +2809,27 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Tuber',
             sprites: {
-                male: { front: '/trainers/tuber/front-male.rse.png' },
-                female: { front: '/trainers/tuber/front-female.rse.png' },
+                male: {
+                    front: '/trainers/tuber/front-male.rse.png',
+                    overworld: '/trainers/tuber/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/tuber/front-female.rse.png',
+                    overworld: '/trainers/tuber/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Tuber',
             sprites: {
-                male: { front: '/trainers/tuber/front-male.rse.png' },
-                female: { front: '/trainers/tuber/front-female.rse.png' },
+                male: {
+                    front: '/trainers/tuber/front-male.rse.png',
+                    overworld: '/trainers/tuber/overworld-male.rse.png',
+                },
+                female: {
+                    front: '/trainers/tuber/front-female.rse.png',
+                    overworld: '/trainers/tuber/overworld-female.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -2290,11 +2857,21 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
     twins: {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Twins',
-            sprites: { default: { front: '/trainers/twins/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/twins/front.rse.png',
+                    overworld: '/trainers/twins/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Twins',
-            sprites: { default: { front: '/trainers/twins/front.rse.png' } },
+            sprites: {
+                default: {
+                    front: '/trainers/twins/front.rse.png',
+                    overworld: '/trainers/twins/overworld.rse.png',
+                },
+            },
         },
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'Twins',
@@ -2361,13 +2938,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Young Couple',
             sprites: {
-                default: { front: '/trainers/young-couple/front.rse.png' },
+                default: {
+                    front: '/trainers/young-couple/front.rse.png',
+                    overworld: '/trainers/young-couple/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Young Couple',
             sprites: {
-                default: { front: '/trainers/young-couple/front.rse.png' },
+                default: {
+                    front: '/trainers/young-couple/front.rse.png',
+                    overworld: '/trainers/young-couple/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
@@ -2393,13 +2976,19 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
         [GameVersionGroup.RubySapphire]: {
             displayName: 'Youngster',
             sprites: {
-                default: { front: '/trainers/youngster/front.rse.png' },
+                default: {
+                    front: '/trainers/youngster/front.rse.png',
+                    overworld: '/trainers/youngster/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.Emerald]: {
             displayName: 'Youngster',
             sprites: {
-                default: { front: '/trainers/youngster/front.rse.png' },
+                default: {
+                    front: '/trainers/youngster/front.rse.png',
+                    overworld: '/trainers/youngster/overworld.rse.png',
+                },
             },
         },
         [GameVersionGroup.DiamondPearl]: {
