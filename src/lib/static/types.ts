@@ -841,9 +841,6 @@ export type Game = {
     locations: Location[];
     starters: PokemonSlug[];
     accentColor: string;
-    // Text color for the starter select modal's submit buttons; falls back
-    // to their current default color when not provided.
-    textContrastColor?: string;
     encounters: Record<string, Encounter[]>;
     // Every battle's trainer info, keyed by battle key
     // (BattleHelpers.getBattleKey).

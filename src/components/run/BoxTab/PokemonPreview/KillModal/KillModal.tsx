@@ -10,7 +10,6 @@ import styles from './KillModal.module.scss';
 type KillModalProps = {
     accentColor: string;
     battleOptions: DropdownOption[];
-    buttonTextColor: string | undefined;
     onClose: () => void;
     onConfirm: (deathBattleKey: string | undefined) => void;
 };
@@ -18,7 +17,6 @@ type KillModalProps = {
 const KillModal: React.FC<KillModalProps> = ({
     accentColor,
     battleOptions,
-    buttonTextColor,
     onClose,
     onConfirm,
 }) => {
@@ -49,7 +47,6 @@ const KillModal: React.FC<KillModalProps> = ({
     return (
         <Modal
             accentColor={accentColor}
-            buttonTextColor={buttonTextColor}
             maxWidth="28rem"
             onClose={onClose}
             title="Mark as dead"

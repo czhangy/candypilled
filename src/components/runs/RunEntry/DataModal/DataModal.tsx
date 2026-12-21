@@ -15,7 +15,6 @@ import styles from './DataModal.module.scss';
 
 type DataModalProps = {
     accentColor: string;
-    buttonTextColor?: string;
     game: Game;
     hasExistingRun: boolean;
     onClose: () => void;
@@ -31,7 +30,6 @@ type DataModalProps = {
 
 const DataModal: React.FC<DataModalProps> = ({
     accentColor,
-    buttonTextColor,
     game,
     hasExistingRun,
     onClose,
@@ -74,7 +72,6 @@ const DataModal: React.FC<DataModalProps> = ({
     return (
         <Modal
             accentColor={accentColor}
-            buttonTextColor={buttonTextColor}
             onClose={onClose}
             title={`Manage ${game.name} Data`}
         >

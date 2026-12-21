@@ -9,7 +9,6 @@ import styles from './BattleNotesModal.module.scss';
 type BattleNotesModalProps = {
     accentColor: string;
     battleKey: string;
-    buttonTextColor?: string;
     game: Game;
     onClose: () => void;
 };
@@ -17,7 +16,6 @@ type BattleNotesModalProps = {
 const BattleNotesModal: React.FC<BattleNotesModalProps> = ({
     accentColor,
     battleKey,
-    buttonTextColor,
     game,
     onClose,
 }) => {
@@ -51,12 +49,7 @@ const BattleNotesModal: React.FC<BattleNotesModalProps> = ({
     // -------------------------------------------------------------------------
 
     return (
-        <Modal
-            accentColor={accentColor}
-            buttonTextColor={buttonTextColor}
-            onClose={onClose}
-            title="Add Notes"
-        >
+        <Modal accentColor={accentColor} onClose={onClose} title="Add Notes">
             {(requestClose) => (
                 <div className={styles['battle-notes-modal']}>
                     <textarea

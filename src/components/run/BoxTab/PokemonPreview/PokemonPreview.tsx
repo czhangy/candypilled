@@ -25,7 +25,6 @@ import styles from './PokemonPreview.module.scss';
 type PokemonPreviewProps = {
     accentColor: string;
     battleOptions: DropdownOption[];
-    buttonTextColor: string | undefined;
     canSelectLocation: boolean;
     dataSource: GameDataSource;
     deathBattleName: string | undefined;
@@ -51,7 +50,6 @@ type PokemonPreviewProps = {
 const PokemonPreview: React.FC<PokemonPreviewProps> = ({
     accentColor,
     battleOptions,
-    buttonTextColor,
     canSelectLocation,
     dataSource,
     deathBattleName,
@@ -581,7 +579,6 @@ const PokemonPreview: React.FC<PokemonPreviewProps> = ({
                     <KillModal
                         accentColor={accentColor}
                         battleOptions={battleOptions}
-                        buttonTextColor={buttonTextColor}
                         onClose={handleKillModalClose}
                         onConfirm={handleKillConfirm}
                     />

@@ -114,4 +114,14 @@ export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
         unmappedLocations: RENEGADE_PLATINUM_UNMAPPED_LOCATIONS,
         isEnabled: true,
     },
+    FireRed: {
+        dataFolder: 'frlg',
+        unmappedLocations: [],
+        isEnabled: false,
+    },
+    LeafGreen: {
+        dataFolder: 'frlg',
+        unmappedLocations: [],
+        isEnabled: false,
+    },
 };

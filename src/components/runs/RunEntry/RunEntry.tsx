@@ -325,7 +325,6 @@ const RunEntry: React.FC<RunEntryProps> = ({ game, run }) => {
             {isDataModalOpen && (
                 <DataModal
                     accentColor={game.accentColor}
-                    buttonTextColor={game.textContrastColor}
                     game={game}
                     hasExistingRun={!!run}
                     onClose={handleDataModalClose}

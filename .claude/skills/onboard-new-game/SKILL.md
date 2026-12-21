@@ -23,11 +23,11 @@ The game you are onboarding is new. Nothing about it is guaranteed to match the 
 
 Create `src/lib/data/<slug>/ONBOARDING.md` at the start as working notes for this onboarding only: the answers to the opening questions, every source used and how it was read (formats, tools, offsets, caveats), and every decision the user made. Edit it in place so it describes the current state, not a log. It exists only while onboarding is in progress and is deleted in cleanup (step 19). It never stays in the repo.
 
-If you hit something no step covers that applies to onboarding any game, add it to this skill as a general principle. Game-specific mechanics belong in the working notes only, and are discarded with them.
+Keep a "Skill gaps and improvements" list in `ONBOARDING.md`. Whenever you hit something no step covers, a step that was wrong, missing or out of order, or a rule that's really a choice, add a line to it as you go instead of editing the skill mid-onboarding. Only general principles belong there. Game-specific mechanics stay in the working notes and are discarded with them.
 
 ## Keeping this skill current
 
-This skill and the skills it uses (`wire-location`, `battle-ivs`, `battle-ai-flags`, `battle-marker-placement`, `item-marker-placement`, `map-transition-placement`, `move-ai-rules`) are part of the codebase and change with it. Update them as part of the work, in the same change, without being asked and without asking permission. Update when:
+This skill and the skills it uses (`wire-location`, `battle-ivs`, `battle-ai-flags`, `battle-marker-placement`, `item-marker-placement`, `map-transition-placement`, `move-ai-rules`) are part of the codebase and change with it. Update them as part of the work, in the same change, without being asked and without asking permission. While onboarding a game, collect the updates in the working notes and apply them at cleanup (step 19). Update when:
 
 - **Onboarding teaches you something general.** A step was wrong, missing, in the wrong order, or assumed something that didn't hold. Fix the step, or add one, as a principle that applies to any game. Game-specific facts never go in a skill: they live in the working notes and are discarded.
 - **The app gains something that needs per-game data.** A new `Game` field, data type, marker kind, `check:data` rule, registration point or tab that a game must supply. Add or change the step that produces it, and the check that proves it's done.
@@ -42,13 +42,12 @@ Keep edits small and in the voice of the surrounding text. Don't append dated no
 Before creating anything, work out what this game is and ask the user what you can't determine. Ask in one plain-text list.
 
 - Is it vanilla or a ROM hack, and of what base?
-- What generation is it, and which existing game or games is it closest to? What does it change from them (Pokémon, moves, items, trainers, AI, type chart, mechanics)?
+- What generation is it? If it's a hack, what does it change from its base (Pokémon, moves, items, trainers, AI, type chart, mechanics)?
 - Is it one of a set of variants that differ only slightly, like Diamond and Pearl?
 - What sources exist for its data: a decomp, a ROM, a tracker, community docs, a real save? How trustworthy is each?
-- What art does it use for sprites and badges, and does any existing game's art match?
-- Its accent color, and whether it needs a text contrast color.
+- Its accent color (one per variant).
 
-The answers decide how much of the data can come from existing games and how much must be sourced fresh. Write them to `ONBOARDING.md`.
+Don't ask which existing game it resembles or whether art matches one; sources and art are found for this game on its own. Write the answers to `ONBOARDING.md`.
 
 ## 2. Scaffold
 
@@ -141,7 +140,7 @@ Save import is per game and its layout is the most likely thing to differ. Work 
 
 ## 19. Cleanup
 
-Delete everything onboarding brought in that the app doesn't use: cloned sources, extracted dumps, raw JSON, throwaway scripts and stray files outside the repo. Delete `ONBOARDING.md` too. Show the user any untracked path you are unsure about instead of deleting it.
+Delete everything onboarding brought in that the app doesn't use: cloned sources, extracted dumps, raw JSON, throwaway scripts and stray files outside the repo. Before deleting `ONBOARDING.md`, go through its "Skill gaps and improvements" list with the user, apply the ones that should change the skill (see "Keeping this skill current"), then delete it. Show the user any untracked path you are unsure about instead of deleting it.
 
 ## 20. Finish
 

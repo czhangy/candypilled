@@ -36,7 +36,7 @@
             background: var(--accent-color);
             border: none;
             border-radius: 0.375rem;
-            color: var(--button-text-color, $background);
+            color: $background;
             cursor: pointer;
             font-size: 0.8rem;
             letter-spacing: 0.05em;

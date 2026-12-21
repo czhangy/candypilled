@@ -11,7 +11,6 @@ import {
 
 type ImportSaveModalProps = {
     accentColor?: string;
-    buttonTextColor?: string;
     game: Game;
     onClose: () => void;
     onSubmit: (
@@ -25,17 +24,11 @@ type ImportSaveModalProps = {
 
 const ImportSaveModal: React.FC<ImportSaveModalProps> = ({
     accentColor,
-    buttonTextColor,
     game,
     onClose,
     onSubmit,
 }) => (
-    <Modal
-        accentColor={accentColor}
-        buttonTextColor={buttonTextColor}
-        onClose={onClose}
-        title="Import Save"
-    >
+    <Modal accentColor={accentColor} onClose={onClose} title="Import Save">
         {(requestClose) => (
             <ImportSaveForm
                 game={game}
