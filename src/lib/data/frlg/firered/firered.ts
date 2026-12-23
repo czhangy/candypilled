@@ -1,0 +1,40 @@
+import { VANILLA_DATA_SOURCE } from '@/lib/data/data-sources';
+import { BATTLE_ORDER } from '@/lib/data/frlg/battle-order';
+import { BATTLES } from '@/lib/data/frlg/battles';
+import { LOCATIONS } from '@/lib/data/frlg/locations';
+import { MET_LOCATIONS } from '@/lib/data/frlg/met-locations';
+import BROCK from '@/lib/data/frlg/splits/brock';
+import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
+import { Game } from '@/lib/static/types';
+import { ENCOUNTERS } from './encounters';
+
+const FIRERED: Game = {
+    name: 'FireRed',
+    logo: '/logos/firered.png',
+    generation: 3,
+    version: GameVersionGroup.FireRedLeafGreen,
+    dataSource: VANILLA_DATA_SOURCE,
+    badgeAssetFolder: BadgeAssetFolder.FireRedLeafGreen,
+    genders: {
+        male: 'pkmn-trainer-red',
+        female: 'pkmn-trainer-leaf',
+    },
+    locations: LOCATIONS,
+    starters: ['bulbasaur', 'charmander', 'squirtle'],
+    accentColor: '#F15C01',
+    encounters: ENCOUNTERS,
+    battleOrder: BATTLE_ORDER,
+    battles: BATTLES,
+    moveAi: { moves: {}, rules: {} },
+    metLocationById: MET_LOCATIONS,
+    wipeMessages: [
+        'Back to Brock',
+        'Pallet Town is calling',
+        "It's Zarding time",
+        'Squirtle Squad next?',
+        'Just pick the frog',
+    ],
+    splits: [BROCK],
+};
+
+export default FIRERED;

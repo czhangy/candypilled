@@ -73,11 +73,11 @@ The app needs a minimal playable slice to render at all. Get the starter encount
 
 ## 6. Met locations
 
-The met-location table decides which places become Locations. Source the game's own table from the most trustworthy static source available, show the user the full list, and ask which entries to drop and which are the same place. Every final name must equal the `Location.name` it will get.
+The met-location table decides which places become Locations. Source the game's own table from the most trustworthy static source available, show the user the full list, and ask which entries to drop and which are the same place. Every final name must equal the `Location.name` it will get. Also find the game's gyms and Elite Four and champion rooms from its own map data and add them to `unmappedLocations` automatically, without asking; they become Locations in step 7 like any other place.
 
 ## 7. Locations and maps
 
-Create one Location per place, following the `wire-location` skill, and take the next one only after the current one is fully wired. Map images come from the user. The `wire-location` skill covers how they're processed.
+Create one Location per place, following the `wire-location` skill, and take the next one only after the current one is fully wired. Always go in the order the Locations tab sorts them (`LocationsTab.tsx`: alphabetical by name, with numbers in numeric order), never a different order. Map images come from the user. The `wire-location` skill covers how they're processed.
 
 ## 8. Splits
 

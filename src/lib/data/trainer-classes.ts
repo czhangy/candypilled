@@ -16,7 +16,7 @@ import { TrainerClass } from '@/lib/static/types';
 // same person share one folder). <role> is front, back or overworld.
 // <games> is the codes of every base game using that exact art, in release
 // order: rs (Ruby/Sapphire), e (Emerald), dp (Diamond/Pearl), pt
-// (Platinum), hgss (HeartGold/SoulSilver). A file shared by Diamond/Pearl
+// (Platinum), hgss (HeartGold/SoulSilver), frlg (FireRed/LeafGreen). A file shared by Diamond/Pearl
 // and Platinum is `dppt`. ROM hacks have no code and never add files:
 // their entries point at the base game's file.
 export const TRAINER_CLASSES: Record<string, TrainerClass> = {
@@ -2613,6 +2613,17 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
             },
         },
     },
+    'pkmn-trainer-leaf': {
+        [GameVersionGroup.FireRedLeafGreen]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/leaf/front.frlg.png',
+                    overworld: '/trainers/leaf/overworld.frlg.png',
+                },
+            },
+        },
+    },
     'pkmn-trainer-lucas': {
         [GameVersionGroup.DiamondPearl]: {
             displayName: 'PKMN Trainer',
@@ -2715,6 +2726,17 @@ export const TRAINER_CLASSES: Record<string, TrainerClass> = {
                     back: '/trainers/mira/back.dppt.png',
                     front: '/trainers/mira/front.pt.png',
                     overworld: '/trainers/mira/overworld.dppt.png',
+                },
+            },
+        },
+    },
+    'pkmn-trainer-red': {
+        [GameVersionGroup.FireRedLeafGreen]: {
+            displayName: 'PKMN Trainer',
+            sprites: {
+                default: {
+                    front: '/trainers/red/front.frlg.png',
+                    overworld: '/trainers/red/overworld.frlg.png',
                 },
             },
         },

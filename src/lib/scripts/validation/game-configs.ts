@@ -62,6 +62,24 @@ const RENEGADE_PLATINUM_UNMAPPED_LOCATIONS = [
     'Spring Path',
 ];
 
+// FireRed and LeafGreen's region map sections don't cover gyms or the
+// Elite Four and Champion rooms.
+const KANTO_UNMAPPED_LOCATIONS = [
+    'Cerulean Gym',
+    'Celadon Gym',
+    'Cinnabar Gym',
+    "Agatha's Room",
+    "Blue's Room",
+    "Bruno's Room",
+    'Fuchsia Gym',
+    "Lance's Room",
+    "Lorelei's Room",
+    'Pewter Gym',
+    'Saffron Gym',
+    'Vermilion Gym',
+    'Viridian Gym',
+];
+
 // Every registered game needs an entry here, keyed by Game.name.
 export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
     Ruby: {
@@ -116,12 +134,12 @@ export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
     },
     FireRed: {
         dataFolder: 'frlg',
-        unmappedLocations: [],
+        unmappedLocations: KANTO_UNMAPPED_LOCATIONS,
         isEnabled: false,
     },
     LeafGreen: {
         dataFolder: 'frlg',
-        unmappedLocations: [],
+        unmappedLocations: KANTO_UNMAPPED_LOCATIONS,
         isEnabled: false,
     },
 };

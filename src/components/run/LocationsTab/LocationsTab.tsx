@@ -66,12 +66,12 @@ const LocationsTab: React.FC<LocationsTabProps> = ({
 
     const variant = game.pokemonAssetFolder ?? game.version;
 
-    // Every location in the game, sorted alphabetically -- this tab is a
-    // flat, always-ungated reference view independent of split progress,
-    // unlike the Split tab. Only one is ever rendered at a time, picked
-    // below.
+    // Every location in the game, sorted alphabetically with numbers in
+    // numeric order (Route 2 before Route 10) -- this tab is a flat,
+    // always-ungated reference view independent of split progress, unlike
+    // the Split tab. Only one is ever rendered at a time, picked below.
     const locations = [...game.locations].sort((a, b) =>
-        a.name.localeCompare(b.name)
+        a.name.localeCompare(b.name, undefined, { numeric: true })
     );
 
     const selectedIndex = selectedLocationName

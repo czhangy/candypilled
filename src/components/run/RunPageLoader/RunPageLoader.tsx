@@ -32,6 +32,9 @@ const RunPageLoader: React.FC<RunPageLoaderProps> = ({ slug }) => {
         diamond: () =>
             import('@/lib/data/diamond-pearl/diamond').then((m) => m.default),
         emerald: () => import('@/lib/data/emerald').then((m) => m.default),
+        firered: () => import('@/lib/data/frlg/firered').then((m) => m.default),
+        leafgreen: () =>
+            import('@/lib/data/frlg/leafgreen').then((m) => m.default),
         pearl: () =>
             import('@/lib/data/diamond-pearl/pearl').then((m) => m.default),
         platinum: () => import('@/lib/data/platinum').then((m) => m.default),
