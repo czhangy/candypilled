@@ -7,6 +7,7 @@ const TREASURE_BEACH: Location = {
     encountersKey: 'one-island-treasure-beach',
     map: treasureBeach,
     mapAnchor: MapAnchor.Top,
+    battles: [{ battleKey: 'swimmer-f-amara', x: 35.42, y: 28.12 }],
 };
 
 export default TREASURE_BEACH;

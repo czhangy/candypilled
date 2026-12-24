@@ -4390,6 +4390,8 @@ export const ENCOUNTERS: Record<string, Encounter[]> = {
             maxLevel: 25,
             chance: null,
         },
+    ],
+    'celadon-city-game-corner': [
         {
             species: 'abra',
             method: EncounterMethod.Gift,

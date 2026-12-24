@@ -6,6 +6,15 @@ const FUCHSIA_GYM: Location = {
     name: 'Fuchsia Gym',
     map: fuchsiaGym,
     mapAnchor: MapAnchor.Center,
+    battles: [
+        { battleKey: 'juggler-nate', x: 16.67, y: 73.03 },
+        { battleKey: 'juggler-kayden', x: 83.33, y: 73.03 },
+        { battleKey: 'juggler-kirk', x: 76.67, y: 50.56 },
+        { battleKey: 'tamer-edgar', x: 90.0, y: 19.1 },
+        { battleKey: 'tamer-phil', x: 30.0, y: 28.09 },
+        { battleKey: 'juggler-shawn', x: 16.67, y: 41.57 },
+        { battleKey: 'leader-koga', x: 50.0, y: 59.55 },
+    ],
 };
 
 export default FUCHSIA_GYM;

@@ -71,6 +71,7 @@ export default class BattleHelpers {
             {
                 trainerClass: data.trainerClass,
                 trainerGender: data.trainerGender,
+                overworldSprite: data.overworldSprite,
                 name: data.name,
                 teams: BattleHelpers.getMatchingTeams(
                     data.teams,
@@ -85,6 +86,7 @@ export default class BattleHelpers {
             groups.push({
                 trainerClass: data.secondTrainer.trainerClass,
                 trainerGender: data.secondTrainer.trainerGender,
+                overworldSprite: data.secondTrainer.overworldSprite,
                 name: data.secondTrainer.name,
                 teams: BattleHelpers.getMatchingTeams(
                     data.secondTrainer.teams,
@@ -448,6 +450,7 @@ export default class BattleHelpers {
             team,
             trainerClass: trainer.trainerClass,
             trainerGender: trainer.trainerGender,
+            overworldSprite: trainer.overworldSprite,
         });
 
         const matching = teams

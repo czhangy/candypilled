@@ -308,6 +308,9 @@ export type TrainerAppearance = {
     trainerClass: string;
     // Required exactly when the class has male/female sprites.
     trainerGender?: TrainerGender;
+    // Full path under public/ for a trainer whose map sprite differs from
+    // its class's (e.g. a swimmer drawn on land rather than in water).
+    overworldSprite?: string;
 };
 
 // A condition gating whether a BattleTeam applies to the current run. Add a

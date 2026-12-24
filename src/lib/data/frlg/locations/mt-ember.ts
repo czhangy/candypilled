@@ -16,6 +16,11 @@ const MT_EMBER: Location = {
             encountersKey: 'mt-ember-exterior',
             map: mtEmberExterior,
             mapAnchor: MapAnchor.Bottom,
+            battles: [
+                { battleKey: 'pkmn-ranger-f-beth', x: 25.44, y: 78.24 },
+                { battleKey: 'crush-girl-jocelyn', x: 39.47, y: 65.28 },
+                { battleKey: 'pkmn-ranger-m-logan', x: 27.19, y: 52.31 },
+            ],
         },
         {
             name: '1F',

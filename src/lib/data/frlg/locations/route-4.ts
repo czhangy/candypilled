@@ -16,6 +16,7 @@ const ROUTE_4: Location = {
             encountersKey: 'route-4-east',
             map: route4East,
             mapAnchor: MapAnchor.Left,
+            battles: [{ battleKey: 'lass-crissy', x: 60.37, y: 16.25 }],
         },
     ],
 };

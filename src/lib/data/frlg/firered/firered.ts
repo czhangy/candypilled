@@ -3,7 +3,15 @@ import { BATTLE_ORDER } from '@/lib/data/frlg/battle-order';
 import { BATTLES } from '@/lib/data/frlg/battles';
 import { LOCATIONS } from '@/lib/data/frlg/locations';
 import { MET_LOCATIONS } from '@/lib/data/frlg/met-locations';
+import BLAINE from '@/lib/data/frlg/splits/blaine';
+import BLUE from '@/lib/data/frlg/splits/blue';
 import BROCK from '@/lib/data/frlg/splits/brock';
+import ERIKA from '@/lib/data/frlg/splits/erika';
+import GIOVANNI from '@/lib/data/frlg/splits/giovanni';
+import KOGA from '@/lib/data/frlg/splits/koga';
+import LT_SURGE from '@/lib/data/frlg/splits/lt-surge';
+import MISTY from '@/lib/data/frlg/splits/misty';
+import SABRINA from '@/lib/data/frlg/splits/sabrina';
 import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { ENCOUNTERS } from './encounters';
@@ -34,7 +42,17 @@ const FIRERED: Game = {
         'Squirtle Squad next?',
         'Just pick the frog',
     ],
-    splits: [BROCK],
+    splits: [
+        BROCK,
+        MISTY,
+        LT_SURGE,
+        ERIKA,
+        KOGA,
+        SABRINA,
+        BLAINE,
+        GIOVANNI,
+        BLUE,
+    ],
 };
 
 export default FIRERED;

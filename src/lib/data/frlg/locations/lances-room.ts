@@ -6,6 +6,7 @@ const LANCES_ROOM: Location = {
     name: "Lance's Room",
     map: lancesRoom,
     mapAnchor: MapAnchor.Center,
+    battles: [{ battleKey: 'elite-four-lance', x: 24.07, y: 23.87 }],
 };
 
 export default LANCES_ROOM;

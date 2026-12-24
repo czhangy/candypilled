@@ -21,9 +21,9 @@
 - Use `VANILLA_DATA_SOURCE` (Gen 3 type chart, `usesGen6TypeChart: false`).
 - Pokémon: every Gen 1-3 species has `firered-leafgreen` sprite files and paths, and a `firered-leafgreen` learnset. Gaps are only forms FRLG can't have (`kyogre-primal`, `groudon-primal`, `deoxys-speed`; `deoxys-normal` has no FRLG learnset).
 - Birth Island is not modeled (user decision); skip its Deoxys encounter and the island itself.
-- Key items: defer deciding which to add until step 12 (user decision).
+- Key items: defer deciding which to add until step 11 (user decision).
 - Moves: 353 moves introduced in Gen 3 or earlier, with per-generation values from gen 3.
-- Items: `items.json` lacks FRLG-only key items (SS Ticket, Poke Flute, Bike Voucher, Gold Teeth, Card Key, Lift Key, Silph Scope, Fame Checker, Berry Pouch, Teachy TV, Tri-Pass, Rainbow Pass, Mystic/Aurora Ticket, Ruby, Sapphire, Eon Ticket, Sacred Ash). Oak's Parcel exists as `parcel`. Deferred to step 12.
+- Items: `items.json` lacks FRLG-only key items (SS Ticket, Poke Flute, Bike Voucher, Gold Teeth, Card Key, Lift Key, Silph Scope, Fame Checker, Berry Pouch, Teachy TV, Tri-Pass, Rainbow Pass, Mystic/Aurora Ticket, Ruby, Sapphire, Eon Ticket, Sacred Ash). Oak's Parcel exists as `parcel`. Deferred to step 11.
 
 ## Encounters (step 4)
 
@@ -34,7 +34,7 @@
 - Altering Cave has 9 variants per version; only the base one is written.
 - Pruned (user): all `cerulean-cave-*`, all `mt-ember-ruby-path-*`, everything under four/five/six/seven-island, and `three-island-port` (only non-Kanto species, Dunsparce).
 - Non-wild encounters added from decomp scripts (`data/maps/*/scripts.inc`, `src/data/ingame_trades.h`, FIRERED/LEAFGREEN ifdefs resolved per version). Keys are the decomp map slug of the building where it happens (not grouped into a town), so step 7 attaches them to Locations. Trades have no level in the table. Excluded: Birth Island Deoxys, Togepi egg (Five Island), Mewtwo (Cerulean Cave). Navel Rock (Lugia/Ho-Oh) pruned by the user.
-- Held item `stick` (Farfetch'd trade) isn't in `items.json`; handle in step 12.
+- Held item `stick` (Farfetch'd trade) isn't in `items.json`; handle in step 11.
 - Roamers: not modeled (user decision); leave `Game.roamers` unset.
 
 ## Displayable game (step 5)
@@ -47,7 +47,7 @@
 - Protagonist art: front from the user's 80x80 `red-gen3.png` / `leaf-gen3.png` (`front.frlg.png`; the decomp's own front pics are 64x64). Overworld decoded from `graphics/object_events/pics/people/{red,green}_normal.png` (`green` is Leaf): 16x32 frames, frame 0 = standing facing down, palette index 0 transparent, tight-cropped and centered on 32x32 using the palette's own 8-bit values. Decoder verified on Emerald's Brendan: identical silhouette and placement, colors within 1 level per channel.
 - Placeholder map: `PalletTown.png` (384x320) via `stitch-map`, `MapAnchor.Center` (height under 420).
 - Wipe messages (both versions): Back to Brock / Pallet Town is calling / It's Zarding time / Squirtle Squad next? / Just pick the frog.
-- Open for later: method splits (step 11) are what `check:data` flags now; save import has no FRLG flag layout yet (step 18); `getImpliedDoubleFlag` in `check-game-data.ts` assumes any non-R/S Gen 3 game has the double-battle AI flag (verify at step 9).
+- Open for later: method splits (step 10) are what `check:data` flags now; save import has no FRLG flag layout yet (step 17); `getImpliedDoubleFlag` in `check-game-data.ts` assumes any non-R/S Gen 3 game has the double-battle AI flag (verify at step 9).
 
 ## Met locations (step 6)
 
@@ -90,9 +90,9 @@
 - Step 4 should note that a land slot's method (grass vs cave) isn't in most sources' encounter tables; derive it from the map type and say so.
 - Step 4 should list the encounter kinds outside the wild table (starter, gift, static, trade, fossil, egg, roamer) up front.
 - Step 5 should say to check `public/logos` for an existing logo first, and that the trainer sprite file-name header in `trainer-classes.ts` needs the new game's code added.
-- Step 5 / step 10 should record the overworld decode recipe generally: find the object graphic, take the standing-down frame, treat palette index 0 as transparent, and verify by reproducing an existing sprite.
+- Step 5 / step 9 should record the overworld decode recipe generally: find the object graphic, take the standing-down frame, treat palette index 0 as transparent, and verify by reproducing an existing sprite.
 - Step 5 should mention a protagonist's front art may be a different size from the decomp's own front pic; the user's art wins.
-- Step 5 puts a location in a split before step 11, so `check:data` will flag missing method splits until then; say so.
+- Step 5 puts a location in a split before step 10, so `check:data` will flag missing method splits until then; say so.
 - Step 7: the user's captures are named after the game's own maps, not the Location slugs; say to map them by name and confirm only when ambiguous.
 - Step 7 (already applied to `wire-location`): ask about a map's anchor only after the location is written with a provisional `Center` and registered; delete Desktop captures in the same turn, and retry a blocked deletion.
 - Step 7 (already applied): the location order is always the order the Locations tab sorts in; don't ask.
@@ -106,3 +106,29 @@
 - Step 7 / `wire-location` has no step for splitting one capture into two subareas. Ask where to cut (or propose a natural boundary and flag it), crop losslessly, remove the original, and split that location's encounter key to match.
 - Anchor-ask criterion is exact (viewport 420 tall, 749-888 wide), now in `wire-location` step 6.
 - Interior room captures attached to a hub (corridor) are separate subareas of the same location, never composited into the hub map. Also: verify every decomp map has its encounter key linked (decomp slugs like `ssanne-exterior` can differ from the location slug).
+- Step 8 splits (user): Brock > Misty > Lt. Surge > Erika > Koga > Sabrina > Blaine > Giovanni > Blue (champion, `gameClear`). Badge bits = SYS_FLAGS(0x800)+0x20..0x27 (2080-2087); `FLAG_SYS_GAME_CLEAR` = 0x82C. `locations` empty until step 14 (Brock keeps Pallet Town). Badge art resized to 150px. Blue uses the shared champion ribbon (identical to cynthia/steven/wallace art).
+
+## Step 9: battles (in progress, batches of 5 locations in Locations-tab order)
+
+- Source: `~/pokefirered/src/data/trainers.h` + `trainer_parties.h` (party flags: default/custom moves, held item). Trainer scripts in `data/scripts/trainers.inc` (object `script` -> `trainerbattle_* TRAINER_X`); E4/champion rooms use scripts in the map dir. Throwaway parser: `$CLAUDE_JOB_DIR/tmp/frlg_data.py`.
+- Personality (`CreateNPCTrainerParty`, `src/battle_main.c`): base 0x80 if doubleBattle, else 0x78 if trainer is female (`F_TRAINER_FEMALE`), else 0x88; `nameHash` is NOT reset per Pokémon and adds the trainer's name bytes again each iteration plus the species name bytes (Gen 3 charmap); `personality = base + (nameHash << 8)`. Nature = personality % 25; gender = female iff `genderRatio > personality & 0xFF` (fixed ratios 0/254/255); ability slot = personality & 1 when the species has two abilities, else slot 0. Verified: reproduces Emerald's Roxanne natures (Docile, Quiet) from pokeemerald, and genders/species match Bulbapedia for Bond Bridge. Note the trainer table name is used (rival = "TERRY" in the champion entries).
+- IVs: `fixedIV = iv * 31 / 255` (integer division), applied to all six stats (`ivs` is a single number).
+- Default moves: level-up learnset up to the level, duplicates skipped, last four kept (`GiveBoxMonInitialMoveset`).
+- AI flags: `BattleAI_SetupAIData` takes the trainer's `aiFlags` as-is (no double-battle or other-opponent additions in FRLG). Only two sets exist: `[CheckBadMove]` (657 trainers) and the 3-flag set. Execution order is bit order (`gBattleAI_ScriptsTable`): Check Bad Move, Check Viability, Try To Faint (differs from Emerald, which runs Try To Faint before Check Viability).
+- check:data: `getImpliedDoubleFlag` now returns undefined for FireRed/LeafGreen (FRLG adds no double flag; doubles carry only the trainer data flags).
+- Marker x/y: bond-bridge.png is exactly layout size x 16 (origin 0,0). Sprite body center fits (16*tileX + 8, 16*tileY + 4).
+- VAR_STARTER_MON: 0 Bulbasaur, 1 Squirtle, 2 Charmander (the player's starter). Champion teams: FIRST_SQUIRTLE when the player has Charmander, FIRST_BULBASAUR when Squirtle, FIRST_CHARMANDER when Bulbasaur (same for REMATCH_*).
+- Batch 1 (Agatha's Room, Berry Forest, Blue's Room, Bond Bridge, Bruno's Room): Berry Forest has no trainers. Bond Bridge order from the east entry (Three Island): Joy & Meg, Violet, Alexis, Tisha, Amira, Nikki (matches Bulbapedia).
+- User decisions (batch 1): no rematches (rule for all games, now in the onboard-new-game skill step 9). Metadata: Agatha, Bruno, Blue = Boss; Violet = Required; Joy & Meg = TrueDouble; all other Bond Bridge trainers (Alexis, Tisha, Amira, Nikki) = Optional. Splits still to be answered.
+- Sprites (user): FRLG Tuber and Swimmer are always female, so their classes use `default` sprites and battles have no trainerGender (keys `tuber-alexis`, `swimmer-tisha`); Blue has 3 sprites in FRLG (rival early, rival late, champion), so the champion files are suffixed `-champion` (front-champion, overworld-champion). None of the user fronts matched existing art pixelwise.
+- Batch 1 written: splits (user): Agatha/Bruno/Blue = `Blue`; all Bond Bridge trainers = `Giovanni`. All Bond Bridge trainers Optional (Violet too, per user correction); Joy & Meg TrueDouble. Keys follow Emerald's convention (`<class>-<g>-<name>`); new classes needed in step 9: `elite-four-agatha`, `elite-four-bruno`, `champion-blue`, plus FRLG entries for aroma-lady, tuber, swimmer, twins. E4 room images (208x203) are top-trimmed by 5px vs the 208x208 layout, so marker y subtracts 5. Twins marker = midpoint of the two objects with `GEN_3_TRUE_DOUBLE_WIDTH`.
+- Step 9 (applied): trainer classes are registered with the battles in the same change, not a separate step; the skill's old step 10 is folded into step 9 and later steps are renumbered (note numbers above are already shifted). The app fails to load when a battle's class has no entry for the game.
+- Overworld decode, general: palette comes from the object graphic's `paletteTag` (npc_*.pal), not the PNG's own palette; frame 0 (standing, facing down), index 0 transparent; a two-person class (Twins) is two frames side by side centered on 32x32.
+
+### Step 9 batch 2 (Celadon Gym, Celadon City Game Corner, Cerulean City, Cerulean Gym)
+
+- Celadon City is now subareas City (TopRight, `celadon-city` encounters) and Game Corner (Center). Cape Brink and Celadon Dept. have no trainers.
+- Marker origins: Celadon Gym and Game Corner images match layout origin (0,0); Cerulean Gym image is trimmed 8px left, so x subtracts 8. Cerulean rival is a scripted object at tile (22,0), absent from the capture; his marker sits at the top of the bridge.
+- Rival starter mapping matches the champion's: player Charmander gets Squirtle, Squirtle gets Bulbasaur, Bulbasaur gets Charmander.
+- Classes: Cooltrainer reuses the `ace-trainer` class with display name Cooltrainer (same as R/S/E). Swimmer has male and female sprites in FRLG. Blue has early, late and champion fronts (`front-early/late/champion`) and one shared `overworld.frlg.png`; only early and champion are registered so far.
+- Overworld sprites decoded with the same palette-tag method; the decoder reproduced the existing Blue sprite exactly.
