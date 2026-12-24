@@ -628,6 +628,12 @@ const checkMetLocations = (
     ];
 };
 
+// `--include-disabled` runs every check on games still being onboarded.
+const INCLUDE_DISABLED = process.argv.includes('--include-disabled');
+
+const isCheckEnabled = (config: { isEnabled: boolean }): boolean =>
+    config.isEnabled || INCLUDE_DISABLED;
+
 const checkGame = (game: Game, games: Game[]): Report => {
     const config = GAME_CHECK_CONFIGS[game.name];
     if (!config) {
@@ -638,7 +644,7 @@ const checkGame = (game: Game, games: Game[]): Report => {
         };
     }
 
-    if (!config.isEnabled) {
+    if (!isCheckEnabled(config)) {
         return {
             title: game.name,
             violations: [],
@@ -712,7 +718,7 @@ const checkGameData = async (): Promise<void> => {
     const gamesByFolder = new Map<string, Game[]>();
     games.forEach((game) => {
         const config = GAME_CHECK_CONFIGS[game.name];
-        if (config?.isEnabled) {
+        if (config && isCheckEnabled(config)) {
             gamesByFolder.set(config.dataFolder, [
                 ...(gamesByFolder.get(config.dataFolder) ?? []),
                 game,

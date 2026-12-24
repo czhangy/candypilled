@@ -13,8 +13,10 @@ A marker is arithmetic from a position in the game's data, never a pixel guess. 
 
 1. **Find where this game stores object positions** (map event files, object tables) and how a trainer's object is tied to its trainer id or script. Work out the grid: tile size, which part of the tile a sprite sits on, and the coordinate system.
 2. **Work out the image's origin.** Each map image maps onto the game's coordinates by some offset. Find it, don't assume it. Try candidates and keep the one where every marker lands on a sprite in the image. A single marker has nothing to cross-check against, so look at it by eye either way. A stitched image or a cropped interior may have an origin you can only recover from landmarks in the picture.
+   Matching each trainer's decoded map sprite against the image at every candidate offset finds the origin automatically; the best score wins, and a score near zero means the sprites aren't in the image. For an image made of several rooms placed around a hub, solve each room's offset separately.
 3. **Derive the pixel formula for this game and check it on known sprites** before applying it. The offset between a tile and where its sprite is drawn is a property of the game's rendering, and it differs between games.
-4. **Compute, render and look.** Render crops with the new boxes over the sprites for every moved, snapped or measured marker. Each box should be centered on its sprite.
+4. **Compute, render and look.** Render crops with the new boxes over the sprites for every moved, snapped or measured marker, and do it for every multi-room or stitched image whatever its score. Each box should be centered on its sprite.
+5. **Keep a confirmation list.** Any marker from a weak match, an assumed offset or a default tile (a scripted battle absent from the image) goes on the "Markers to confirm" list in the working notes, for the user to check at a checkpoint.
 
 ## When tile math doesn't apply
 
