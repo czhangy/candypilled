@@ -24,6 +24,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 > Whenever a change affects what a new game must supply or how it is onboarded (a new `Game` field, data type, `check:data` rule, registration point, or changed contract), update `.claude/skills/onboard-new-game/SKILL.md` and any other onboarding skill it affects in the same change, without being asked. See "Keeping this skill current" in that skill.
 
+> "Location order" (or "in location order", "next batch" over locations, etc.) means EXACTLY one thing: the order locations appear in the Locations tab (`LocationsTab.tsx` sorts by `name.localeCompare(..., { numeric: true })`, so Route 2 comes before Route 10). Never file order, geography, or story order, and never ask what it means. Keep each game's `locations.ts` `LOCATIONS` array sorted this way.
+
 > Never account for backwards compatibility (e.g. old localStorage data missing a newly added field) unless explicitly told to do so.
 
 > A constant, type, or helper used by only one file belongs in that file (module-level for scripts, inside the component function for components per the rule below). Only promote it to a shared location (`constants.ts`, `types.ts`, `src/lib/utils/`) once a second file actually needs it — don't pre-emptively centralize.

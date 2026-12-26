@@ -7,6 +7,16 @@ const BRUNOS_ROOM: Location = {
     map: brunosRoom,
     mapAnchor: MapAnchor.Center,
     battles: [{ battleKey: 'elite-four-bruno', x: 50.0, y: 38.92 }],
+    transitions: [
+        {
+            height: 32,
+            location: "Lorelei's Room",
+            width: 32,
+            x: 50.0,
+            y: 92.61,
+        },
+        { height: 32, location: "Agatha's Room", width: 32, x: 50.0, y: 15.27 },
+    ],
 };
 
 export default BRUNOS_ROOM;

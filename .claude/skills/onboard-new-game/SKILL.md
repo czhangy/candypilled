@@ -135,7 +135,7 @@ Checkpoint: battles and classes are the largest body of data, and the rules lear
 
 ## 10. Method splits
 
-For each place, ask the user the earliest split each encounter method is available in. Any gating rule the user states (for example, a move that unlocks a method) applies from then on without being asked again. Never leave a placeholder.
+Go through the places in the order the Locations tab sorts them, ten locations at a time. For each location, ask the user the earliest split it is reachable in (its base split) and any method that differs from it. Any gating rule the user states (for example, a move that unlocks a method, which makes a method's floor) applies from then on without being asked again: a gated method's split is the later of the location's base split and the method's floor, in split order. Methods no rule gates (grass, cave, static, gift, trade, fossil, starter) take the base split unless the user says otherwise. Write an entry for every method the check lists and show the user the results. Never leave a placeholder.
 
 ## 11. Items
 
@@ -155,7 +155,17 @@ Checkpoint: every step that depends on the map images is done.
 
 ## 14. Split assignment and battle order
 
-Only after the earlier steps are done for every location. For each split in order, ask the user which locations the split lists and write exactly that; per `.claude/docs/split-location-wiring.md`, a split lists only locations the player must go through. Then build `battle-order.ts`, which `check:data` requires to cover every placed battle: for each split, ask the user the order of its locations, and append each location's battles in its array order.
+Only after the earlier steps are done for every location. Work one split at a time, in split order.
+
+**Split lists.** For each split, ask the user which locations it lists and in what play order, and write exactly that. A split lists only the locations the player must go through (`.claude/docs/split-location-wiring.md`). It never lists every location, and a battle's `split` (set in step 9) is independent of it: a battle may sit in a location no split lists, or one that lists a different split. That is never a mismatch, so never compare `battle.split` to the split lists, flag it, or offer to rewrite either.
+
+**`battle-order.ts`.** It must cover every placed battle, and it obeys one rule above all: battles are ordered by their own `split` first, so every battle of the first split comes before every battle of the second, and so on. Within a split's block, order battles by the user's location order for that split, taking each location's battles in its array order (subareas in subarea order). Never build the order from the split location lists alone, and verify the finished file is monotonic by `battle.split`.
+
+Then ask the user about everything the rule can't place:
+
+- A split's battles that sit in locations its list doesn't include have no position yet. List them per split and ask where each goes. Don't append them at the end.
+- A location can wrap another: the player visits part of it, goes through a second location, then returns to the rest (separate subareas, or one map with the second location's entrance in the middle). Find these from the transitions (subareas that only connect through another location, or two separate doors to the same destination) and report every one that has battles on both sides. Ask how to order each; don't assume the order of the location list.
+- "Location order" always means the Locations tab's order, never file or story order.
 
 Checkpoint: enable the game in `GAME_CHECK_CONFIGS` here if `check:data` now passes for the data steps.
 

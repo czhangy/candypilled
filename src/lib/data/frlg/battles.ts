@@ -6487,7 +6487,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'picnicker-heidi': {
         metadata: [BattleMetadata.Optional],
-        split: 'Misty',
+        split: 'Lt. Surge',
         trainerClass: 'picnicker',
         name: 'Heidi',
         teams: [
@@ -6521,45 +6521,9 @@ export const BATTLES: Record<string, BattleData> = {
             },
         ],
     },
-    'poke-maniac-mark': {
-        metadata: [BattleMetadata.Optional],
-        split: 'Misty',
-        trainerClass: 'poke-maniac',
-        name: 'Mark',
-        teams: [
-            {
-                aiFlags: [Gen3AiFlag.CheckBadMove],
-                team: [
-                    {
-                        slug: 'rhyhorn',
-                        ability: 'lightning-rod',
-                        gender: 'male',
-                        level: 29,
-                        nature: Nature.Docile,
-                        ivs: 3,
-                        moves: [
-                            'stomp',
-                            'fury-attack',
-                            'scary-face',
-                            'rock-blast',
-                        ],
-                    },
-                    {
-                        slug: 'lickitung',
-                        ability: 'own-tempo',
-                        gender: 'male',
-                        level: 29,
-                        nature: Nature.Impish,
-                        ivs: 3,
-                        moves: ['defense-curl', 'knock-off', 'stomp', 'wrap'],
-                    },
-                ],
-            },
-        ],
-    },
     'picnicker-carol': {
         metadata: [BattleMetadata.Optional],
-        split: 'Misty',
+        split: 'Lt. Surge',
         trainerClass: 'picnicker',
         name: 'Carol',
         teams: [
@@ -6600,7 +6564,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'hiker-clark': {
         metadata: [BattleMetadata.Optional],
-        split: 'Misty',
+        split: 'Lt. Surge',
         trainerClass: 'hiker',
         name: 'Clark',
         teams: [
@@ -6636,7 +6600,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'hiker-trent': {
         metadata: [BattleMetadata.Optional],
-        split: 'Misty',
+        split: 'Lt. Surge',
         trainerClass: 'hiker',
         name: 'Trent',
         teams: [
@@ -6672,7 +6636,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'poke-maniac-herman': {
         metadata: [BattleMetadata.Optional],
-        split: 'Misty',
+        split: 'Lt. Surge',
         trainerClass: 'poke-maniac',
         name: 'Herman',
         teams: [
@@ -6701,9 +6665,45 @@ export const BATTLES: Record<string, BattleData> = {
             },
         ],
     },
+    'poke-maniac-mark': {
+        metadata: [BattleMetadata.Optional],
+        split: 'Sabrina',
+        trainerClass: 'poke-maniac',
+        name: 'Mark',
+        teams: [
+            {
+                aiFlags: [Gen3AiFlag.CheckBadMove],
+                team: [
+                    {
+                        slug: 'rhyhorn',
+                        ability: 'lightning-rod',
+                        gender: 'male',
+                        level: 29,
+                        nature: Nature.Docile,
+                        ivs: 3,
+                        moves: [
+                            'stomp',
+                            'fury-attack',
+                            'scary-face',
+                            'rock-blast',
+                        ],
+                    },
+                    {
+                        slug: 'lickitung',
+                        ability: 'own-tempo',
+                        gender: 'male',
+                        level: 29,
+                        nature: Nature.Impish,
+                        ivs: 3,
+                        moves: ['defense-curl', 'knock-off', 'stomp', 'wrap'],
+                    },
+                ],
+            },
+        ],
+    },
     'youngster-eddie': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'youngster',
         name: 'Eddie',
         teams: [
@@ -6725,7 +6725,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'gamer-hugo': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'gamer',
         name: 'Hugo',
         teams: [
@@ -6756,7 +6756,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'engineer-bernie': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'engineer',
         name: 'Bernie',
         teams: [
@@ -6811,7 +6811,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'youngster-dave': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'youngster',
         name: 'Dave',
         teams: [
@@ -6852,7 +6852,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'youngster-dillon': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'youngster',
         name: 'Dillon',
         teams: [
@@ -6888,7 +6888,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'gamer-jasper': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'gamer',
         name: 'Jasper',
         teams: [
@@ -6929,7 +6929,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'engineer-braxton': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'engineer',
         name: 'Braxton',
         teams: [
@@ -6956,7 +6956,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'gamer-darian': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'gamer',
         name: 'Darian',
         teams: [
@@ -6992,7 +6992,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'youngster-yasu': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'youngster',
         name: 'Yasu',
         teams: [
@@ -7047,7 +7047,7 @@ export const BATTLES: Record<string, BattleData> = {
     },
     'gamer-dirk': {
         metadata: [BattleMetadata.Optional],
-        split: 'Lt. Surge',
+        split: 'Misty',
         trainerClass: 'gamer',
         name: 'Dirk',
         teams: [

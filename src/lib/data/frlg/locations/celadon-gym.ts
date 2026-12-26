@@ -6,6 +6,7 @@ const CELADON_GYM: Location = {
     name: 'Celadon Gym',
     map: celadonGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-erika', count: 1, slug: 'giga-drain' }],
     battles: [
         { battleKey: 'lass-kay', x: 26.92, y: 58.44 },
         { battleKey: 'beauty-bridget', x: 73.08, y: 53.25 },
@@ -15,6 +16,16 @@ const CELADON_GYM: Location = {
         { battleKey: 'beauty-lori', x: 42.31, y: 22.08 },
         { battleKey: 'beauty-tamia', x: 19.23, y: 32.47 },
         { battleKey: 'leader-erika', x: 50.0, y: 22.08 },
+    ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Celadon City',
+            subarea: 'City',
+            width: 32,
+            x: 50.0,
+            y: 97.4,
+        },
     ],
 };
 

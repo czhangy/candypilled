@@ -6,6 +6,10 @@ const VIRIDIAN_GYM: Location = {
     name: 'Viridian Gym',
     map: viridianGym,
     mapAnchor: MapAnchor.Center,
+    items: [
+        { count: 1, hidden: true, slug: 'macho-brace', x: 12.5, y: 10.75 },
+        { battleKey: 'leader-giovanni', count: 1, slug: 'earthquake' },
+    ],
     battles: [
         { battleKey: 'ace-trainer-m-yuji', x: 62.5, y: 44.09 },
         { battleKey: 'tamer-cole', x: 12.5, y: 91.4 },
@@ -16,6 +20,9 @@ const VIRIDIAN_GYM: Location = {
         { battleKey: 'ace-trainer-m-warren', x: 67.5, y: 31.18 },
         { battleKey: 'black-belt-takashi', x: 52.5, y: 9.68 },
         { battleKey: 'leader-giovanni', x: 12.5, y: 9.68 },
+    ],
+    transitions: [
+        { height: 32, location: 'Viridian City', width: 32, x: 87.5, y: 96.77 },
     ],
 };
 

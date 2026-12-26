@@ -6,6 +6,7 @@ const SAFFRON_GYM: Location = {
     name: 'Saffron Gym',
     map: saffronGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-sabrina', count: 1, slug: 'calm-mind' }],
     battles: [
         { battleKey: 'psychic-cameron', x: 84.48, y: 75.26 },
         { battleKey: 'psychic-tyron', x: 84.48, y: 42.27 },
@@ -15,6 +16,16 @@ const SAFFRON_GYM: Location = {
         { battleKey: 'channeler-tasha', x: 15.52, y: 75.26 },
         { battleKey: 'psychic-johan', x: 84.48, y: 9.28 },
         { battleKey: 'leader-sabrina', x: 50.0, y: 46.39 },
+    ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Saffron City',
+            subarea: 'City',
+            width: 32,
+            x: 50.0,
+            y: 96.91,
+        },
     ],
 };
 

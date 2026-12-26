@@ -669,6 +669,21 @@
             }
         ]
     },
+    "bike-voucher": {
+        "slug": "bike-voucher",
+        "name": "Bike Voucher",
+        "category": "plot-advancement",
+        "effect": "Take this voucher to the Bike Shop in Cerulean City and exchange it for a bicycle.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/bike-voucher.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "Take this voucher to the Bike Shop in Cerulean City and exchange it for a bicycle."
+            }
+        ]
+    },
     "binding-band": {
         "slug": "binding-band",
         "name": "Binding Band",
@@ -1527,6 +1542,21 @@
             }
         ]
     },
+    "lift-key": {
+        "slug": "lift-key",
+        "name": "Lift Key",
+        "category": "plot-advancement",
+        "effect": "A key that operates the elevator in Team Rocket's Hideout. It bears the Team Rocket logo.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/lift-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A key that operates the elevator in Team Rocket's Hideout. It bears the Team Rocket logo."
+            }
+        ]
+    },
     "light-ball": {
         "slug": "light-ball",
         "name": "Light Ball",
@@ -1737,6 +1767,21 @@
             {
                 "fromGeneration": 5,
                 "description": "A cassette to be held by Genesect. It changes Techno Blast to an Ice-type move."
+            }
+        ]
+    },
+    "silph-scope": {
+        "slug": "silph-scope",
+        "name": "Silph Scope",
+        "category": "plot-advancement",
+        "effect": "A scope that makes unseeable Pokémon visible. It is made by Silph Co.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/silph-scope.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A scope that makes unseeable Pokémon visible. It is made by Silph Co."
             }
         ]
     },
@@ -4551,6 +4596,21 @@
             }
         ]
     },
+    "card-key": {
+        "slug": "card-key",
+        "name": "Card Key",
+        "category": "plot-advancement",
+        "effect": "A card-type key that unlocks doors in Silph Co.'s Head Office in Saffron City.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/card-key.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A card-type key that unlocks doors in Silph Co.'s Head Office in Saffron City."
+            }
+        ]
+    },
     "casteliacone": {
         "slug": "casteliacone",
         "name": "Casteliacone",
@@ -4666,6 +4726,21 @@
             {
                 "fromGeneration": 4,
                 "description": "Lovely, red-colored sand with a loose, silky feel. It can be sold at a high price to shops."
+            }
+        ]
+    },
+    "ss-ticket": {
+        "slug": "ss-ticket",
+        "name": "S.S. Ticket",
+        "category": "plot-advancement",
+        "effect": "The ticket required for sailing on the ferry S.S. Anne. It has a drawing of a ship on it.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/ss-ticket.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "The ticket required for sailing on the ferry S.S. Anne. It has a drawing of a ship on it."
             }
         ]
     },
@@ -5423,6 +5498,21 @@
             }
         ]
     },
+    "fame-checker": {
+        "slug": "fame-checker",
+        "name": "Fame Checker",
+        "category": "gameplay",
+        "effect": "Records information about famous people.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/fame-checker.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A handy device that records information about famous people on a mobile phone."
+            }
+        ]
+    },
     "fashion-case": {
         "slug": "fashion-case",
         "name": "Fashion Case",
@@ -5454,6 +5544,21 @@
             {
                 "fromGeneration": 4,
                 "description": "A card key for disengaging security systems in the Galactic HQ. Losing it can result in punishment, apparently."
+            }
+        ]
+    },
+    "gold-teeth": {
+        "slug": "gold-teeth",
+        "name": "Gold Teeth",
+        "category": "plot-advancement",
+        "effect": "A set of false teeth lost by the Safari Zone's Warden. It makes his smile sparkle.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/gold-teeth.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A set of false teeth lost by the Safari Zone's Warden. It makes his smile sparkle."
             }
         ]
     },
@@ -5552,6 +5657,21 @@
             {
                 "fromGeneration": 4,
                 "description": "A case for storing Poffin cooked from Berries. "
+            }
+        ]
+    },
+    "poke-flute": {
+        "slug": "poke-flute",
+        "name": "Poké Flute",
+        "category": "plot-advancement",
+        "effect": "A flute that is said to instantly awaken any Pokémon. It has a lovely tone.",
+        "introducedInGeneration": 1,
+        "isDangerous": false,
+        "sprite": "/items/poke-flute.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A flute that is said to instantly awaken any Pokémon. It has a lovely tone."
             }
         ]
     },
@@ -7111,6 +7231,21 @@
             {
                 "fromGeneration": 4,
                 "description": "Teaches U-turn to a compatible Pokémon."
+            }
+        ]
+    },
+    "tri-pass": {
+        "slug": "tri-pass",
+        "name": "Tri-Pass",
+        "category": "plot-advancement",
+        "effect": "A pass for ferries between One, Two, and Three Island. It has a drawing of three islands.",
+        "introducedInGeneration": 3,
+        "isDangerous": false,
+        "sprite": "/items/tri-pass.png",
+        "valuesByGeneration": [
+            {
+                "fromGeneration": 3,
+                "description": "A pass for ferries between One, Two, and Three Island. It has a drawing of three islands."
             }
         ]
     },

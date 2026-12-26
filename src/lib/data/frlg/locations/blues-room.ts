@@ -7,6 +7,16 @@ const BLUES_ROOM: Location = {
     map: bluesRoom,
     mapAnchor: MapAnchor.Center,
     battles: [{ battleKey: 'champion-blue', x: 50.0, y: 41.25 }],
+    transitions: [
+        {
+            direction: 'down',
+            height: 20,
+            location: "Lance's Room",
+            width: 208,
+            x: 50.0,
+            y: 103.13,
+        },
+    ],
 };
 
 export default BLUES_ROOM;

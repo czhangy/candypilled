@@ -3038,10 +3038,18 @@ export type AbilitySlug =
 
 // Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
 export type ItemSlug =
+    | 'bike-voucher'
+    | 'card-key'
+    | 'gold-teeth'
+    | 'lift-key'
     | 'pluck'
+    | 'poke-flute'
     | 'powder-jar'
     | 'magma-emblem'
     | 'blue-flute'
+    | 'silph-scope'
+    | 'ss-ticket'
+    | 'tri-pass'
     | 'yellow-flute'
     | 'red-flute'
     | 'white-flute'
@@ -3209,6 +3217,7 @@ export type ItemSlug =
     | 'fab-mail'
     | 'facade'
     | 'false-swipe'
+    | 'fame-checker'
     | 'fashion-case'
     | 'favored-mail'
     | 'fighting-gem'

@@ -6,6 +6,7 @@ const CINNABAR_GYM: Location = {
     name: 'Cinnabar Gym',
     map: cinnabarGym,
     mapAnchor: MapAnchor.Center,
+    items: [{ battleKey: 'leader-blaine', count: 1, slug: 'fire-blast' }],
     battles: [
         { battleKey: 'burglar-quinn', x: 85.0, y: 46.39 },
         { battleKey: 'super-nerd-erik', x: 85.0, y: 17.53 },
@@ -15,6 +16,15 @@ const CINNABAR_GYM: Location = {
         { battleKey: 'burglar-dusty', x: 15.0, y: 79.38 },
         { battleKey: 'super-nerd-zac', x: 15.0, y: 46.39 },
         { battleKey: 'leader-blaine', x: 18.33, y: 17.53 },
+    ],
+    transitions: [
+        {
+            height: 32,
+            location: 'Cinnabar Island',
+            width: 32,
+            x: 85.0,
+            y: 97.94,
+        },
     ],
 };
 
