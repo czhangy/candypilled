@@ -286,7 +286,6 @@ const BattleCard: React.FC<BattleCardProps> = ({
                 <BattleNotesModal
                     accentColor={game.accentColor}
                     battleKey={BattleHelpers.getBattleKey(battle)}
-                    buttonTextColor={game.textContrastColor}
                     game={game}
                     onClose={handleNotesModalClose}
                 />

@@ -1,6 +1,8 @@
 // Ruby/Sapphire's item index number for each item, mapped to its PokeAPI
 // slug. Sourced from pret/pokeruby's include/constants/items.h (ITEM_*
-// constants, in index order). Entries with no PokeAPI equivalent (unused
+// constants, in index order). FireRed/LeafGreen number every item they share
+// with Ruby/Sapphire identically (pret/pokefirered's items.h), and the ones
+// they add are unholdable, so the same table serves all three. Entries with no PokeAPI equivalent (unused
 // indices, key items, TMs/HMs, which can't be held) resolve to slugs absent
 // from items.json; callers should treat a missing ItemHelpers.getItemData
 // lookup as "no held item" -- mirrors gen4-item-index.ts's convention.

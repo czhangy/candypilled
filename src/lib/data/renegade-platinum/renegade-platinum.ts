@@ -1,6 +1,6 @@
 import { RENEGADE_PLATINUM_DATA_SOURCE } from '@/lib/data/data-sources';
-import { RENEGADE_PLATINUM_MOVE_AI } from '@/lib/data/move-ai/renegade-platinum';
 import { BATTLE_ORDER } from '@/lib/data/renegade-platinum/battle-order';
+import { RENEGADE_PLATINUM_MOVE_AI } from '@/lib/data/renegade-platinum/move-ai';
 import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { BATTLES } from './battles';

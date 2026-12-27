@@ -52,7 +52,6 @@ const LocationSelectModal: React.FC<LocationSelectModalProps> = ({
     return (
         <Modal
             accentColor={game.accentColor}
-            buttonTextColor={game.textContrastColor}
             maxWidth="24rem"
             onClose={onClose}
             title="Select Location"

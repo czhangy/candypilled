@@ -53,7 +53,6 @@ const GenderSelectModal: React.FC<GenderSelectModalProps> = ({
     return (
         <Modal
             accentColor={game.accentColor}
-            buttonTextColor={game.textContrastColor}
             maxWidth="24rem"
             onClose={onClose}
             title="Choose your gender"

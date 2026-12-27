@@ -5,7 +5,6 @@ import styles from './AiMoveModal.module.scss';
 type AiMoveModalProps = {
     accentColor: string;
     aiFlags: AiFlag[];
-    buttonTextColor?: string;
     moveName: string;
     onClose: () => void;
     routines: MoveAiRule[] | undefined;
@@ -14,7 +13,6 @@ type AiMoveModalProps = {
 const AiMoveModal: React.FC<AiMoveModalProps> = ({
     accentColor,
     aiFlags,
-    buttonTextColor,
     moveName,
     onClose,
     routines,
@@ -40,7 +38,6 @@ const AiMoveModal: React.FC<AiMoveModalProps> = ({
     return (
         <Modal
             accentColor={accentColor}
-            buttonTextColor={buttonTextColor}
             onClose={onClose}
             title={`AI: ${moveName}`}
         >

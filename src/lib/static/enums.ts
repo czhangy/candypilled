@@ -160,6 +160,7 @@ export enum GameVersionGroup {
     RenegadePlatinum = 'renegade-platinum',
     RubySapphire = 'ruby-sapphire',
     Emerald = 'emerald',
+    FireRedLeafGreen = 'firered-leafgreen',
 }
 
 // Every playable game's display name, kept as a plain enum (rather than
@@ -175,6 +176,8 @@ export enum GameName {
     Platinum = 'Platinum',
     RenegadePlatinum = 'Renegade Platinum',
     Emerald = 'Emerald',
+    FireRed = 'FireRed',
+    LeafGreen = 'LeafGreen',
 }
 
 // The public/badges/<folder>/ a game's gym-badge icons are served from.
@@ -182,6 +185,7 @@ export enum BadgeAssetFolder {
     Sinnoh = 'sinnoh',
     RubySapphire = 'ruby-sapphire',
     Emerald = 'emerald',
+    FireRedLeafGreen = 'firered-leafgreen',
 }
 
 // Where a map autoscrolls to on load, lower priority than a selected

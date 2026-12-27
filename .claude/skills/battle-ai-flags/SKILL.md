@@ -21,4 +21,4 @@ Record the source, flag order and any runtime rule in the working notes (`ONBOAR
 
 ## Validation
 
-`npm run check:data` rejects flags from the wrong generation and a missing or surplus implied flag for doubles and tags (tag partners are exempt). Flags appear on the battle card and in the calc's AI routine modal.
+`npm run check:data` rejects flags from the wrong generation and a missing or surplus implied flag for doubles and tags in games whose AI adds one (tag partners are exempt). Flags appear on the battle card and in the calc's AI routine modal.

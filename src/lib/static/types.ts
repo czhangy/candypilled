@@ -308,6 +308,9 @@ export type TrainerAppearance = {
     trainerClass: string;
     // Required exactly when the class has male/female sprites.
     trainerGender?: TrainerGender;
+    // Full path under public/ for a trainer whose map sprite differs from
+    // its class's (e.g. a swimmer drawn on land rather than in water).
+    overworldSprite?: string;
 };
 
 // A condition gating whether a BattleTeam applies to the current run. Add a
@@ -841,9 +844,6 @@ export type Game = {
     locations: Location[];
     starters: PokemonSlug[];
     accentColor: string;
-    // Text color for the starter select modal's submit buttons; falls back
-    // to their current default color when not provided.
-    textContrastColor?: string;
     encounters: Record<string, Encounter[]>;
     // Every battle's trainer info, keyed by battle key
     // (BattleHelpers.getBattleKey).
@@ -3036,12 +3036,20 @@ export type AbilitySlug =
     | 'zen-mode'
     | 'zero-to-hero';
 
-// Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
+// Hand-maintained: add a slug here whenever an entry is added to items.ts.
 export type ItemSlug =
+    | 'bike-voucher'
+    | 'card-key'
+    | 'gold-teeth'
+    | 'lift-key'
     | 'pluck'
+    | 'poke-flute'
     | 'powder-jar'
     | 'magma-emblem'
     | 'blue-flute'
+    | 'silph-scope'
+    | 'ss-ticket'
+    | 'tri-pass'
     | 'yellow-flute'
     | 'red-flute'
     | 'white-flute'
@@ -3209,6 +3217,7 @@ export type ItemSlug =
     | 'fab-mail'
     | 'facade'
     | 'false-swipe'
+    | 'fame-checker'
     | 'fashion-case'
     | 'favored-mail'
     | 'fighting-gem'
@@ -3564,4 +3573,14 @@ export type ItemSlug =
     | 'yellow-scarf'
     | 'zap-plate'
     | 'zinc'
-    | 'zoom-lens';
+    | 'zoom-lens'
+    | 'beast-ball'
+    | 'dream-ball'
+    | 'fast-ball'
+    | 'friend-ball'
+    | 'heavy-ball'
+    | 'level-ball'
+    | 'love-ball'
+    | 'lure-ball'
+    | 'moon-ball'
+    | 'sport-ball';

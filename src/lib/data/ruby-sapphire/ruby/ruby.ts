@@ -1,10 +1,10 @@
 import { VANILLA_DATA_SOURCE } from '@/lib/data/data-sources';
-import { RUBY_SAPPHIRE_MOVE_AI } from '@/lib/data/move-ai/ruby-sapphire';
 import { BATTLE_ORDER } from '@/lib/data/ruby-sapphire/battle-order';
 import { BATTLES } from '@/lib/data/ruby-sapphire/battles';
 import { LOCATIONS } from '@/lib/data/ruby-sapphire/locations';
 import MAGMA_HIDEOUT from '@/lib/data/ruby-sapphire/locations/magma-hideout';
 import { MET_LOCATIONS } from '@/lib/data/ruby-sapphire/met-locations';
+import { RUBY_SAPPHIRE_MOVE_AI } from '@/lib/data/ruby-sapphire/move-ai';
 import BRAWLY from '@/lib/data/ruby-sapphire/splits/brawly';
 import FLANNERY from '@/lib/data/ruby-sapphire/splits/flannery';
 import NORMAN from '@/lib/data/ruby-sapphire/splits/norman';

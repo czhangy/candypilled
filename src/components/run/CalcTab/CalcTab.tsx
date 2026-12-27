@@ -1038,7 +1038,6 @@ const CalcTab: React.FC<CalcTabProps> = ({
                 <AiMoveModal
                     accentColor={game.accentColor}
                     aiFlags={aiFlags}
-                    buttonTextColor={game.textContrastColor}
                     moveName={aiMoveName}
                     onClose={handleAiModalClose}
                     routines={aiRoutines}

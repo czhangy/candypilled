@@ -5,7 +5,7 @@ description: Author a game's per-move AI notes (Game.moveAi) from the game's AI 
 
 # Move AI notes
 
-`Game.moveAi` is `MoveAiData` (`src/lib/static/types.ts`): `rules` (rule key to `{ flag, details }`) and `moves` (move slug to the rule keys that apply, in the flag's run order). Each rule is written once and shared by every move it applies to. The Data tab's Moves subtab and the calc's AI routine modal read it through `MoveHelpers.getMoveAi`. Data lives in `src/lib/data/move-ai/<name>.ts`; `rules` holds only keys some move uses. Rule keys trace to the AI source's own labels, plus a few flag-wide keys you define, so every rule can be traced back to its source.
+`Game.moveAi` is `MoveAiData` (`src/lib/static/types.ts`): `rules` (rule key to `{ flag, details }`) and `moves` (move slug to the rule keys that apply, in the flag's run order). Each rule is written once and shared by every move it applies to. The Data tab's Moves subtab and the calc's AI routine modal read it through `MoveHelpers.getMoveAi`. Data lives in `src/lib/data/<game>/move-ai.ts`; `rules` holds only keys some move uses. Rule keys trace to the AI source's own labels, plus a few flag-wide keys you define, so every rule can be traced back to its source.
 
 ## 1. Reuse only what is proven identical
 

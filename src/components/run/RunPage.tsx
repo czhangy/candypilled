@@ -454,9 +454,6 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
             style={
                 {
                     '--accent-color': game.accentColor,
-                    ...(game.textContrastColor && {
-                        '--button-text-color': game.textContrastColor,
-                    }),
                 } as React.CSSProperties
             }
         >
@@ -636,7 +633,6 @@ const RunPage: React.FC<RunPageProps> = ({ game }) => {
             {isImportModalOpen && (
                 <ImportSaveModal
                     accentColor={game.accentColor}
-                    buttonTextColor={game.textContrastColor}
                     game={game}
                     onClose={handleCloseImportModal}
                     onSubmit={handleImportSave}

@@ -1,7 +1,7 @@
 import { GEN3_ITEM_INDEX } from '@/lib/parsers/gen3/gen3-item-index';
 import { GEN3_NATIONAL_DEX_BY_SPECIES } from '@/lib/parsers/gen3/gen3-species-index';
 import Gen3SaveBlocks from '@/lib/parsers/gen3/Gen3SaveBlocks';
-import { PokemonStatus } from '@/lib/static/enums';
+import { GameVersionGroup, PokemonStatus } from '@/lib/static/enums';
 import {
     AbilitySlug,
     CaughtPokemon,
@@ -15,10 +15,15 @@ import NatureHelpers from '@/lib/utils/NatureHelpers';
 import PokemonHelpers from '@/lib/utils/PokemonHelpers';
 
 // SaveBlock1's playerParty (pret/pokeruby's include/global.h:
-// `/*0x238*/ struct Pokemon playerParty[6];`), each a 100-byte `struct
-// Pokemon` (an 80-byte BoxPokemon plus 20 bytes of unencrypted
-// battle-stat/level fields -- shared across every Gen III game).
-const PARTY_OFFSET = 0x238;
+// `/*0x238*/ struct Pokemon playerParty[6];`, pret/pokefirered's
+// `/*0x0038*/`), each a 100-byte `struct Pokemon` (an 80-byte BoxPokemon
+// plus 20 bytes of unencrypted battle-stat/level fields -- shared across
+// every Gen III game).
+const PARTY_OFFSET_BY_VERSION: Partial<Record<GameVersionGroup, number>> = {
+    [GameVersionGroup.RubySapphire]: 0x238,
+    [GameVersionGroup.Emerald]: 0x238,
+    [GameVersionGroup.FireRedLeafGreen]: 0x38,
+};
 const PARTY_SLOT_SIZE = 100;
 const PARTY_SLOT_COUNT = 6;
 const PARTY_LEVEL_OFFSET = 0x54;
@@ -109,12 +114,21 @@ export default class Gen3SaveParser {
     /** Every Pokémon in buffer's party and PC boxes, or throws if no game save block validates. */
     static parse(game: Game, buffer: ArrayBuffer): CaughtPokemon[] {
         const view = new DataView(buffer);
-        const { saveBlock1View, pcBufferView } = Gen3SaveBlocks.locate(view);
+        const { saveBlock1View, pcBufferView } = Gen3SaveBlocks.locate(
+            view,
+            game.version
+        );
+        const partyOffset = PARTY_OFFSET_BY_VERSION[game.version];
+        if (partyOffset === undefined) {
+            throw new Error(
+                `Gen3SaveParser has no party offset for game version "${game.version}".`
+            );
+        }
 
         const party = Array.from({ length: PARTY_SLOT_COUNT }, (_, slot) =>
             Gen3SaveParser.parsePokemonSlot(
                 saveBlock1View,
-                PARTY_OFFSET + slot * PARTY_SLOT_SIZE,
+                partyOffset + slot * PARTY_SLOT_SIZE,
                 true,
                 game
             )

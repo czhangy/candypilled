@@ -122,7 +122,13 @@ const checkAppearance = (
     appearance: TrainerAppearance,
     needsBack: boolean
 ): string[] => {
-    const { trainerClass, trainerGender } = appearance;
+    const { trainerClass, trainerGender, overworldSprite } = appearance;
+    if (
+        overworldSprite &&
+        !fs.existsSync(path.join('public', overworldSprite))
+    ) {
+        return [`${label}: missing overworld sprite "${overworldSprite}"`];
+    }
     if (!(trainerClass in TRAINER_CLASSES)) {
         return [`${label}: unknown trainer class "${trainerClass}"`];
     }
@@ -347,13 +353,15 @@ const DOUBLE_METADATA = [
     BattleMetadata.Tag,
 ];
 
-// Ruby and Sapphire have no double-battle AI script, so they have no
-// implied flag.
+// The flag a game's AI adds on its own in double battles. Gen 3 Emerald adds
+// one, FireRed/LeafGreen run only the trainer's own flags, and Ruby/Sapphire
+// have no double-battle AI script at all.
 const getImpliedDoubleFlag = (game: Game): AiFlag | undefined => {
     if (game.generation === 4) {
         return Gen4AiFlag.TagStrategy;
     }
-    return game.version === GameVersionGroup.RubySapphire
+    return game.version === GameVersionGroup.RubySapphire ||
+        game.version === GameVersionGroup.FireRedLeafGreen
         ? undefined
         : Gen3AiFlag.DoubleBattle;
 };
@@ -365,7 +373,7 @@ const getValidAiFlags = (game: Game): AiFlag[] =>
     ).filter(
         (flag) =>
             flag !== Gen3AiFlag.DoubleBattle ||
-            getImpliedDoubleFlag(game) !== undefined
+            game.version !== GameVersionGroup.RubySapphire
     );
 
 // A team's aiFlags must come from its generation's enum, and carry the
@@ -620,6 +628,12 @@ const checkMetLocations = (
     ];
 };
 
+// `--include-disabled` runs every check on games still being onboarded.
+const INCLUDE_DISABLED = process.argv.includes('--include-disabled');
+
+const isCheckEnabled = (config: { isEnabled: boolean }): boolean =>
+    config.isEnabled || INCLUDE_DISABLED;
+
 const checkGame = (game: Game, games: Game[]): Report => {
     const config = GAME_CHECK_CONFIGS[game.name];
     if (!config) {
@@ -630,7 +644,7 @@ const checkGame = (game: Game, games: Game[]): Report => {
         };
     }
 
-    if (!config.isEnabled) {
+    if (!isCheckEnabled(config)) {
         return {
             title: game.name,
             violations: [],
@@ -704,7 +718,7 @@ const checkGameData = async (): Promise<void> => {
     const gamesByFolder = new Map<string, Game[]>();
     games.forEach((game) => {
         const config = GAME_CHECK_CONFIGS[game.name];
-        if (config?.isEnabled) {
+        if (config && isCheckEnabled(config)) {
             gamesByFolder.set(config.dataFolder, [
                 ...(gamesByFolder.get(config.dataFolder) ?? []),
                 game,

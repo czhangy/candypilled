@@ -46,7 +46,10 @@ export default class TrainerHelpers {
         trainer: TrainerAppearance,
         version: GameVersionGroup
     ): string {
-        return TrainerHelpers.getSprite(trainer, version).overworld;
+        return (
+            trainer.overworldSprite ??
+            TrainerHelpers.getSprite(trainer, version).overworld
+        );
     }
 
     // -------------------------------------------------------------------------

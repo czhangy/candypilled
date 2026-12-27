@@ -471,7 +471,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-colin': {
         metadata: [BattleMetadata.Optional],
         split: 'Roark',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Colin',
         teams: [
             {
@@ -502,7 +502,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-mason': {
         metadata: [BattleMetadata.Optional],
         split: 'Roark',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Mason',
         teams: [
             {
@@ -6535,7 +6535,7 @@ export const BATTLES: Record<string, BattleData> = {
     'pi-carlos': {
         metadata: [BattleMetadata.Optional],
         split: 'Maylene',
-        trainerClass: 'pi',
+        trainerClass: 'gamer',
         name: 'Carlos',
         teams: [
             {
@@ -7672,7 +7672,7 @@ export const BATTLES: Record<string, BattleData> = {
     'pi-kendrick': {
         metadata: [BattleMetadata.Optional, BattleMetadata.Double],
         split: 'Maylene',
-        trainerClass: 'pi',
+        trainerClass: 'gamer',
         name: 'Kendrick',
         teams: [
             {
@@ -10312,7 +10312,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-dillan': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Dillan',
         teams: [
             {
@@ -10353,7 +10353,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-holden': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Holden',
         teams: [
             {
@@ -10380,7 +10380,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-conrad': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Conrad',
         teams: [
             {
@@ -10643,7 +10643,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-willy': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Willy',
         teams: [
             {
@@ -10684,7 +10684,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-braden': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Braden',
         teams: [
             {
@@ -10861,7 +10861,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-brendon': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Brendon',
         teams: [
             {
@@ -10897,7 +10897,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-quentin': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Quentin',
         teams: [
             {
@@ -11172,7 +11172,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-gary': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Gary',
         teams: [
             {
@@ -11236,7 +11236,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-jackson': {
         metadata: [BattleMetadata.Optional],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Jackson',
         teams: [
             {
@@ -11304,7 +11304,7 @@ export const BATTLES: Record<string, BattleData> = {
     'worker-gerardo': {
         metadata: [BattleMetadata.Required],
         split: 'Byron',
-        trainerClass: 'worker',
+        trainerClass: 'engineer',
         name: 'Gerardo',
         teams: [
             {

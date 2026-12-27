@@ -1,6 +1,6 @@
 import { VANILLA_DATA_SOURCE } from '@/lib/data/data-sources';
-import { PLATINUM_MOVE_AI } from '@/lib/data/move-ai/platinum';
 import { BATTLE_ORDER } from '@/lib/data/platinum/battle-order';
+import { PLATINUM_MOVE_AI } from '@/lib/data/platinum/move-ai';
 import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 import { BATTLES } from './battles';

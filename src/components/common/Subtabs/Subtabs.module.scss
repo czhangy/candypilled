@@ -30,7 +30,7 @@
         &--active {
             background: var(--accent-color, $accent);
             border-color: var(--accent-color, $accent);
-            color: var(--button-text-color, $background);
+            color: $background;
 
             @media (hover: hover) {
                 &:hover {

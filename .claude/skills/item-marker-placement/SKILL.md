@@ -92,12 +92,12 @@ Captures often lack a pickup already collected, a plant not yet grown or an NPC 
 Every slug needs all three, added by hand:
 
 1. The slug in `ItemSlug` (`types.ts`).
-2. An entry in `src/lib/data/raw/items.json`, shaped like its neighbours. `introducedInGeneration` and `valuesByGeneration` must cover the game's generation. The `category` decides whether it is listed in the Items tab (`ItemHelpers.HIDDEN_CATEGORIES`).
+2. An entry in `src/lib/data/items.ts` (and its slug in the `ItemSlug` union), shaped like its neighbours. `introducedInGeneration` and `valuesByGeneration` must cover the game's generation. The `category` decides whether it is listed in the Items tab (`ItemHelpers.HIDDEN_CATEGORIES`).
 3. A 30×30 sprite at `public/items/<slug>.png`, made from the game's own item icons. Tell the user about any you can't source.
 
 Before adding one, check whether the item already exists under another name, since games rename items.
 
-**TMs and HMs** use the move's slug. Their sprite path decides both the disc color and the "TM" or "HM" label, so check each machine against this game, since which moves are machines, whether each is a TM or an HM, and each move's type all vary between games (and whether the game has them at all). `items.json` is shared and vanilla. A difference between generations goes in `valuesByGeneration[].sprite`; a hack's difference goes in its own `items.ts` overrides, wired into its data source.
+**TMs and HMs** use the move's slug. Their sprite path decides both the disc color and the "TM" or "HM" label, so check each machine against this game, since which moves are machines, whether each is a TM or an HM, and each move's type all vary between games (and whether the game has them at all). `src/lib/data/items.ts` is shared and vanilla. A difference between generations goes in `valuesByGeneration[].sprite`; a hack's difference goes in its own `items.ts` overrides, wired into its data source.
 
 ## Source data
 

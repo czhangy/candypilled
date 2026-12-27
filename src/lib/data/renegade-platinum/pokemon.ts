@@ -1,5 +1,5 @@
 import { POKEMON as VANILLA_POKEMON } from '@/lib/data/pokemon';
-import data from '@/lib/data/renegade-platinum/raw/pokemon-overrides.json';
+import data from '@/lib/data/renegade-platinum/pokemon-overrides.json';
 import { DataOverrides, PokemonData } from '@/lib/static/types';
 import DataOverrideHelpers from '@/lib/utils/DataOverrideHelpers';
 

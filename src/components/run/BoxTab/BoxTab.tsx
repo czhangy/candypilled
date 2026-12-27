@@ -161,7 +161,6 @@ const BoxTab: React.FC<BoxTabProps> = ({
             <PokemonPreview
                 accentColor={game.accentColor}
                 battleOptions={battleOptions}
-                buttonTextColor={game.textContrastColor}
                 canSelectLocation={canSelectLocation}
                 dataSource={game.dataSource}
                 deathBattleName={
