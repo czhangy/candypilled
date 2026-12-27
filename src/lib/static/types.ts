@@ -3036,7 +3036,7 @@ export type AbilitySlug =
     | 'zen-mode'
     | 'zero-to-hero';
 
-// Hand-maintained: add a slug here whenever an entry is added to raw/items.json.
+// Hand-maintained: add a slug here whenever an entry is added to items.ts.
 export type ItemSlug =
     | 'bike-voucher'
     | 'card-key'
@@ -3573,4 +3573,14 @@ export type ItemSlug =
     | 'yellow-scarf'
     | 'zap-plate'
     | 'zinc'
-    | 'zoom-lens';
+    | 'zoom-lens'
+    | 'beast-ball'
+    | 'dream-ball'
+    | 'fast-ball'
+    | 'friend-ball'
+    | 'heavy-ball'
+    | 'level-ball'
+    | 'love-ball'
+    | 'lure-ball'
+    | 'moon-ball'
+    | 'sport-ball';

@@ -27,6 +27,7 @@ export default class SaveFileParser {
                 };
             case 'ruby-sapphire':
             case 'emerald':
+            case 'firered-leafgreen':
                 return {
                     pokemon: Gen3SaveParser.parse(game, buffer),
                     completedSplits: Gen3SplitParser.parse(game, buffer),

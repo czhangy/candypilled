@@ -135,11 +135,11 @@ export const GAME_CHECK_CONFIGS: Record<string, GameCheckConfig> = {
     FireRed: {
         dataFolder: 'frlg',
         unmappedLocations: KANTO_UNMAPPED_LOCATIONS,
-        isEnabled: false,
+        isEnabled: true,
     },
     LeafGreen: {
         dataFolder: 'frlg',
         unmappedLocations: KANTO_UNMAPPED_LOCATIONS,
-        isEnabled: false,
+        isEnabled: true,
     },
 };

@@ -65,7 +65,7 @@ Don't ask which existing game it resembles or whether art matches one; sources a
 
 ## 2. Scaffold
 
-Create `src/lib/data/<slug>/`, using an existing game's folder as the shape reference (for a variant group, a shared folder with a subfolder per variant). A game's folder holds its `Game` assembly, `index.ts`, met locations, encounters, battles, battle order, locations (an index plus one file per location), maps and splits. Per-move AI notes live in `src/lib/data/move-ai/`, shared between games.
+Create `src/lib/data/<slug>/`, using an existing game's folder as the shape reference (for a variant group, a shared folder with a subfolder per variant). A game's folder holds its `Game` assembly, `index.ts`, met locations, encounters, battles, battle order, locations (an index plus one file per location), maps and splits. Per-move AI notes live in `move-ai.ts` in that folder, shared by the variants of a group.
 
 Start each file as an empty typed export. Don't register the game yet. Add it to `GAME_CHECK_CONFIGS` (`src/lib/scripts/validation/game-configs.ts`) with `isEnabled: false`, so `check:data` skips it until onboarding is complete. Run it on the game meanwhile with `npm run check:data -- --include-disabled`.
 
@@ -179,7 +179,7 @@ Ask the user for the external resources for this game (guides, tools, documentat
 
 ## 17. Save import
 
-Save import is per game and its layout is the most likely thing to differ. Work out the save format for this game: where the party, badges, flags and clear state live, and how they're stored. Derive it from the game's own source rather than another game's offsets; reuse an existing parser only when the layouts are verified identical. Ask the user to import a real save and report what happened. Never start a dev server.
+Save import is per game and its layout is the most likely thing to differ. Work out the save format for this game: where the party, badges, flags and clear state live, and how they're stored. Derive it from the game's own source rather than another game's offsets; reuse an existing parser only when the layouts are verified identical. Per-game values (checksum lengths, struct offsets, flag numbers) belong in per-version tables. Take sizes from the source's own size comments or asserts, since compiling its structs on another toolchain can give different sizes. Ask the user to import a real save and report what happened. Never start a dev server.
 
 Checkpoint: everything is functional, so this is the last skill refinement before cleanup.
 

@@ -3,6 +3,7 @@ import { BATTLE_ORDER } from '@/lib/data/frlg/battle-order';
 import { BATTLES } from '@/lib/data/frlg/battles';
 import { LOCATIONS } from '@/lib/data/frlg/locations';
 import { MET_LOCATIONS } from '@/lib/data/frlg/met-locations';
+import { FRLG_MOVE_AI } from '@/lib/data/frlg/move-ai';
 import BLAINE from '@/lib/data/frlg/splits/blaine';
 import BLUE from '@/lib/data/frlg/splits/blue';
 import BROCK from '@/lib/data/frlg/splits/brock';
@@ -33,7 +34,19 @@ const FIRERED: Game = {
     encounters: ENCOUNTERS,
     battleOrder: BATTLE_ORDER,
     battles: BATTLES,
-    moveAi: { moves: {}, rules: {} },
+    moveAi: FRLG_MOVE_AI,
+    resources: [
+        {
+            text: 'Switch-In AI',
+            description: 'Gen 3 trainer switch-in AI documentation',
+            url: 'https://docs.google.com/document/d/1-WMcLh7E5OBSCjl4fDTMdVD9-9xsLYCVk2RgI-atcUk/edit?tab=t.0',
+        },
+        {
+            text: 'Catch Rate Calculator',
+            description: 'DragonFlyCave Gen III/IV catch rate calculator',
+            url: 'https://www.dragonflycave.com/calculators/gen-iii-iv-catch-rate/',
+        },
+    ],
     metLocationById: MET_LOCATIONS,
     wipeMessages: [
         'Back to Brock',

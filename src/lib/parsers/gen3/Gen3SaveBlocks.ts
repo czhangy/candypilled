@@ -1,3 +1,5 @@
+import { GameVersionGroup } from '@/lib/static/enums';
+
 // A Gen III save file is 128 KB, split into two 0xE000-byte "game save
 // blocks" (main + backup, alternated on each in-game save for
 // wear-leveling), each made of 14 fixed-size 4 KB sections. Unlike Gen IV's
@@ -23,8 +25,10 @@ const FOOTER_COUNTER_OFFSET = 0x0ffc;
 // The number of bytes checksummed within each section's data region --
 // smaller than SECTOR_DATA_SIZE for some sections, per Bulbapedia's
 // "Section ID" table. Identical for Ruby/Sapphire and Emerald (every section
-// of two real Emerald saves validates); re-verify for FireRed/LeafGreen.
-const CHECKSUM_LENGTHS: Record<number, number> = {
+// of two real Emerald saves validates). FireRed/LeafGreen's differ in
+// sections 0 and 4: they are sizeof(SaveBlock2) (0xF24) and the remainder of
+// sizeof(SaveBlock1) (0x3D68 - 3 * 3968) in pret/pokefirered's include/global.h.
+const RUBY_EMERALD_CHECKSUM_LENGTHS: Record<number, number> = {
     0: 3884,
     1: 3968,
     2: 3968,
@@ -40,6 +44,17 @@ const CHECKSUM_LENGTHS: Record<number, number> = {
     12: 3968,
     13: 2000,
 };
+const CHECKSUM_LENGTHS_BY_VERSION: Partial<
+    Record<GameVersionGroup, Record<number, number>>
+> = {
+    [GameVersionGroup.RubySapphire]: RUBY_EMERALD_CHECKSUM_LENGTHS,
+    [GameVersionGroup.Emerald]: RUBY_EMERALD_CHECKSUM_LENGTHS,
+    [GameVersionGroup.FireRedLeafGreen]: {
+        ...RUBY_EMERALD_CHECKSUM_LENGTHS,
+        0: 3876,
+        4: 3816,
+    },
+};
 
 type ActiveBlock = {
     sections: Map<number, number>;
@@ -52,17 +67,30 @@ export default class Gen3SaveBlocks {
     // -------------------------------------------------------------------------
 
     /** Active block's trainer-info (section 0) file offset, and its SaveBlock1/PC-buffer data reconstructed as contiguous views, or throws if no block validates. */
-    static locate(view: DataView): {
+    static locate(
+        view: DataView,
+        version: GameVersionGroup
+    ): {
         trainerInfoOffset: number;
         saveBlock1View: DataView;
         pcBufferView: DataView;
     } {
+        const checksumLengths = CHECKSUM_LENGTHS_BY_VERSION[version];
+        if (checksumLengths === undefined) {
+            throw new Error(
+                `Gen3SaveBlocks has no checksum layout for game version "${version}".`
+            );
+        }
         if (view.byteLength < HALF_SIZE * 2) {
             throw new Error("This doesn't look like a Gen III save file.");
         }
 
-        const blockA = Gen3SaveBlocks.readBlock(view, 0);
-        const blockB = Gen3SaveBlocks.readBlock(view, HALF_SIZE);
+        const blockA = Gen3SaveBlocks.readBlock(view, 0, checksumLengths);
+        const blockB = Gen3SaveBlocks.readBlock(
+            view,
+            HALF_SIZE,
+            checksumLengths
+        );
         const preferB =
             blockB !== undefined &&
             (blockA === undefined || blockB.counter >= blockA.counter);
@@ -110,7 +138,8 @@ export default class Gen3SaveBlocks {
     // section's counter represents the whole block.
     private static readBlock(
         view: DataView,
-        blockOffset: number
+        blockOffset: number,
+        checksumLengths: Record<number, number>
     ): ActiveBlock | undefined {
         const sections = new Map<number, number>();
         let counter: number | undefined;
@@ -124,7 +153,7 @@ export default class Gen3SaveBlocks {
             if (signature !== FOOTER_SIGNATURE) continue;
 
             const id = view.getUint16(sectorOffset + FOOTER_ID_OFFSET, true);
-            const checksumLength = CHECKSUM_LENGTHS[id];
+            const checksumLength = checksumLengths[id];
             if (checksumLength === undefined) continue;
             if (
                 !Gen3SaveBlocks.isSectionValid(

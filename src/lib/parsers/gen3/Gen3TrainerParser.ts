@@ -12,7 +12,7 @@ export default class Gen3TrainerParser {
     /** The save's protagonist gender (SaveBlock2.playerGender: 0 = male, 1 = female). */
     static parseGender(game: Game, buffer: ArrayBuffer): 'male' | 'female' {
         const view = new DataView(buffer);
-        const { trainerInfoOffset } = Gen3SaveBlocks.locate(view);
+        const { trainerInfoOffset } = Gen3SaveBlocks.locate(view, game.version);
 
         const genderByte = view.getUint8(trainerInfoOffset + GENDER_OFFSET);
         return genderByte === 1 ? 'female' : 'male';

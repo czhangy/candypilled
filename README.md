@@ -12,13 +12,14 @@
 
 ## Supported Games
 
-| Game              | Status   |
-| ----------------- | -------- |
-| Ruby & Sapphire   | Complete |
-| Emerald           | Complete |
-| Diamond & Pearl   | Complete |
-| Platinum          | Complete |
-| Renegade Platinum | Complete |
+| Game                | Status   |
+| ------------------- | -------- |
+| Ruby & Sapphire     | Complete |
+| Emerald             | Complete |
+| Diamond & Pearl     | Complete |
+| Platinum            | Complete |
+| Renegade Platinum   | Complete |
+| FireRed & LeafGreen | Complete |
 
 ## Tech Stack
 

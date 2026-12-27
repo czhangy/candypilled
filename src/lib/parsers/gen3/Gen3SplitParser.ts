@@ -15,13 +15,17 @@ const FLAG_LAYOUT_BY_VERSION: Partial<
         gameClearFlag: 0x804,
     },
     [GameVersionGroup.Emerald]: { flagsOffset: 0x1270, gameClearFlag: 0x864 },
+    [GameVersionGroup.FireRedLeafGreen]: {
+        flagsOffset: 0xee0,
+        gameClearFlag: 0x82c,
+    },
 };
 
 export default class Gen3SplitParser {
     /** Every split name (Split.name) game.splits reports this save as having finished. */
     static parse(game: Game, buffer: ArrayBuffer): string[] {
         const view = new DataView(buffer);
-        const { saveBlock1View } = Gen3SaveBlocks.locate(view);
+        const { saveBlock1View } = Gen3SaveBlocks.locate(view, game.version);
 
         const flagLayout = FLAG_LAYOUT_BY_VERSION[game.version];
         if (flagLayout === undefined) {

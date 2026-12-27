@@ -4,6 +4,7 @@ import { BATTLES } from '@/lib/data/emerald/battles';
 import { ENCOUNTERS } from '@/lib/data/emerald/encounters';
 import { LOCATIONS } from '@/lib/data/emerald/locations';
 import { MET_LOCATIONS } from '@/lib/data/emerald/met-locations';
+import { EMERALD_MOVE_AI } from '@/lib/data/emerald/move-ai';
 import BRAWLY from '@/lib/data/emerald/splits/brawly';
 import FLANNERY from '@/lib/data/emerald/splits/flannery';
 import JUAN from '@/lib/data/emerald/splits/juan';
@@ -13,7 +14,6 @@ import TATE_AND_LIZA from '@/lib/data/emerald/splits/tate-and-liza';
 import WALLACE from '@/lib/data/emerald/splits/wallace';
 import WATTSON from '@/lib/data/emerald/splits/wattson';
 import WINONA from '@/lib/data/emerald/splits/winona';
-import { EMERALD_MOVE_AI } from '@/lib/data/move-ai/emerald';
 import { BadgeAssetFolder, GameVersionGroup } from '@/lib/static/enums';
 import { Game } from '@/lib/static/types';
 
